@@ -1,0 +1,2108 @@
+/home/yulan_pretrain/anaconda3/lib/python3.12/site-packages/torch/cuda/__init__.py:63: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+INFO 11-07 19:17:38 [__init__.py:216] Automatically detected platform cuda.
+2025-11-07 19:17:38.840003: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:467] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+E0000 00:00:1762514258.863858 3863641 cuda_dnn.cc:8579] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+E0000 00:00:1762514258.873354 3863641 cuda_blas.cc:1407] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+W0000 00:00:1762514258.892942 3863641 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+W0000 00:00:1762514258.892972 3863641 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+W0000 00:00:1762514258.892976 3863641 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+W0000 00:00:1762514258.892979 3863641 computation_placer.cc:177] computation placer already registered. Please check linkage and avoid linking the same target more than once.
+2025-11-07 19:17:38.898330: I tensorflow/core/platform/cpu_feature_guard.cc:210] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: AVX2 AVX512F FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+Namespace(save_dir='results', dataset='deepresearch', task='plan_en', model='/mnt/yulan_pretrain/gaoyanzipeng/models/distill/L56-D1920-qwen_gdn_qwen2-e1-nh6-hd64-nvh30-A0-S4096-step1-mix2b-token9.2B/rwkv-54-hf-A7-0_8_16_24_32_40_48', backend='sglang', tensor_parallel_size=2, batch_size=500, max_workers=8, no_use_batch=False)
+L56-D1920-qwen_gdn_qwen2-e1-nh6-hd64-nvh30-A0-S4096-step1-mix2b-token9.2B-rwkv-54-hf-A7-0_8_16_24_32_40_48
+results/deepresearch/plan_en/L56-D1920-qwen_gdn_qwen2-e1-nh6-hd64-nvh30-A0-S4096-step1-mix2b-token9.2B-rwkv-54-hf-A7-0_8_16_24_32_40_48.jsonl 所有数据都已处理过，没有新的数据需要预测。
+Namespace(save_dir='results', dataset='deepresearch', task='plan_zh', model='/mnt/yulan_pretrain/gaoyanzipeng/models/distill/L56-D1920-qwen_gdn_qwen2-e1-nh6-hd64-nvh30-A0-S4096-step1-mix2b-token9.2B/rwkv-54-hf-A7-0_8_16_24_32_40_48', backend='sglang', tensor_parallel_size=2, batch_size=500, max_workers=8, no_use_batch=False)
+L56-D1920-qwen_gdn_qwen2-e1-nh6-hd64-nvh30-A0-S4096-step1-mix2b-token9.2B-rwkv-54-hf-A7-0_8_16_24_32_40_48
+正在从 '/mnt/yulan_pretrain/gaoyanzipeng/models/distill/L56-D1920-qwen_gdn_qwen2-e1-nh6-hd64-nvh30-A0-S4096-step1-mix2b-token9.2B/rwkv-54-hf-A7-0_8_16_24_32_40_48' 加载Tokenizer...
+使用后端: sglang
+正在初始化SGLang API客户端，目标URL: http://0.0.0.0:7664/v1
+使用批量处理模式，batch_size=500
+SGLang使用多线程并发，max_workers=8
+Processing deepresearch/plan_zh batch 0 of 1
+Processing SGLang batch (8 workers):   0%|          | 0/335 [00:00<?, ?it/s]Processing SGLang batch (8 workers):   0%|          | 1/335 [00:18<1:40:44, 18.10s/it]Processing SGLang batch (8 workers):   2%|▏         | 6/335 [00:18<12:19,  2.25s/it]  Processing SGLang batch (8 workers):   3%|▎         | 10/335 [00:21<08:34,  1.58s/it]Processing SGLang batch (8 workers):   4%|▍         | 14/335 [00:22<05:00,  1.07it/s]Processing SGLang batch (8 workers):   5%|▌         | 17/335 [00:25<05:20,  1.01s/it]Processing SGLang batch (8 workers):   6%|▋         | 21/335 [00:25<03:23,  1.54it/s]Processing SGLang batch (8 workers):   7%|▋         | 25/335 [00:29<03:52,  1.33it/s]Processing SGLang batch (8 workers):   8%|▊         | 28/335 [00:29<02:52,  1.78it/s]Processing SGLang batch (8 workers):  10%|▉         | 33/335 [00:33<03:15,  1.55it/s]Processing SGLang batch (8 workers):  11%|█▏        | 38/335 [00:33<02:05,  2.36it/s]Processing SGLang batch (8 workers):  12%|█▏        | 41/335 [00:37<02:56,  1.67it/s]Processing SGLang batch (8 workers):  13%|█▎        | 45/335 [00:37<02:03,  2.35it/s]Processing SGLang batch (8 workers):  15%|█▍        | 49/335 [00:40<02:40,  1.79it/s]Processing SGLang batch (8 workers):  16%|█▌        | 54/335 [00:40<01:45,  2.67it/s]Processing SGLang batch (8 workers):  17%|█▋        | 57/335 [00:44<02:42,  1.71it/s]Processing SGLang batch (8 workers):  19%|█▉        | 63/335 [00:44<01:38,  2.78it/s]Processing SGLang batch (8 workers):  20%|█▉        | 66/335 [00:48<02:27,  1.83it/s]Processing SGLang batch (8 workers):  20%|██        | 68/335 [00:48<02:03,  2.17it/s]Processing SGLang batch (8 workers):  22%|██▏       | 73/335 [00:52<02:25,  1.79it/s]Processing SGLang batch (8 workers):  24%|██▎       | 79/335 [00:52<01:29,  2.87it/s]Processing SGLang batch (8 workers):  24%|██▍       | 81/335 [00:55<02:25,  1.74it/s]Processing SGLang batch (8 workers):  25%|██▌       | 85/335 [00:56<01:41,  2.47it/s]Processing SGLang batch (8 workers):  27%|██▋       | 89/335 [00:59<02:22,  1.73it/s]Processing SGLang batch (8 workers):  28%|██▊       | 95/335 [01:00<01:26,  2.78it/s]Processing SGLang batch (8 workers):  29%|██▉       | 97/335 [01:04<02:27,  1.61it/s]Processing SGLang batch (8 workers):  30%|███       | 102/335 [01:04<01:35,  2.44it/s]Processing SGLang batch (8 workers):  31%|███▏      | 105/335 [01:07<02:15,  1.70it/s]Processing SGLang batch (8 workers):  33%|███▎      | 110/335 [01:07<01:26,  2.59it/s]Processing SGLang batch (8 workers):  34%|███▎      | 113/335 [01:11<02:10,  1.70it/s]Processing SGLang batch (8 workers):  35%|███▌      | 118/335 [01:11<01:24,  2.57it/s]Processing SGLang batch (8 workers):  36%|███▌      | 121/335 [01:15<02:03,  1.74it/s]Processing SGLang batch (8 workers):  37%|███▋      | 124/335 [01:15<01:33,  2.26it/s]Processing SGLang batch (8 workers):  39%|███▊      | 129/335 [01:18<01:50,  1.87it/s]Processing SGLang batch (8 workers):  40%|████      | 134/335 [01:19<01:12,  2.78it/s]Processing SGLang batch (8 workers):  41%|████      | 137/335 [01:22<01:48,  1.82it/s]Processing SGLang batch (8 workers):  42%|████▏     | 141/335 [01:22<01:16,  2.53it/s]Processing SGLang batch (8 workers):  43%|████▎     | 145/335 [01:26<01:48,  1.76it/s]Processing SGLang batch (8 workers):  44%|████▍     | 148/335 [01:26<01:22,  2.26it/s]Processing SGLang batch (8 workers):  46%|████▌     | 153/335 [01:30<01:37,  1.86it/s]Processing SGLang batch (8 workers):  47%|████▋     | 159/335 [01:30<00:59,  2.94it/s]Processing SGLang batch (8 workers):  48%|████▊     | 161/335 [01:34<01:39,  1.75it/s]Processing SGLang batch (8 workers):  50%|████▉     | 166/335 [01:34<01:03,  2.67it/s]Processing SGLang batch (8 workers):  50%|█████     | 169/335 [01:38<01:38,  1.69it/s]Processing SGLang batch (8 workers):  52%|█████▏    | 174/335 [01:38<01:03,  2.55it/s]Processing SGLang batch (8 workers):  53%|█████▎    | 177/335 [01:42<01:34,  1.66it/s]Processing SGLang batch (8 workers):  54%|█████▍    | 181/335 [01:42<01:05,  2.34it/s]Processing SGLang batch (8 workers):  55%|█████▌    | 185/335 [01:46<01:28,  1.70it/s]Processing SGLang batch (8 workers):  56%|█████▋    | 189/335 [01:46<01:01,  2.36it/s]Processing SGLang batch (8 workers):  58%|█████▊    | 193/335 [01:50<01:21,  1.73it/s]Processing SGLang batch (8 workers):  59%|█████▉    | 197/335 [01:50<00:57,  2.40it/s]Processing SGLang batch (8 workers):  60%|██████    | 201/335 [01:53<01:15,  1.77it/s]Processing SGLang batch (8 workers):  61%|██████▏   | 206/335 [01:54<00:48,  2.64it/s]Processing SGLang batch (8 workers):  62%|██████▏   | 209/335 [01:57<01:14,  1.70it/s]Processing SGLang batch (8 workers):  64%|██████▎   | 213/335 [01:58<00:51,  2.38it/s]Processing SGLang batch (8 workers):  65%|██████▍   | 217/335 [02:01<01:06,  1.78it/s]Processing SGLang batch (8 workers):  66%|██████▌   | 221/335 [02:01<00:45,  2.48it/s]Processing SGLang batch (8 workers):  67%|██████▋   | 225/335 [02:05<01:02,  1.76it/s]Processing SGLang batch (8 workers):  68%|██████▊   | 228/335 [02:05<00:47,  2.26it/s]Processing SGLang batch (8 workers):  70%|██████▉   | 233/335 [02:09<00:57,  1.78it/s]Processing SGLang batch (8 workers):  71%|███████   | 238/335 [02:09<00:36,  2.64it/s]Processing SGLang batch (8 workers):  72%|███████▏  | 241/335 [02:13<00:53,  1.77it/s]Processing SGLang batch (8 workers):  73%|███████▎  | 246/335 [02:13<00:33,  2.67it/s]Processing SGLang batch (8 workers):  74%|███████▍  | 249/335 [02:17<00:48,  1.76it/s]Processing SGLang batch (8 workers):  76%|███████▌  | 253/335 [02:17<00:33,  2.46it/s]Processing SGLang batch (8 workers):  77%|███████▋  | 257/335 [02:21<00:44,  1.75it/s]Processing SGLang batch (8 workers):  78%|███████▊  | 261/335 [02:21<00:30,  2.42it/s]Processing SGLang batch (8 workers):  79%|███████▉  | 265/335 [02:24<00:38,  1.80it/s]Processing SGLang batch (8 workers):  81%|████████  | 270/335 [02:24<00:24,  2.69it/s]Processing SGLang batch (8 workers):  81%|████████▏ | 273/335 [02:28<00:35,  1.76it/s]Processing SGLang batch (8 workers):  83%|████████▎ | 278/335 [02:28<00:21,  2.63it/s]Processing SGLang batch (8 workers):  84%|████████▍ | 281/335 [02:32<00:32,  1.69it/s]Processing SGLang batch (8 workers):  86%|████████▌ | 287/335 [02:32<00:17,  2.72it/s]Processing SGLang batch (8 workers):  86%|████████▋ | 289/335 [02:36<00:28,  1.63it/s]Processing SGLang batch (8 workers):  88%|████████▊ | 295/335 [02:36<00:14,  2.67it/s]Processing SGLang batch (8 workers):  89%|████████▉ | 298/335 [02:40<00:21,  1.73it/s]Processing SGLang batch (8 workers):  90%|█████████ | 302/335 [02:40<00:13,  2.39it/s]Processing SGLang batch (8 workers):  91%|█████████ | 305/335 [02:44<00:18,  1.59it/s]Processing SGLang batch (8 workers):  93%|█████████▎| 310/335 [02:44<00:10,  2.45it/s]Processing SGLang batch (8 workers):  93%|█████████▎| 313/335 [02:48<00:13,  1.67it/s]Processing SGLang batch (8 workers):  95%|█████████▌| 319/335 [02:48<00:05,  2.72it/s]Processing SGLang batch (8 workers):  96%|█████████▌| 322/335 [02:52<00:07,  1.73it/s]Processing SGLang batch (8 workers):  97%|█████████▋| 326/335 [02:52<00:03,  2.41it/s]Processing SGLang batch (8 workers):  98%|█████████▊| 329/335 [02:56<00:03,  1.67it/s]Processing SGLang batch (8 workers): 100%|██████████| 335/335 [02:56<00:00,  1.90it/s]
+Sending prompt to SGLang: 要求: 给定要解决的问题、当前已经执行过的行为轨迹和接下来可
+Sending prompt to SGLang: 要求: 给定要解决的问题、当前已经执行过的行为轨迹和接下来可
+Sending prompt to SGLang: 要求: 给定要解决的问题、当前已经执行过的行为轨迹和接下来可
+Sending prompt to SGLang: 要求: 给定要解决的问题、当前已经执行过的行为轨迹和接下来可
+Sending prompt to SGLang: 要求: 给定要解决的问题、当前已经执行过的行为轨迹和接下来可
+Sending prompt to SGLang: 要求: 给定要解决的问题、当前已经执行过的行为轨迹和接下来可
+Sending prompt to SGLang: 要求: 给定要解决的问题、当前已经执行过的行为轨迹和接下来可
+Sending prompt to SGLang: 要求: 给定要解决的问题、当前已经执行过的行为轨迹和接下来可
+Sending prompt to SGLang: 要求: 给定要解决的问题、当前已经执行过的行为轨迹和接下来可
+Sending prompt to SGLang: 要求: 给定要解决的问题、当前已经执行过的行为轨迹和接下来可
+Sending prompt to SGLang: 要求: 给定要解决的问题、当前已经执行过的行为轨迹和接下来可
+Sending prompt to SGLang: 要求: 给定要解决的问题、当前已经执行过的行为轨迹和接下来可
+Sending prompt to SGLang: 要求: 给定要解决的问题、当前已经执行过的行为轨迹和接下来可
+Sending prompt to SGLang: 要求: 给定要解决的问题、当前已经执行过的行为轨迹和接下来可
+Sending prompt to SGLang: 要求: 给定要解决的问题、当前已经执行过的行为轨迹和接下来可
+Sending prompt to SGLang: 要求: 给定要解决的问题、当前已经执行过的行为轨迹和接下来可
+Sending prompt to SGLang: 要求: 给定要解决的问题、当前已经执行过的行为轨迹和接下来可
+Sending prompt to SGLang: 要求: 给定要解决的问题、当前已经执行过的行为轨迹和接下来可
+Sending prompt to SGLang: 要求: 给定要解决的问题、当前已经执行过的行为轨迹和接下来可
+Sending prompt to SGLang: 要求: 给定要解决的问题、当前已经执行过的行为轨迹和接下来可
+Sending prompt to SGLang: 要求: 给定要解决的问题、当前已经执行过的行为轨迹和接下来可
+Sending prompt to SGLang: 要求: 给定要解决的问题、当前已经执行过的行为轨迹和接下来可
+Sending prompt to SGLang: 要求: 给定要解决的问题、当前已经执行过的行为轨迹和接下来可
+Sending prompt to SGLang: 要求: 给定要解决的问题、当前已经执行过的行为轨迹和接下来可
+Sending prompt to SGLang: 要求: 给定要解决的问题、当前已经执行过的行为轨迹和接下来可
+Sending prompt to SGLang: 要求: 给定要解决的问题、当前已经执行过的行为轨迹和接下来可
+Sending prompt to SGLang: 要求: 给定要解决的问题、当前已经执行过的行为轨迹和接下来可
+Sending prompt to SGLang: 要求: 给定要解决的问题、当前已经执行过的行为轨迹和接下来可
+Sending prompt to SGLang: 要求: 给定要解决的问题、当前已经执行过的行为轨迹和接下来可
+Sending prompt to SGLang: 要求: 给定要解决的问题、当前已经执行过的行为轨迹和接下来可
+Sending prompt to SGLang: 要求: 给定要解决的问题、当前已经执行过的行为轨迹和接下来可
+Sending prompt to SGLang: 要求: 给定要解决的问题、当前已经执行过的行为轨迹和接下来可
+Sending prompt to SGLang: 要求: 给定要解决的问题、当前已经执行过的行为轨迹和接下来可
+Sending prompt to SGLang: 要求: 给定要解决的问题、当前已经执行过的行为轨迹和接下来可
+Sending prompt to SGLang: 要求: 给定要解决的问题、当前已经执行过的行为轨迹和接下来可
+Sending prompt to SGLang: 要求: 给定要解决的问题、当前已经执行过的行为轨迹和接下来可
+Sending prompt to SGLang: 要求: 给定要解决的问题、当前已经执行过的行为轨迹和接下来可
+Sending prompt to SGLang: 要求: 给定要解决的问题、当前已经执行过的行为轨迹和接下来可
+Sending prompt to SGLang: 要求: 给定要解决的问题、当前已经执行过的行为轨迹和接下来可
+Sending prompt to SGLang: 要求: 给定要解决的问题、当前已经执行过的行为轨迹和接下来可
+Sending prompt to SGLang: 要求: 给定要解决的问题、当前已经执行过的行为轨迹和接下来可
+Sending prompt to SGLang: 要求: 给定要解决的问题、当前已经执行过的行为轨迹和接下来可
+Sending prompt to SGLang: 要求: 给定要解决的问题、当前已经执行过的行为轨迹和接下来可
+Sending prompt to SGLang: 要求: 给定要解决的问题、当前已经执行过的行为轨迹和接下来可
+Sending prompt to SGLang: 要求: 给定要解决的问题、当前已经执行过的行为轨迹和接下来可
+Sending prompt to SGLang: 要求: 给定要解决的问题、当前已经执行过的行为轨迹和接下来可
+Sending prompt to SGLang: 要求: 给定要解决的问题、当前已经执行过的行为轨迹和接下来可
+Sending prompt to SGLang: 要求: 给定要解决的问题、当前已经执行过的行为轨迹和接下来可
+Sending prompt to SGLang: 要求: 给定要解决的问题、当前已经执行过的行为轨迹和接下来可
+Sending prompt to SGLang: 要求: 给定要解决的问题、当前已经执行过的行为轨迹和接下来可
+Sending prompt to SGLang: 要求: 给定要解决的问题、当前已经执行过的行为轨迹和接下来可
+Sending prompt to SGLang: 要求: 给定要解决的问题、当前已经执行过的行为轨迹和接下来可
+Sending prompt to SGLang: 要求: 给定要解决的问题、当前已经执行过的行为轨迹和接下来可
+Sending prompt to SGLang: 要求: 给定要解决的问题、当前已经执行过的行为轨迹和接下来可
+Sending prompt to SGLang: 要求: 给定要解决的问题、当前已经执行过的行为轨迹和接下来可
+Sending prompt to SGLang: 要求: 给定要解决的问题、当前已经执行过的行为轨迹和接下来可
+Sending prompt to SGLang: 要求: 给定要解决的问题、当前已经执行过的行为轨迹和接下来可
+Sending prompt to SGLang: 要求: 给定要解决的问题、当前已经执行过的行为轨迹和接下来可
+Sending prompt to SGLang: 要求: 给定要解决的问题、当前已经执行过的行为轨迹和接下来可
+Sending prompt to SGLang: 要求: 给定要解决的问题、当前已经执行过的行为轨迹和接下来可
+Sending prompt to SGLang: 要求: 给定要解决的问题、当前已经执行过的行为轨迹和接下来可
+Sending prompt to SGLang: 要求: 给定要解决的问题、当前已经执行过的行为轨迹和接下来可
+Sending prompt to SGLang: 要求: 给定要解决的问题、当前已经执行过的行为轨迹和接下来可
+Sending prompt to SGLang: 要求: 给定要解决的问题、当前已经执行过的行为轨迹和接下来可
+Sending prompt to SGLang: 要求: 给定要解决的问题、当前已经执行过的行为轨迹和接下来可
+Sending prompt to SGLang: 要求: 给定要解决的问题、当前已经执行过的行为轨迹和接下来可
+Sending prompt to SGLang: 要求: 给定要解决的问题、当前已经执行过的行为轨迹和接下来可
+Sending prompt to SGLang: 要求: 给定要解决的问题、当前已经执行过的行为轨迹和接下来可
+Sending prompt to SGLang: 要求: 给定要解决的问题、当前已经执行过的行为轨迹和接下来可
+Sending prompt to SGLang: 要求: 给定要解决的问题、当前已经执行过的行为轨迹和接下来可
+Sending prompt to SGLang: 要求: 给定要解决的问题、当前已经执行过的行为轨迹和接下来可
+Sending prompt to SGLang: 要求: 给定要解决的问题、当前已经执行过的行为轨迹和接下来可
+Sending prompt to SGLang: 要求: 给定要解决的问题、当前已经执行过的行为轨迹和接下来可
+Sending prompt to SGLang: 要求: 给定要解决的问题、当前已经执行过的行为轨迹和接下来可
+Sending prompt to SGLang: 要求: 给定要解决的问题、当前已经执行过的行为轨迹和接下来可
+Sending prompt to SGLang: 要求: 给定要解决的问题、当前已经执行过的行为轨迹和接下来可
+Sending prompt to SGLang: 要求: 给定要解决的问题、当前已经执行过的行为轨迹和接下来可
+Sending prompt to SGLang: 要求: 给定要解决的问题、当前已经执行过的行为轨迹和接下来可
+Sending prompt to SGLang: 要求: 给定要解决的问题、当前已经执行过的行为轨迹和接下来可
+Sending prompt to SGLang: 要求: 给定要解决的问题、当前已经执行过的行为轨迹和接下来可
+Sending prompt to SGLang: 要求: 给定要解决的问题、当前已经执行过的行为轨迹和接下来可
+Sending prompt to SGLang: 要求: 给定要解决的问题、当前已经执行过的行为轨迹和接下来可
+Sending prompt to SGLang: 要求: 给定要解决的问题、当前已经执行过的行为轨迹和接下来可
+Sending prompt to SGLang: 要求: 给定要解决的问题、当前已经执行过的行为轨迹和接下来可
+Sending prompt to SGLang: 要求: 给定要解决的问题、当前已经执行过的行为轨迹和接下来可
+Sending prompt to SGLang: 要求: 给定要解决的问题、当前已经执行过的行为轨迹和接下来可
+Sending prompt to SGLang: 要求: 给定要解决的问题、当前已经执行过的行为轨迹和接下来可
+Sending prompt to SGLang: 要求: 给定要解决的问题、当前已经执行过的行为轨迹和接下来可
+Sending prompt to SGLang: 要求: 给定要解决的问题、当前已经执行过的行为轨迹和接下来可
+Sending prompt to SGLang: 要求: 给定要解决的问题、当前已经执行过的行为轨迹和接下来可
+Sending prompt to SGLang: 要求: 给定要解决的问题、当前已经执行过的行为轨迹和接下来可
+Sending prompt to SGLang: 要求: 给定要解决的问题、当前已经执行过的行为轨迹和接下来可
+Sending prompt to SGLang: 要求: 给定要解决的问题、当前已经执行过的行为轨迹和接下来可
+Sending prompt to SGLang: 要求: 给定要解决的问题、当前已经执行过的行为轨迹和接下来可
+Sending prompt to SGLang: 要求: 给定要解决的问题、当前已经执行过的行为轨迹和接下来可
+Sending prompt to SGLang: 要求: 给定要解决的问题、当前已经执行过的行为轨迹和接下来可
+Sending prompt to SGLang: 要求: 给定要解决的问题、当前已经执行过的行为轨迹和接下来可
+Sending prompt to SGLang: 要求: 给定要解决的问题、当前已经执行过的行为轨迹和接下来可
+Sending prompt to SGLang: 要求: 给定要解决的问题、当前已经执行过的行为轨迹和接下来可
+Sending prompt to SGLang: 要求: 给定要解决的问题、当前已经执行过的行为轨迹和接下来可
+Sending prompt to SGLang: 要求: 给定要解决的问题、当前已经执行过的行为轨迹和接下来可
+Sending prompt to SGLang: 要求: 给定要解决的问题、当前已经执行过的行为轨迹和接下来可
+Sending prompt to SGLang: 要求: 给定要解决的问题、当前已经执行过的行为轨迹和接下来可
+Sending prompt to SGLang: 要求: 给定要解决的问题、当前已经执行过的行为轨迹和接下来可
+Sending prompt to SGLang: 要求: 给定要解决的问题、当前已经执行过的行为轨迹和接下来可
+Sending prompt to SGLang: 要求: 给定要解决的问题、当前已经执行过的行为轨迹和接下来可
+Sending prompt to SGLang: 要求: 给定要解决的问题、当前已经执行过的行为轨迹和接下来可
+Sending prompt to SGLang: 要求: 给定要解决的问题、当前已经执行过的行为轨迹和接下来可
+Sending prompt to SGLang: 要求: 给定要解决的问题、当前已经执行过的行为轨迹和接下来可
+Sending prompt to SGLang: 要求: 给定要解决的问题、当前已经执行过的行为轨迹和接下来可
+Sending prompt to SGLang: 要求: 给定要解决的问题、当前已经执行过的行为轨迹和接下来可
+Sending prompt to SGLang: 要求: 给定要解决的问题、当前已经执行过的行为轨迹和接下来可
+Sending prompt to SGLang: 要求: 给定要解决的问题、当前已经执行过的行为轨迹和接下来可
+Sending prompt to SGLang: 要求: 给定要解决的问题、当前已经执行过的行为轨迹和接下来可
+Sending prompt to SGLang: 要求: 给定要解决的问题、当前已经执行过的行为轨迹和接下来可
+Sending prompt to SGLang: 要求: 给定要解决的问题、当前已经执行过的行为轨迹和接下来可
+Sending prompt to SGLang: 要求: 给定要解决的问题、当前已经执行过的行为轨迹和接下来可
+Sending prompt to SGLang: 要求: 给定要解决的问题、当前已经执行过的行为轨迹和接下来可
+Sending prompt to SGLang: 要求: 给定要解决的问题、当前已经执行过的行为轨迹和接下来可
+Sending prompt to SGLang: 要求: 给定要解决的问题、当前已经执行过的行为轨迹和接下来可
+Sending prompt to SGLang: 要求: 给定要解决的问题、当前已经执行过的行为轨迹和接下来可
+Sending prompt to SGLang: 要求: 给定要解决的问题、当前已经执行过的行为轨迹和接下来可
+Sending prompt to SGLang: 要求: 给定要解决的问题、当前已经执行过的行为轨迹和接下来可
+Sending prompt to SGLang: 要求: 给定要解决的问题、当前已经执行过的行为轨迹和接下来可
+Sending prompt to SGLang: 要求: 给定要解决的问题、当前已经执行过的行为轨迹和接下来可
+Sending prompt to SGLang: 要求: 给定要解决的问题、当前已经执行过的行为轨迹和接下来可
+Sending prompt to SGLang: 要求: 给定要解决的问题、当前已经执行过的行为轨迹和接下来可
+Sending prompt to SGLang: 要求: 给定要解决的问题、当前已经执行过的行为轨迹和接下来可
+Sending prompt to SGLang: 要求: 给定要解决的问题、当前已经执行过的行为轨迹和接下来可
+Sending prompt to SGLang: 要求: 给定要解决的问题、当前已经执行过的行为轨迹和接下来可
+Sending prompt to SGLang: 要求: 给定要解决的问题、当前已经执行过的行为轨迹和接下来可
+Sending prompt to SGLang: 要求: 给定要解决的问题、当前已经执行过的行为轨迹和接下来可
+Sending prompt to SGLang: 要求: 给定要解决的问题、当前已经执行过的行为轨迹和接下来可
+Sending prompt to SGLang: 要求: 给定要解决的问题、当前已经执行过的行为轨迹和接下来可
+Sending prompt to SGLang: 要求: 给定要解决的问题、当前已经执行过的行为轨迹和接下来可
+Sending prompt to SGLang: 要求: 给定要解决的问题、当前已经执行过的行为轨迹和接下来可
+Sending prompt to SGLang: 要求: 给定要解决的问题、当前已经执行过的行为轨迹和接下来可
+Sending prompt to SGLang: 要求: 给定要解决的问题、当前已经执行过的行为轨迹和接下来可
+Sending prompt to SGLang: 要求: 给定要解决的问题、当前已经执行过的行为轨迹和接下来可
+Sending prompt to SGLang: 要求: 给定要解决的问题、当前已经执行过的行为轨迹和接下来可
+Sending prompt to SGLang: 要求: 给定要解决的问题、当前已经执行过的行为轨迹和接下来可
+Sending prompt to SGLang: 要求: 给定要解决的问题、当前已经执行过的行为轨迹和接下来可
+Sending prompt to SGLang: 要求: 给定要解决的问题、当前已经执行过的行为轨迹和接下来可
+Sending prompt to SGLang: 要求: 给定要解决的问题、当前已经执行过的行为轨迹和接下来可
+Sending prompt to SGLang: 要求: 给定要解决的问题、当前已经执行过的行为轨迹和接下来可
+Sending prompt to SGLang: 要求: 给定要解决的问题、当前已经执行过的行为轨迹和接下来可
+Sending prompt to SGLang: 要求: 给定要解决的问题、当前已经执行过的行为轨迹和接下来可
+Sending prompt to SGLang: 要求: 给定要解决的问题、当前已经执行过的行为轨迹和接下来可
+Sending prompt to SGLang: 要求: 给定要解决的问题、当前已经执行过的行为轨迹和接下来可
+Sending prompt to SGLang: 要求: 给定要解决的问题、当前已经执行过的行为轨迹和接下来可
+Sending prompt to SGLang: 要求: 给定要解决的问题、当前已经执行过的行为轨迹和接下来可
+Sending prompt to SGLang: 要求: 给定要解决的问题、当前已经执行过的行为轨迹和接下来可
+Sending prompt to SGLang: 要求: 给定要解决的问题、当前已经执行过的行为轨迹和接下来可
+Sending prompt to SGLang: 要求: 给定要解决的问题、当前已经执行过的行为轨迹和接下来可
+Sending prompt to SGLang: 要求: 给定要解决的问题、当前已经执行过的行为轨迹和接下来可
+Sending prompt to SGLang: 要求: 给定要解决的问题、当前已经执行过的行为轨迹和接下来可
+Sending prompt to SGLang: 要求: 给定要解决的问题、当前已经执行过的行为轨迹和接下来可
+Sending prompt to SGLang: 要求: 给定要解决的问题、当前已经执行过的行为轨迹和接下来可
+Sending prompt to SGLang: 要求: 给定要解决的问题、当前已经执行过的行为轨迹和接下来可
+Sending prompt to SGLang: 要求: 给定要解决的问题、当前已经执行过的行为轨迹和接下来可
+Sending prompt to SGLang: 要求: 给定要解决的问题、当前已经执行过的行为轨迹和接下来可
+Sending prompt to SGLang: 要求: 给定要解决的问题、当前已经执行过的行为轨迹和接下来可
+Sending prompt to SGLang: 要求: 给定要解决的问题、当前已经执行过的行为轨迹和接下来可
+Sending prompt to SGLang: 要求: 给定要解决的问题、当前已经执行过的行为轨迹和接下来可
+Sending prompt to SGLang: 要求: 给定要解决的问题、当前已经执行过的行为轨迹和接下来可
+Sending prompt to SGLang: 要求: 给定要解决的问题、当前已经执行过的行为轨迹和接下来可
+Sending prompt to SGLang: 要求: 给定要解决的问题、当前已经执行过的行为轨迹和接下来可
+Sending prompt to SGLang: 要求: 给定要解决的问题、当前已经执行过的行为轨迹和接下来可
+Sending prompt to SGLang: 要求: 给定要解决的问题、当前已经执行过的行为轨迹和接下来可
+Sending prompt to SGLang: 要求: 给定要解决的问题、当前已经执行过的行为轨迹和接下来可
+Sending prompt to SGLang: 要求: 给定要解决的问题、当前已经执行过的行为轨迹和接下来可
+Sending prompt to SGLang: 要求: 给定要解决的问题、当前已经执行过的行为轨迹和接下来可
+Sending prompt to SGLang: 要求: 给定要解决的问题、当前已经执行过的行为轨迹和接下来可
+Sending prompt to SGLang: 要求: 给定要解决的问题、当前已经执行过的行为轨迹和接下来可
+Sending prompt to SGLang: 要求: 给定要解决的问题、当前已经执行过的行为轨迹和接下来可
+Sending prompt to SGLang: 要求: 给定要解决的问题、当前已经执行过的行为轨迹和接下来可
+Sending prompt to SGLang: 要求: 给定要解决的问题、当前已经执行过的行为轨迹和接下来可
+Sending prompt to SGLang: 要求: 给定要解决的问题、当前已经执行过的行为轨迹和接下来可
+Sending prompt to SGLang: 要求: 给定要解决的问题、当前已经执行过的行为轨迹和接下来可
+Sending prompt to SGLang: 要求: 给定要解决的问题、当前已经执行过的行为轨迹和接下来可
+Sending prompt to SGLang: 要求: 给定要解决的问题、当前已经执行过的行为轨迹和接下来可
+Sending prompt to SGLang: 要求: 给定要解决的问题、当前已经执行过的行为轨迹和接下来可
+Sending prompt to SGLang: 要求: 给定要解决的问题、当前已经执行过的行为轨迹和接下来可
+Sending prompt to SGLang: 要求: 给定要解决的问题、当前已经执行过的行为轨迹和接下来可
+Sending prompt to SGLang: 要求: 给定要解决的问题、当前已经执行过的行为轨迹和接下来可
+Sending prompt to SGLang: 要求: 给定要解决的问题、当前已经执行过的行为轨迹和接下来可
+Sending prompt to SGLang: 要求: 给定要解决的问题、当前已经执行过的行为轨迹和接下来可
+Sending prompt to SGLang: 要求: 给定要解决的问题、当前已经执行过的行为轨迹和接下来可
+Sending prompt to SGLang: 要求: 给定要解决的问题、当前已经执行过的行为轨迹和接下来可
+Sending prompt to SGLang: 要求: 给定要解决的问题、当前已经执行过的行为轨迹和接下来可
+Sending prompt to SGLang: 要求: 给定要解决的问题、当前已经执行过的行为轨迹和接下来可
+Sending prompt to SGLang: 要求: 给定要解决的问题、当前已经执行过的行为轨迹和接下来可
+Sending prompt to SGLang: 要求: 给定要解决的问题、当前已经执行过的行为轨迹和接下来可
+Sending prompt to SGLang: 要求: 给定要解决的问题、当前已经执行过的行为轨迹和接下来可
+Sending prompt to SGLang: 要求: 给定要解决的问题、当前已经执行过的行为轨迹和接下来可
+Sending prompt to SGLang: 要求: 给定要解决的问题、当前已经执行过的行为轨迹和接下来可
+Sending prompt to SGLang: 要求: 给定要解决的问题、当前已经执行过的行为轨迹和接下来可
+Sending prompt to SGLang: 要求: 给定要解决的问题、当前已经执行过的行为轨迹和接下来可
+Sending prompt to SGLang: 要求: 给定要解决的问题、当前已经执行过的行为轨迹和接下来可
+Sending prompt to SGLang: 要求: 给定要解决的问题、当前已经执行过的行为轨迹和接下来可
+Sending prompt to SGLang: 要求: 给定要解决的问题、当前已经执行过的行为轨迹和接下来可
+Sending prompt to SGLang: 要求: 给定要解决的问题、当前已经执行过的行为轨迹和接下来可
+Sending prompt to SGLang: 要求: 给定要解决的问题、当前已经执行过的行为轨迹和接下来可
+Sending prompt to SGLang: 要求: 给定要解决的问题、当前已经执行过的行为轨迹和接下来可
+Sending prompt to SGLang: 要求: 给定要解决的问题、当前已经执行过的行为轨迹和接下来可
+Sending prompt to SGLang: 要求: 给定要解决的问题、当前已经执行过的行为轨迹和接下来可
+Sending prompt to SGLang: 要求: 给定要解决的问题、当前已经执行过的行为轨迹和接下来可
+Sending prompt to SGLang: 要求: 给定要解决的问题、当前已经执行过的行为轨迹和接下来可
+Sending prompt to SGLang: 要求: 给定要解决的问题、当前已经执行过的行为轨迹和接下来可
+Sending prompt to SGLang: 要求: 给定要解决的问题、当前已经执行过的行为轨迹和接下来可
+Sending prompt to SGLang: 要求: 给定要解决的问题、当前已经执行过的行为轨迹和接下来可
+Sending prompt to SGLang: 要求: 给定要解决的问题、当前已经执行过的行为轨迹和接下来可
+Sending prompt to SGLang: 要求: 给定要解决的问题、当前已经执行过的行为轨迹和接下来可
+Sending prompt to SGLang: 要求: 给定要解决的问题、当前已经执行过的行为轨迹和接下来可
+Sending prompt to SGLang: 要求: 给定要解决的问题、当前已经执行过的行为轨迹和接下来可
+Sending prompt to SGLang: 要求: 给定要解决的问题、当前已经执行过的行为轨迹和接下来可
+Sending prompt to SGLang: 要求: 给定要解决的问题、当前已经执行过的行为轨迹和接下来可
+Sending prompt to SGLang: 要求: 给定要解决的问题、当前已经执行过的行为轨迹和接下来可
+Sending prompt to SGLang: 要求: 给定要解决的问题、当前已经执行过的行为轨迹和接下来可
+Sending prompt to SGLang: 要求: 给定要解决的问题、当前已经执行过的行为轨迹和接下来可
+Sending prompt to SGLang: 要求: 给定要解决的问题、当前已经执行过的行为轨迹和接下来可
+Sending prompt to SGLang: 要求: 给定要解决的问题、当前已经执行过的行为轨迹和接下来可
+Sending prompt to SGLang: 要求: 给定要解决的问题、当前已经执行过的行为轨迹和接下来可
+Sending prompt to SGLang: 要求: 给定要解决的问题、当前已经执行过的行为轨迹和接下来可
+Sending prompt to SGLang: 要求: 给定要解决的问题、当前已经执行过的行为轨迹和接下来可
+Sending prompt to SGLang: 要求: 给定要解决的问题、当前已经执行过的行为轨迹和接下来可
+Sending prompt to SGLang: 要求: 给定要解决的问题、当前已经执行过的行为轨迹和接下来可
+Sending prompt to SGLang: 要求: 给定要解决的问题、当前已经执行过的行为轨迹和接下来可
+Sending prompt to SGLang: 要求: 给定要解决的问题、当前已经执行过的行为轨迹和接下来可
+Sending prompt to SGLang: 要求: 给定要解决的问题、当前已经执行过的行为轨迹和接下来可
+Sending prompt to SGLang: 要求: 给定要解决的问题、当前已经执行过的行为轨迹和接下来可
+Sending prompt to SGLang: 要求: 给定要解决的问题、当前已经执行过的行为轨迹和接下来可
+Sending prompt to SGLang: 要求: 给定要解决的问题、当前已经执行过的行为轨迹和接下来可
+Sending prompt to SGLang: 要求: 给定要解决的问题、当前已经执行过的行为轨迹和接下来可
+Sending prompt to SGLang: 要求: 给定要解决的问题、当前已经执行过的行为轨迹和接下来可
+Sending prompt to SGLang: 要求: 给定要解决的问题、当前已经执行过的行为轨迹和接下来可
+Sending prompt to SGLang: 要求: 给定要解决的问题、当前已经执行过的行为轨迹和接下来可
+Sending prompt to SGLang: 要求: 给定要解决的问题、当前已经执行过的行为轨迹和接下来可
+Sending prompt to SGLang: 要求: 给定要解决的问题、当前已经执行过的行为轨迹和接下来可
+Sending prompt to SGLang: 要求: 给定要解决的问题、当前已经执行过的行为轨迹和接下来可
+Sending prompt to SGLang: 要求: 给定要解决的问题、当前已经执行过的行为轨迹和接下来可
+Sending prompt to SGLang: 要求: 给定要解决的问题、当前已经执行过的行为轨迹和接下来可
+Sending prompt to SGLang: 要求: 给定要解决的问题、当前已经执行过的行为轨迹和接下来可
+Sending prompt to SGLang: 要求: 给定要解决的问题、当前已经执行过的行为轨迹和接下来可
+Sending prompt to SGLang: 要求: 给定要解决的问题、当前已经执行过的行为轨迹和接下来可
+Sending prompt to SGLang: 要求: 给定要解决的问题、当前已经执行过的行为轨迹和接下来可
+Sending prompt to SGLang: 要求: 给定要解决的问题、当前已经执行过的行为轨迹和接下来可
+Sending prompt to SGLang: 要求: 给定要解决的问题、当前已经执行过的行为轨迹和接下来可
+Sending prompt to SGLang: 要求: 给定要解决的问题、当前已经执行过的行为轨迹和接下来可
+Sending prompt to SGLang: 要求: 给定要解决的问题、当前已经执行过的行为轨迹和接下来可
+Sending prompt to SGLang: 要求: 给定要解决的问题、当前已经执行过的行为轨迹和接下来可
+Sending prompt to SGLang: 要求: 给定要解决的问题、当前已经执行过的行为轨迹和接下来可
+Sending prompt to SGLang: 要求: 给定要解决的问题、当前已经执行过的行为轨迹和接下来可
+Sending prompt to SGLang: 要求: 给定要解决的问题、当前已经执行过的行为轨迹和接下来可
+Sending prompt to SGLang: 要求: 给定要解决的问题、当前已经执行过的行为轨迹和接下来可
+Sending prompt to SGLang: 要求: 给定要解决的问题、当前已经执行过的行为轨迹和接下来可
+Sending prompt to SGLang: 要求: 给定要解决的问题、当前已经执行过的行为轨迹和接下来可
+Sending prompt to SGLang: 要求: 给定要解决的问题、当前已经执行过的行为轨迹和接下来可
+Sending prompt to SGLang: 要求: 给定要解决的问题、当前已经执行过的行为轨迹和接下来可
+Sending prompt to SGLang: 要求: 给定要解决的问题、当前已经执行过的行为轨迹和接下来可
+Sending prompt to SGLang: 要求: 给定要解决的问题、当前已经执行过的行为轨迹和接下来可
+Sending prompt to SGLang: 要求: 给定要解决的问题、当前已经执行过的行为轨迹和接下来可
+Sending prompt to SGLang: 要求: 给定要解决的问题、当前已经执行过的行为轨迹和接下来可
+Sending prompt to SGLang: 要求: 给定要解决的问题、当前已经执行过的行为轨迹和接下来可
+Sending prompt to SGLang: 要求: 给定要解决的问题、当前已经执行过的行为轨迹和接下来可
+Sending prompt to SGLang: 要求: 给定要解决的问题、当前已经执行过的行为轨迹和接下来可
+Sending prompt to SGLang: 要求: 给定要解决的问题、当前已经执行过的行为轨迹和接下来可
+Sending prompt to SGLang: 要求: 给定要解决的问题、当前已经执行过的行为轨迹和接下来可
+Sending prompt to SGLang: 要求: 给定要解决的问题、当前已经执行过的行为轨迹和接下来可
+Sending prompt to SGLang: 要求: 给定要解决的问题、当前已经执行过的行为轨迹和接下来可
+Sending prompt to SGLang: 要求: 给定要解决的问题、当前已经执行过的行为轨迹和接下来可
+Sending prompt to SGLang: 要求: 给定要解决的问题、当前已经执行过的行为轨迹和接下来可
+Sending prompt to SGLang: 要求: 给定要解决的问题、当前已经执行过的行为轨迹和接下来可
+Sending prompt to SGLang: 要求: 给定要解决的问题、当前已经执行过的行为轨迹和接下来可
+Sending prompt to SGLang: 要求: 给定要解决的问题、当前已经执行过的行为轨迹和接下来可
+Sending prompt to SGLang: 要求: 给定要解决的问题、当前已经执行过的行为轨迹和接下来可
+Sending prompt to SGLang: 要求: 给定要解决的问题、当前已经执行过的行为轨迹和接下来可
+Sending prompt to SGLang: 要求: 给定要解决的问题、当前已经执行过的行为轨迹和接下来可
+Sending prompt to SGLang: 要求: 给定要解决的问题、当前已经执行过的行为轨迹和接下来可
+Sending prompt to SGLang: 要求: 给定要解决的问题、当前已经执行过的行为轨迹和接下来可
+Sending prompt to SGLang: 要求: 给定要解决的问题、当前已经执行过的行为轨迹和接下来可
+Sending prompt to SGLang: 要求: 给定要解决的问题、当前已经执行过的行为轨迹和接下来可
+Sending prompt to SGLang: 要求: 给定要解决的问题、当前已经执行过的行为轨迹和接下来可
+Sending prompt to SGLang: 要求: 给定要解决的问题、当前已经执行过的行为轨迹和接下来可
+Sending prompt to SGLang: 要求: 给定要解决的问题、当前已经执行过的行为轨迹和接下来可
+Sending prompt to SGLang: 要求: 给定要解决的问题、当前已经执行过的行为轨迹和接下来可
+Sending prompt to SGLang: 要求: 给定要解决的问题、当前已经执行过的行为轨迹和接下来可
+Sending prompt to SGLang: 要求: 给定要解决的问题、当前已经执行过的行为轨迹和接下来可
+Sending prompt to SGLang: 要求: 给定要解决的问题、当前已经执行过的行为轨迹和接下来可
+Sending prompt to SGLang: 要求: 给定要解决的问题、当前已经执行过的行为轨迹和接下来可
+Sending prompt to SGLang: 要求: 给定要解决的问题、当前已经执行过的行为轨迹和接下来可
+Sending prompt to SGLang: 要求: 给定要解决的问题、当前已经执行过的行为轨迹和接下来可
+Sending prompt to SGLang: 要求: 给定要解决的问题、当前已经执行过的行为轨迹和接下来可
+Sending prompt to SGLang: 要求: 给定要解决的问题、当前已经执行过的行为轨迹和接下来可
+Sending prompt to SGLang: 要求: 给定要解决的问题、当前已经执行过的行为轨迹和接下来可
+Sending prompt to SGLang: 要求: 给定要解决的问题、当前已经执行过的行为轨迹和接下来可
+Sending prompt to SGLang: 要求: 给定要解决的问题、当前已经执行过的行为轨迹和接下来可
+Sending prompt to SGLang: 要求: 给定要解决的问题、当前已经执行过的行为轨迹和接下来可
+Sending prompt to SGLang: 要求: 给定要解决的问题、当前已经执行过的行为轨迹和接下来可
+Sending prompt to SGLang: 要求: 给定要解决的问题、当前已经执行过的行为轨迹和接下来可
+Sending prompt to SGLang: 要求: 给定要解决的问题、当前已经执行过的行为轨迹和接下来可
+Sending prompt to SGLang: 要求: 给定要解决的问题、当前已经执行过的行为轨迹和接下来可
+Sending prompt to SGLang: 要求: 给定要解决的问题、当前已经执行过的行为轨迹和接下来可
+Sending prompt to SGLang: 要求: 给定要解决的问题、当前已经执行过的行为轨迹和接下来可
+Sending prompt to SGLang: 要求: 给定要解决的问题、当前已经执行过的行为轨迹和接下来可
+Sending prompt to SGLang: 要求: 给定要解决的问题、当前已经执行过的行为轨迹和接下来可
+Sending prompt to SGLang: 要求: 给定要解决的问题、当前已经执行过的行为轨迹和接下来可
+Sending prompt to SGLang: 要求: 给定要解决的问题、当前已经执行过的行为轨迹和接下来可
+Sending prompt to SGLang: 要求: 给定要解决的问题、当前已经执行过的行为轨迹和接下来可
+Sending prompt to SGLang: 要求: 给定要解决的问题、当前已经执行过的行为轨迹和接下来可
+Sending prompt to SGLang: 要求: 给定要解决的问题、当前已经执行过的行为轨迹和接下来可
+Sending prompt to SGLang: 要求: 给定要解决的问题、当前已经执行过的行为轨迹和接下来可
+Sending prompt to SGLang: 要求: 给定要解决的问题、当前已经执行过的行为轨迹和接下来可
+Sending prompt to SGLang: 要求: 给定要解决的问题、当前已经执行过的行为轨迹和接下来可
+Sending prompt to SGLang: 要求: 给定要解决的问题、当前已经执行过的行为轨迹和接下来可
+Sending prompt to SGLang: 要求: 给定要解决的问题、当前已经执行过的行为轨迹和接下来可
+Sending prompt to SGLang: 要求: 给定要解决的问题、当前已经执行过的行为轨迹和接下来可
+Sending prompt to SGLang: 要求: 给定要解决的问题、当前已经执行过的行为轨迹和接下来可
+Sending prompt to SGLang: 要求: 给定要解决的问题、当前已经执行过的行为轨迹和接下来可
+Sending prompt to SGLang: 要求: 给定要解决的问题、当前已经执行过的行为轨迹和接下来可
+Sending prompt to SGLang: 要求: 给定要解决的问题、当前已经执行过的行为轨迹和接下来可
+Sending prompt to SGLang: 要求: 给定要解决的问题、当前已经执行过的行为轨迹和接下来可
+Sending prompt to SGLang: 要求: 给定要解决的问题、当前已经执行过的行为轨迹和接下来可
+Sending prompt to SGLang: 要求: 给定要解决的问题、当前已经执行过的行为轨迹和接下来可
+Sending prompt to SGLang: 要求: 给定要解决的问题、当前已经执行过的行为轨迹和接下来可
+Sending prompt to SGLang: 要求: 给定要解决的问题、当前已经执行过的行为轨迹和接下来可
+Sending prompt to SGLang: 要求: 给定要解决的问题、当前已经执行过的行为轨迹和接下来可
+Sending prompt to SGLang: 要求: 给定要解决的问题、当前已经执行过的行为轨迹和接下来可
+Sending prompt to SGLang: 要求: 给定要解决的问题、当前已经执行过的行为轨迹和接下来可
+Sending prompt to SGLang: 要求: 给定要解决的问题、当前已经执行过的行为轨迹和接下来可
+Sending prompt to SGLang: 要求: 给定要解决的问题、当前已经执行过的行为轨迹和接下来可
+Sending prompt to SGLang: 要求: 给定要解决的问题、当前已经执行过的行为轨迹和接下来可
+Sending prompt to SGLang: 要求: 给定要解决的问题、当前已经执行过的行为轨迹和接下来可
+Sending prompt to SGLang: 要求: 给定要解决的问题、当前已经执行过的行为轨迹和接下来可
+Sending prompt to SGLang: 要求: 给定要解决的问题、当前已经执行过的行为轨迹和接下来可
+预测完成，结果已保存到: results/deepresearch/plan_zh/L56-D1920-qwen_gdn_qwen2-e1-nh6-hd64-nvh30-A0-S4096-step1-mix2b-token9.2B-rwkv-54-hf-A7-0_8_16_24_32_40_48.jsonl
+Namespace(save_dir='results', dataset='deepresearch', task='summ_ans_en', model='/mnt/yulan_pretrain/gaoyanzipeng/models/distill/L56-D1920-qwen_gdn_qwen2-e1-nh6-hd64-nvh30-A0-S4096-step1-mix2b-token9.2B/rwkv-54-hf-A7-0_8_16_24_32_40_48', backend='sglang', tensor_parallel_size=2, batch_size=500, max_workers=8, no_use_batch=False)
+L56-D1920-qwen_gdn_qwen2-e1-nh6-hd64-nvh30-A0-S4096-step1-mix2b-token9.2B-rwkv-54-hf-A7-0_8_16_24_32_40_48
+正在从 '/mnt/yulan_pretrain/gaoyanzipeng/models/distill/L56-D1920-qwen_gdn_qwen2-e1-nh6-hd64-nvh30-A0-S4096-step1-mix2b-token9.2B/rwkv-54-hf-A7-0_8_16_24_32_40_48' 加载Tokenizer...
+使用后端: sglang
+正在初始化SGLang API客户端，目标URL: http://0.0.0.0:7664/v1
+使用批量处理模式，batch_size=500
+SGLang使用多线程并发，max_workers=8
+Processing deepresearch/summ_ans_en batch 0 of 1
+Processing SGLang batch (8 workers):   0%|          | 0/1 [00:00<?, ?it/s]Processing SGLang batch (8 workers): 100%|██████████| 1/1 [00:01<00:00,  1.39s/it]Processing SGLang batch (8 workers): 100%|██████████| 1/1 [00:01<00:00,  1.40s/it]
+Sending prompt to SGLang: Request: Get the answer to the
+预测完成，结果已保存到: results/deepresearch/summ_ans_en/L56-D1920-qwen_gdn_qwen2-e1-nh6-hd64-nvh30-A0-S4096-step1-mix2b-token9.2B-rwkv-54-hf-A7-0_8_16_24_32_40_48.jsonl
+Namespace(save_dir='results', dataset='deepresearch', task='summ_ans_zh', model='/mnt/yulan_pretrain/gaoyanzipeng/models/distill/L56-D1920-qwen_gdn_qwen2-e1-nh6-hd64-nvh30-A0-S4096-step1-mix2b-token9.2B/rwkv-54-hf-A7-0_8_16_24_32_40_48', backend='sglang', tensor_parallel_size=2, batch_size=500, max_workers=8, no_use_batch=False)
+L56-D1920-qwen_gdn_qwen2-e1-nh6-hd64-nvh30-A0-S4096-step1-mix2b-token9.2B-rwkv-54-hf-A7-0_8_16_24_32_40_48
+正在从 '/mnt/yulan_pretrain/gaoyanzipeng/models/distill/L56-D1920-qwen_gdn_qwen2-e1-nh6-hd64-nvh30-A0-S4096-step1-mix2b-token9.2B/rwkv-54-hf-A7-0_8_16_24_32_40_48' 加载Tokenizer...
+使用后端: sglang
+正在初始化SGLang API客户端，目标URL: http://0.0.0.0:7664/v1
+使用批量处理模式，batch_size=500
+SGLang使用多线程并发，max_workers=8
+Processing deepresearch/summ_ans_zh batch 0 of 1
+Processing SGLang batch (8 workers):   0%|          | 0/12 [00:00<?, ?it/s]Processing SGLang batch (8 workers):   8%|▊         | 1/12 [00:04<00:50,  4.62s/it]Processing SGLang batch (8 workers):  42%|████▏     | 5/12 [00:04<00:05,  1.38it/s]Processing SGLang batch (8 workers):  75%|███████▌  | 9/12 [00:07<00:02,  1.44it/s]Processing SGLang batch (8 workers): 100%|██████████| 12/12 [00:07<00:00,  1.60it/s]
+Sending prompt to SGLang: 要求: 从给定的搜索轨迹中总结问题的答案
+问题: 2013年
+Sending prompt to SGLang: 要求: 从给定的搜索轨迹中总结问题的答案
+问题: 2013年
+Sending prompt to SGLang: 要求: 从给定的搜索轨迹中总结问题的答案
+问题: 2013年
+Sending prompt to SGLang: 要求: 从给定的搜索轨迹中总结问题的答案
+问题: 2013年
+Sending prompt to SGLang: 要求: 从给定的搜索轨迹中总结问题的答案
+问题: 2013年
+Sending prompt to SGLang: 要求: 从给定的搜索轨迹中总结问题的答案
+问题: 2013年
+Sending prompt to SGLang: 要求: 从给定的搜索轨迹中总结问题的答案
+问题: 2013年
+Sending prompt to SGLang: 要求: 从给定的搜索轨迹中总结问题的答案
+问题: 2013年
+Sending prompt to SGLang: 要求: 从给定的搜索轨迹中总结问题的答案
+问题: 2013年
+Sending prompt to SGLang: 要求: 从给定的搜索轨迹中总结问题的答案
+问题: 2013年
+Sending prompt to SGLang: 要求: 从给定的搜索轨迹中总结问题的答案
+问题: 2013年
+Sending prompt to SGLang: 要求: 从给定的搜索轨迹中总结问题的答案
+问题: 2013年
+预测完成，结果已保存到: results/deepresearch/summ_ans_zh/L56-D1920-qwen_gdn_qwen2-e1-nh6-hd64-nvh30-A0-S4096-step1-mix2b-token9.2B-rwkv-54-hf-A7-0_8_16_24_32_40_48.jsonl
+Namespace(save_dir='results', dataset='deepresearch', task='openend_plan_en', model='/mnt/yulan_pretrain/gaoyanzipeng/models/distill/L56-D1920-qwen_gdn_qwen2-e1-nh6-hd64-nvh30-A0-S4096-step1-mix2b-token9.2B/rwkv-54-hf-A7-0_8_16_24_32_40_48', backend='sglang', tensor_parallel_size=2, batch_size=500, max_workers=8, no_use_batch=False)
+L56-D1920-qwen_gdn_qwen2-e1-nh6-hd64-nvh30-A0-S4096-step1-mix2b-token9.2B-rwkv-54-hf-A7-0_8_16_24_32_40_48
+results/deepresearch/openend_plan_en/L56-D1920-qwen_gdn_qwen2-e1-nh6-hd64-nvh30-A0-S4096-step1-mix2b-token9.2B-rwkv-54-hf-A7-0_8_16_24_32_40_48.jsonl 所有数据都已处理过，没有新的数据需要预测。
+Namespace(save_dir='results', dataset='deepresearch', task='openend_citation_en', model='/mnt/yulan_pretrain/gaoyanzipeng/models/distill/L56-D1920-qwen_gdn_qwen2-e1-nh6-hd64-nvh30-A0-S4096-step1-mix2b-token9.2B/rwkv-54-hf-A7-0_8_16_24_32_40_48', backend='sglang', tensor_parallel_size=2, batch_size=500, max_workers=8, no_use_batch=False)
+L56-D1920-qwen_gdn_qwen2-e1-nh6-hd64-nvh30-A0-S4096-step1-mix2b-token9.2B-rwkv-54-hf-A7-0_8_16_24_32_40_48
+results/deepresearch/openend_citation_en/L56-D1920-qwen_gdn_qwen2-e1-nh6-hd64-nvh30-A0-S4096-step1-mix2b-token9.2B-rwkv-54-hf-A7-0_8_16_24_32_40_48.jsonl 所有数据都已处理过，没有新的数据需要预测。
+Namespace(save_dir='results', dataset='deepresearch', task='openend_citation_zh', model='/mnt/yulan_pretrain/gaoyanzipeng/models/distill/L56-D1920-qwen_gdn_qwen2-e1-nh6-hd64-nvh30-A0-S4096-step1-mix2b-token9.2B/rwkv-54-hf-A7-0_8_16_24_32_40_48', backend='sglang', tensor_parallel_size=2, batch_size=500, max_workers=8, no_use_batch=False)
+L56-D1920-qwen_gdn_qwen2-e1-nh6-hd64-nvh30-A0-S4096-step1-mix2b-token9.2B-rwkv-54-hf-A7-0_8_16_24_32_40_48
+results/deepresearch/openend_citation_zh/L56-D1920-qwen_gdn_qwen2-e1-nh6-hd64-nvh30-A0-S4096-step1-mix2b-token9.2B-rwkv-54-hf-A7-0_8_16_24_32_40_48.jsonl 所有数据都已处理过，没有新的数据需要预测。
+Namespace(save_dir='results', dataset='deepresearch', task='openend_quality_en', model='/mnt/yulan_pretrain/gaoyanzipeng/models/distill/L56-D1920-qwen_gdn_qwen2-e1-nh6-hd64-nvh30-A0-S4096-step1-mix2b-token9.2B/rwkv-54-hf-A7-0_8_16_24_32_40_48', backend='sglang', tensor_parallel_size=2, batch_size=500, max_workers=8, no_use_batch=False)
+L56-D1920-qwen_gdn_qwen2-e1-nh6-hd64-nvh30-A0-S4096-step1-mix2b-token9.2B-rwkv-54-hf-A7-0_8_16_24_32_40_48
+正在从 '/mnt/yulan_pretrain/gaoyanzipeng/models/distill/L56-D1920-qwen_gdn_qwen2-e1-nh6-hd64-nvh30-A0-S4096-step1-mix2b-token9.2B/rwkv-54-hf-A7-0_8_16_24_32_40_48' 加载Tokenizer...
+使用后端: sglang
+正在初始化SGLang API客户端，目标URL: http://0.0.0.0:7664/v1
+使用批量处理模式，batch_size=500
+SGLang使用多线程并发，max_workers=8
+Processing deepresearch/openend_quality_en batch 0 of 1
+Processing SGLang batch (8 workers):   0%|          | 0/101 [00:00<?, ?it/s]Processing SGLang batch (8 workers):   1%|          | 1/101 [00:06<11:02,  6.62s/it]Processing SGLang batch (8 workers):   2%|▏         | 2/101 [00:08<06:00,  3.64s/it]Processing SGLang batch (8 workers):   3%|▎         | 3/101 [00:09<04:23,  2.69s/it]Processing SGLang batch (8 workers):   4%|▍         | 4/101 [00:11<03:37,  2.25s/it]Processing SGLang batch (8 workers):   5%|▍         | 5/101 [00:12<03:12,  2.01s/it]Processing SGLang batch (8 workers):   6%|▌         | 6/101 [00:14<02:56,  1.86s/it]Processing SGLang batch (8 workers):   7%|▋         | 7/101 [00:16<02:46,  1.77s/it]Processing SGLang batch (8 workers):   8%|▊         | 8/101 [00:17<02:39,  1.72s/it]Processing SGLang batch (8 workers):   9%|▉         | 9/101 [00:18<02:22,  1.55s/it]Processing SGLang batch (8 workers):  10%|▉         | 10/101 [00:20<02:21,  1.55s/it]Processing SGLang batch (8 workers):  11%|█         | 11/101 [00:21<02:20,  1.56s/it]Processing SGLang batch (8 workers):  12%|█▏        | 12/101 [00:23<02:19,  1.56s/it]Processing SGLang batch (8 workers):  13%|█▎        | 13/101 [00:25<02:17,  1.56s/it]Processing SGLang batch (8 workers):  14%|█▍        | 14/101 [00:26<02:15,  1.56s/it]Processing SGLang batch (8 workers):  15%|█▍        | 15/101 [00:28<02:14,  1.56s/it]Processing SGLang batch (8 workers):  16%|█▌        | 16/101 [00:29<02:13,  1.57s/it]Processing SGLang batch (8 workers):  17%|█▋        | 17/101 [00:31<02:02,  1.46s/it]Processing SGLang batch (8 workers):  18%|█▊        | 18/101 [00:32<02:03,  1.49s/it]Processing SGLang batch (8 workers):  19%|█▉        | 19/101 [00:34<02:04,  1.51s/it]Processing SGLang batch (8 workers):  20%|█▉        | 20/101 [00:35<02:03,  1.53s/it]Processing SGLang batch (8 workers):  21%|██        | 21/101 [00:37<02:03,  1.54s/it]Processing SGLang batch (8 workers):  22%|██▏       | 22/101 [00:38<02:03,  1.56s/it]Processing SGLang batch (8 workers):  23%|██▎       | 23/101 [00:40<02:02,  1.57s/it]Processing SGLang batch (8 workers):  24%|██▍       | 24/101 [00:42<02:00,  1.57s/it]Processing SGLang batch (8 workers):  25%|██▍       | 25/101 [00:43<01:50,  1.45s/it]Processing SGLang batch (8 workers):  26%|██▌       | 26/101 [00:44<01:51,  1.49s/it]Processing SGLang batch (8 workers):  27%|██▋       | 27/101 [00:46<01:52,  1.51s/it]Processing SGLang batch (8 workers):  28%|██▊       | 28/101 [00:47<01:51,  1.53s/it]Processing SGLang batch (8 workers):  29%|██▊       | 29/101 [00:49<01:51,  1.54s/it]Processing SGLang batch (8 workers):  30%|██▉       | 30/101 [00:51<01:50,  1.55s/it]Processing SGLang batch (8 workers):  31%|███       | 31/101 [00:52<01:49,  1.56s/it]Processing SGLang batch (8 workers):  32%|███▏      | 32/101 [00:54<01:48,  1.57s/it]Processing SGLang batch (8 workers):  33%|███▎      | 33/101 [00:55<01:47,  1.58s/it]Processing SGLang batch (8 workers):  34%|███▎      | 34/101 [00:57<01:37,  1.46s/it]Processing SGLang batch (8 workers):  35%|███▍      | 35/101 [00:58<01:38,  1.49s/it]Processing SGLang batch (8 workers):  36%|███▌      | 36/101 [01:00<01:38,  1.52s/it]Processing SGLang batch (8 workers):  37%|███▋      | 37/101 [01:01<01:38,  1.53s/it]Processing SGLang batch (8 workers):  38%|███▊      | 38/101 [01:03<01:37,  1.55s/it]Processing SGLang batch (8 workers):  39%|███▊      | 39/101 [01:04<01:36,  1.56s/it]Processing SGLang batch (8 workers):  40%|███▉      | 40/101 [01:06<01:36,  1.57s/it]Processing SGLang batch (8 workers):  41%|████      | 41/101 [01:08<01:34,  1.58s/it]Processing SGLang batch (8 workers):  42%|████▏     | 42/101 [01:09<01:26,  1.47s/it]Processing SGLang batch (8 workers):  43%|████▎     | 43/101 [01:10<01:26,  1.50s/it]Processing SGLang batch (8 workers):  44%|████▎     | 44/101 [01:12<01:26,  1.52s/it]Processing SGLang batch (8 workers):  45%|████▍     | 45/101 [01:14<01:26,  1.54s/it]Processing SGLang batch (8 workers):  46%|████▌     | 46/101 [01:15<01:25,  1.55s/it]Processing SGLang batch (8 workers):  47%|████▋     | 47/101 [01:17<01:24,  1.57s/it]Processing SGLang batch (8 workers):  48%|████▊     | 48/101 [01:18<01:23,  1.58s/it]Processing SGLang batch (8 workers):  49%|████▊     | 49/101 [01:20<01:22,  1.58s/it]Processing SGLang batch (8 workers):  50%|████▉     | 50/101 [01:21<01:14,  1.47s/it]Processing SGLang batch (8 workers):  50%|█████     | 51/101 [01:23<01:15,  1.51s/it]Processing SGLang batch (8 workers):  51%|█████▏    | 52/101 [01:24<01:14,  1.53s/it]Processing SGLang batch (8 workers):  52%|█████▏    | 53/101 [01:26<01:14,  1.55s/it]Processing SGLang batch (8 workers):  53%|█████▎    | 54/101 [01:28<01:13,  1.56s/it]Processing SGLang batch (8 workers):  54%|█████▍    | 55/101 [01:29<01:12,  1.58s/it]Processing SGLang batch (8 workers):  55%|█████▌    | 56/101 [01:31<01:11,  1.59s/it]Processing SGLang batch (8 workers):  56%|█████▋    | 57/101 [01:32<01:10,  1.59s/it]Processing SGLang batch (8 workers):  57%|█████▋    | 58/101 [01:34<01:03,  1.48s/it]Processing SGLang batch (8 workers):  58%|█████▊    | 59/101 [01:35<01:03,  1.51s/it]Processing SGLang batch (8 workers):  59%|█████▉    | 60/101 [01:37<01:02,  1.54s/it]Processing SGLang batch (8 workers):  60%|██████    | 61/101 [01:38<01:02,  1.55s/it]Processing SGLang batch (8 workers):  61%|██████▏   | 62/101 [01:40<01:01,  1.56s/it]Processing SGLang batch (8 workers):  62%|██████▏   | 63/101 [01:42<00:59,  1.57s/it]Processing SGLang batch (8 workers):  63%|██████▎   | 64/101 [01:43<00:58,  1.59s/it]Processing SGLang batch (8 workers):  64%|██████▍   | 65/101 [01:45<00:57,  1.59s/it]Processing SGLang batch (8 workers):  65%|██████▌   | 66/101 [01:46<00:55,  1.59s/it]Processing SGLang batch (8 workers):  66%|██████▋   | 67/101 [01:47<00:49,  1.47s/it]Processing SGLang batch (8 workers):  67%|██████▋   | 68/101 [01:49<00:49,  1.51s/it]Processing SGLang batch (8 workers):  68%|██████▊   | 69/101 [01:51<00:49,  1.53s/it]Processing SGLang batch (8 workers):  69%|██████▉   | 70/101 [01:52<00:48,  1.55s/it]Processing SGLang batch (8 workers):  70%|███████   | 71/101 [01:54<00:46,  1.56s/it]Processing SGLang batch (8 workers):  71%|███████▏  | 72/101 [01:55<00:45,  1.57s/it]Processing SGLang batch (8 workers):  72%|███████▏  | 73/101 [01:57<00:44,  1.57s/it]Processing SGLang batch (8 workers):  73%|███████▎  | 74/101 [01:59<00:42,  1.58s/it]Processing SGLang batch (8 workers):  74%|███████▍  | 75/101 [02:00<00:38,  1.46s/it]Processing SGLang batch (8 workers):  75%|███████▌  | 76/101 [02:01<00:37,  1.51s/it]Processing SGLang batch (8 workers):  76%|███████▌  | 77/101 [02:03<00:36,  1.54s/it]Processing SGLang batch (8 workers):  77%|███████▋  | 78/101 [02:05<00:35,  1.56s/it]Processing SGLang batch (8 workers):  78%|███████▊  | 79/101 [02:06<00:34,  1.57s/it]Processing SGLang batch (8 workers):  79%|███████▉  | 80/101 [02:08<00:33,  1.58s/it]Processing SGLang batch (8 workers):  80%|████████  | 81/101 [02:09<00:31,  1.58s/it]Processing SGLang batch (8 workers):  81%|████████  | 82/101 [02:11<00:30,  1.59s/it]Processing SGLang batch (8 workers):  82%|████████▏ | 83/101 [02:12<00:26,  1.48s/it]Processing SGLang batch (8 workers):  83%|████████▎ | 84/101 [02:14<00:25,  1.51s/it]Processing SGLang batch (8 workers):  84%|████████▍ | 85/101 [02:15<00:24,  1.53s/it]Processing SGLang batch (8 workers):  85%|████████▌ | 86/101 [02:17<00:23,  1.55s/it]Processing SGLang batch (8 workers):  86%|████████▌ | 87/101 [02:19<00:21,  1.56s/it]Processing SGLang batch (8 workers):  87%|████████▋ | 88/101 [02:20<00:20,  1.57s/it]Processing SGLang batch (8 workers):  88%|████████▊ | 89/101 [02:22<00:18,  1.58s/it]Processing SGLang batch (8 workers):  89%|████████▉ | 90/101 [02:23<00:17,  1.59s/it]Processing SGLang batch (8 workers):  90%|█████████ | 91/101 [02:25<00:14,  1.47s/it]Processing SGLang batch (8 workers):  91%|█████████ | 92/101 [02:26<00:13,  1.51s/it]Processing SGLang batch (8 workers):  92%|█████████▏| 93/101 [02:28<00:12,  1.53s/it]Processing SGLang batch (8 workers):  93%|█████████▎| 94/101 [02:29<00:10,  1.55s/it]Processing SGLang batch (8 workers):  94%|█████████▍| 95/101 [02:31<00:09,  1.57s/it]Processing SGLang batch (8 workers):  95%|█████████▌| 96/101 [02:33<00:07,  1.57s/it]Processing SGLang batch (8 workers):  96%|█████████▌| 97/101 [02:34<00:06,  1.58s/it]Processing SGLang batch (8 workers):  97%|█████████▋| 98/101 [02:36<00:04,  1.60s/it]Processing SGLang batch (8 workers):  98%|█████████▊| 99/101 [02:37<00:02,  1.37s/it]Processing SGLang batch (8 workers): 100%|██████████| 101/101 [02:37<00:00,  1.56s/it]
+警告: Prompt长度 38969 超过最大长度 31768，正在截断...
+截断后长度: 31768 tokens
+Sending prompt to SGLang: Request: Below are four report
+警告: Prompt长度 45689 超过最大长度 31768，正在截断...
+截断后长度: 31768 tokens
+Sending prompt to SGLang: Request: Below are four report
+警告: Prompt长度 45868 超过最大长度 31768，正在截断...
+截断后长度: 31768 tokens
+Sending prompt to SGLang: Request: Below are four report
+警告: Prompt长度 45252 超过最大长度 31768，正在截断...
+截断后长度: 31768 tokens
+Sending prompt to SGLang: Request: Below are four report
+警告: Prompt长度 40991 超过最大长度 31768，正在截断...
+截断后长度: 31768 tokens
+Sending prompt to SGLang: Request: Below are four report
+警告: Prompt长度 49874 超过最大长度 31768，正在截断...
+截断后长度: 31768 tokens
+Sending prompt to SGLang: Request: Below are four report
+警告: Prompt长度 41322 超过最大长度 31768，正在截断...
+截断后长度: 31768 tokens
+Sending prompt to SGLang: Request: Below are four report
+警告: Prompt长度 47911 超过最大长度 31768，正在截断...
+截断后长度: 31768 tokens
+Sending prompt to SGLang: Request: Below are four report
+警告: Prompt长度 41381 超过最大长度 31768，正在截断...
+截断后长度: 31768 tokens
+Sending prompt to SGLang: Request: Below are four report
+警告: Prompt长度 40162 超过最大长度 31768，正在截断...
+截断后长度: 31768 tokens
+Sending prompt to SGLang: Request: Below are four report
+警告: Prompt长度 43551 超过最大长度 31768，正在截断...
+截断后长度: 31768 tokens
+Sending prompt to SGLang: Request: Below are four report
+警告: Prompt长度 35998 超过最大长度 31768，正在截断...
+截断后长度: 31768 tokens
+Sending prompt to SGLang: Request: Below are four report
+警告: Prompt长度 39710 超过最大长度 31768，正在截断...
+截断后长度: 31768 tokens
+Sending prompt to SGLang: Request: Below are four report
+警告: Prompt长度 46793 超过最大长度 31768，正在截断...
+截断后长度: 31768 tokens
+Sending prompt to SGLang: Request: Below are four report
+警告: Prompt长度 51223 超过最大长度 31768，正在截断...
+截断后长度: 31768 tokens
+Sending prompt to SGLang: Request: Below are four report
+警告: Prompt长度 45795 超过最大长度 31768，正在截断...
+截断后长度: 31768 tokens
+Sending prompt to SGLang: Request: Below are four report
+警告: Prompt长度 38216 超过最大长度 31768，正在截断...
+截断后长度: 31768 tokens
+Sending prompt to SGLang: Request: Below are four report
+警告: Prompt长度 50195 超过最大长度 31768，正在截断...
+截断后长度: 31768 tokens
+Sending prompt to SGLang: Request: Below are four report
+警告: Prompt长度 50047 超过最大长度 31768，正在截断...
+截断后长度: 31768 tokens
+Sending prompt to SGLang: Request: Below are four report
+警告: Prompt长度 44492 超过最大长度 31768，正在截断...
+截断后长度: 31768 tokens
+Sending prompt to SGLang: Request: Below are four report
+警告: Prompt长度 42418 超过最大长度 31768，正在截断...
+截断后长度: 31768 tokens
+Sending prompt to SGLang: Request: Below are four report
+警告: Prompt长度 44613 超过最大长度 31768，正在截断...
+截断后长度: 31768 tokens
+Sending prompt to SGLang: Request: Below are four report
+警告: Prompt长度 39912 超过最大长度 31768，正在截断...
+截断后长度: 31768 tokens
+Sending prompt to SGLang: Request: Below are four report
+警告: Prompt长度 41814 超过最大长度 31768，正在截断...
+截断后长度: 31768 tokens
+Sending prompt to SGLang: Request: Below are four report
+警告: Prompt长度 39990 超过最大长度 31768，正在截断...
+截断后长度: 31768 tokens
+Sending prompt to SGLang: Request: Below are four report
+警告: Prompt长度 39581 超过最大长度 31768，正在截断...
+截断后长度: 31768 tokens
+Sending prompt to SGLang: Request: Below are four report
+警告: Prompt长度 38231 超过最大长度 31768，正在截断...
+截断后长度: 31768 tokens
+Sending prompt to SGLang: Request: Below are four report
+警告: Prompt长度 48966 超过最大长度 31768，正在截断...
+截断后长度: 31768 tokens
+Sending prompt to SGLang: Request: Below are four report
+警告: Prompt长度 46976 超过最大长度 31768，正在截断...
+截断后长度: 31768 tokens
+Sending prompt to SGLang: Request: Below are four report
+警告: Prompt长度 34959 超过最大长度 31768，正在截断...
+截断后长度: 31768 tokens
+Sending prompt to SGLang: Request: Below are four report
+警告: Prompt长度 40357 超过最大长度 31768，正在截断...
+截断后长度: 31768 tokens
+Sending prompt to SGLang: Request: Below are four report
+警告: Prompt长度 53859 超过最大长度 31768，正在截断...
+截断后长度: 31768 tokens
+Sending prompt to SGLang: Request: Below are four report
+警告: Prompt长度 45154 超过最大长度 31768，正在截断...
+截断后长度: 31768 tokens
+Sending prompt to SGLang: Request: Below are four report
+警告: Prompt长度 42590 超过最大长度 31768，正在截断...
+截断后长度: 31767 tokens
+Sending prompt to SGLang: Request: Below are four report
+警告: Prompt长度 39354 超过最大长度 31768，正在截断...
+截断后长度: 31768 tokens
+Sending prompt to SGLang: Request: Below are four report
+警告: Prompt长度 45733 超过最大长度 31768，正在截断...
+截断后长度: 31768 tokens
+Sending prompt to SGLang: Request: Below are four report
+警告: Prompt长度 42008 超过最大长度 31768，正在截断...
+截断后长度: 31768 tokens
+Sending prompt to SGLang: Request: Below are four report
+警告: Prompt长度 39784 超过最大长度 31768，正在截断...
+截断后长度: 31768 tokens
+Sending prompt to SGLang: Request: Below are four report
+警告: Prompt长度 41746 超过最大长度 31768，正在截断...
+截断后长度: 31768 tokens
+Sending prompt to SGLang: Request: Below are four report
+警告: Prompt长度 46735 超过最大长度 31768，正在截断...
+截断后长度: 31768 tokens
+Sending prompt to SGLang: Request: Below are four report
+警告: Prompt长度 43373 超过最大长度 31768，正在截断...
+截断后长度: 31768 tokens
+Sending prompt to SGLang: Request: Below are four report
+警告: Prompt长度 46966 超过最大长度 31768，正在截断...
+截断后长度: 31768 tokens
+Sending prompt to SGLang: Request: Below are four report
+警告: Prompt长度 44619 超过最大长度 31768，正在截断...
+截断后长度: 31768 tokens
+Sending prompt to SGLang: Request: Below are four report
+警告: Prompt长度 52287 超过最大长度 31768，正在截断...
+截断后长度: 31768 tokens
+Sending prompt to SGLang: Request: Below are four report
+警告: Prompt长度 52099 超过最大长度 31768，正在截断...
+截断后长度: 31768 tokens
+Sending prompt to SGLang: Request: Below are four report
+警告: Prompt长度 40001 超过最大长度 31768，正在截断...
+截断后长度: 31768 tokens
+Sending prompt to SGLang: Request: Below are four report
+警告: Prompt长度 44355 超过最大长度 31768，正在截断...
+截断后长度: 31768 tokens
+Sending prompt to SGLang: Request: Below are four report
+警告: Prompt长度 44724 超过最大长度 31768，正在截断...
+截断后长度: 31768 tokens
+Sending prompt to SGLang: Request: Below are four report
+警告: Prompt长度 37707 超过最大长度 31768，正在截断...
+截断后长度: 31768 tokens
+Sending prompt to SGLang: Request: Below are four report
+警告: Prompt长度 39091 超过最大长度 31768，正在截断...
+截断后长度: 31768 tokens
+Sending prompt to SGLang: Request: Below are four report
+警告: Prompt长度 39007 超过最大长度 31768，正在截断...
+截断后长度: 31768 tokens
+Sending prompt to SGLang: Request: Below are four report
+警告: Prompt长度 39312 超过最大长度 31768，正在截断...
+截断后长度: 31768 tokens
+Sending prompt to SGLang: Request: Below are four report
+警告: Prompt长度 41557 超过最大长度 31768，正在截断...
+截断后长度: 31768 tokens
+Sending prompt to SGLang: Request: Below are four report
+警告: Prompt长度 49593 超过最大长度 31768，正在截断...
+截断后长度: 31768 tokens
+Sending prompt to SGLang: Request: Below are four report
+警告: Prompt长度 37835 超过最大长度 31768，正在截断...
+截断后长度: 31768 tokens
+Sending prompt to SGLang: Request: Below are four report
+警告: Prompt长度 48097 超过最大长度 31768，正在截断...
+截断后长度: 31768 tokens
+Sending prompt to SGLang: Request: Below are four report
+警告: Prompt长度 52581 超过最大长度 31768，正在截断...
+截断后长度: 31768 tokens
+Sending prompt to SGLang: Request: Below are four report
+警告: Prompt长度 49914 超过最大长度 31768，正在截断...
+截断后长度: 31768 tokens
+Sending prompt to SGLang: Request: Below are four report
+警告: Prompt长度 40629 超过最大长度 31768，正在截断...
+截断后长度: 31768 tokens
+Sending prompt to SGLang: Request: Below are four report
+警告: Prompt长度 43999 超过最大长度 31768，正在截断...
+截断后长度: 31768 tokens
+Sending prompt to SGLang: Request: Below are four report
+警告: Prompt长度 43931 超过最大长度 31768，正在截断...
+截断后长度: 31768 tokens
+Sending prompt to SGLang: Request: Below are four report
+警告: Prompt长度 44595 超过最大长度 31768，正在截断...
+截断后长度: 31768 tokens
+Sending prompt to SGLang: Request: Below are four report
+警告: Prompt长度 39447 超过最大长度 31768，正在截断...
+截断后长度: 31768 tokens
+Sending prompt to SGLang: Request: Below are four report
+警告: Prompt长度 39945 超过最大长度 31768，正在截断...
+截断后长度: 31768 tokens
+Sending prompt to SGLang: Request: Below are four report
+警告: Prompt长度 45603 超过最大长度 31768，正在截断...
+截断后长度: 31768 tokens
+Sending prompt to SGLang: Request: Below are four report
+警告: Prompt长度 47125 超过最大长度 31768，正在截断...
+截断后长度: 31768 tokens
+Sending prompt to SGLang: Request: Below are four report
+警告: Prompt长度 47031 超过最大长度 31768，正在截断...
+截断后长度: 31768 tokens
+Sending prompt to SGLang: Request: Below are four report
+警告: Prompt长度 48084 超过最大长度 31768，正在截断...
+截断后长度: 31767 tokens
+Sending prompt to SGLang: Request: Below are four report
+警告: Prompt长度 50741 超过最大长度 31768，正在截断...
+截断后长度: 31768 tokens
+Sending prompt to SGLang: Request: Below are four report
+警告: Prompt长度 46706 超过最大长度 31768，正在截断...
+截断后长度: 31768 tokens
+Sending prompt to SGLang: Request: Below are four report
+警告: Prompt长度 37276 超过最大长度 31768，正在截断...
+截断后长度: 31768 tokens
+Sending prompt to SGLang: Request: Below are four report
+警告: Prompt长度 41229 超过最大长度 31768，正在截断...
+截断后长度: 31768 tokens
+Sending prompt to SGLang: Request: Below are four report
+警告: Prompt长度 46653 超过最大长度 31768，正在截断...
+截断后长度: 31768 tokens
+Sending prompt to SGLang: Request: Below are four report
+警告: Prompt长度 40387 超过最大长度 31768，正在截断...
+截断后长度: 31768 tokens
+Sending prompt to SGLang: Request: Below are four report
+警告: Prompt长度 40579 超过最大长度 31768，正在截断...
+截断后长度: 31768 tokens
+Sending prompt to SGLang: Request: Below are four report
+警告: Prompt长度 40674 超过最大长度 31768，正在截断...
+截断后长度: 31768 tokens
+Sending prompt to SGLang: Request: Below are four report
+警告: Prompt长度 42414 超过最大长度 31768，正在截断...
+截断后长度: 31768 tokens
+Sending prompt to SGLang: Request: Below are four report
+警告: Prompt长度 49850 超过最大长度 31768，正在截断...
+截断后长度: 31768 tokens
+Sending prompt to SGLang: Request: Below are four report
+警告: Prompt长度 43929 超过最大长度 31768，正在截断...
+截断后长度: 31768 tokens
+Sending prompt to SGLang: Request: Below are four report
+警告: Prompt长度 47902 超过最大长度 31768，正在截断...
+截断后长度: 31768 tokens
+Sending prompt to SGLang: Request: Below are four report
+警告: Prompt长度 48829 超过最大长度 31768，正在截断...
+截断后长度: 31768 tokens
+Sending prompt to SGLang: Request: Below are four report
+警告: Prompt长度 51643 超过最大长度 31768，正在截断...
+截断后长度: 31768 tokens
+Sending prompt to SGLang: Request: Below are four report
+警告: Prompt长度 42110 超过最大长度 31768，正在截断...
+截断后长度: 31767 tokens
+Sending prompt to SGLang: Request: Below are four report
+警告: Prompt长度 43343 超过最大长度 31768，正在截断...
+截断后长度: 31768 tokens
+Sending prompt to SGLang: Request: Below are four report
+警告: Prompt长度 37634 超过最大长度 31768，正在截断...
+截断后长度: 31768 tokens
+Sending prompt to SGLang: Request: Below are four report
+警告: Prompt长度 39039 超过最大长度 31768，正在截断...
+截断后长度: 31768 tokens
+Sending prompt to SGLang: Request: Below are four report
+警告: Prompt长度 44847 超过最大长度 31768，正在截断...
+截断后长度: 31768 tokens
+Sending prompt to SGLang: Request: Below are four report
+警告: Prompt长度 40099 超过最大长度 31768，正在截断...
+截断后长度: 31768 tokens
+Sending prompt to SGLang: Request: Below are four report
+警告: Prompt长度 41695 超过最大长度 31768，正在截断...
+截断后长度: 31768 tokens
+Sending prompt to SGLang: Request: Below are four report
+警告: Prompt长度 40133 超过最大长度 31768，正在截断...
+截断后长度: 31768 tokens
+Sending prompt to SGLang: Request: Below are four report
+警告: Prompt长度 43785 超过最大长度 31768，正在截断...
+截断后长度: 31768 tokens
+Sending prompt to SGLang: Request: Below are four report
+警告: Prompt长度 49499 超过最大长度 31768，正在截断...
+截断后长度: 31768 tokens
+Sending prompt to SGLang: Request: Below are four report
+警告: Prompt长度 47078 超过最大长度 31768，正在截断...
+截断后长度: 31768 tokens
+Sending prompt to SGLang: Request: Below are four report
+警告: Prompt长度 49579 超过最大长度 31768，正在截断...
+截断后长度: 31768 tokens
+Sending prompt to SGLang: Request: Below are four report
+警告: Prompt长度 40156 超过最大长度 31768，正在截断...
+截断后长度: 31768 tokens
+Sending prompt to SGLang: Request: Below are four report
+警告: Prompt长度 44798 超过最大长度 31768，正在截断...
+截断后长度: 31768 tokens
+Sending prompt to SGLang: Request: Below are four report
+警告: Prompt长度 45190 超过最大长度 31768，正在截断...
+截断后长度: 31768 tokens
+Sending prompt to SGLang: Request: Below are four report
+警告: Prompt长度 39067 超过最大长度 31768，正在截断...
+截断后长度: 31768 tokens
+Sending prompt to SGLang: Request: Below are four report
+警告: Prompt长度 42455 超过最大长度 31768，正在截断...
+截断后长度: 31768 tokens
+Sending prompt to SGLang: Request: Below are four report
+警告: Prompt长度 42138 超过最大长度 31768，正在截断...
+截断后长度: 31768 tokens
+Sending prompt to SGLang: Request: Below are four report
+警告: Prompt长度 40795 超过最大长度 31768，正在截断...
+截断后长度: 31768 tokens
+Sending prompt to SGLang: Request: Below are four report
+预测完成，结果已保存到: results/deepresearch/openend_quality_en/L56-D1920-qwen_gdn_qwen2-e1-nh6-hd64-nvh30-A0-S4096-step1-mix2b-token9.2B-rwkv-54-hf-A7-0_8_16_24_32_40_48.jsonl
+Namespace(save_dir='results', dataset='deepresearch', task='openend_quality_zh', model='/mnt/yulan_pretrain/gaoyanzipeng/models/distill/L56-D1920-qwen_gdn_qwen2-e1-nh6-hd64-nvh30-A0-S4096-step1-mix2b-token9.2B/rwkv-54-hf-A7-0_8_16_24_32_40_48', backend='sglang', tensor_parallel_size=2, batch_size=500, max_workers=8, no_use_batch=False)
+L56-D1920-qwen_gdn_qwen2-e1-nh6-hd64-nvh30-A0-S4096-step1-mix2b-token9.2B-rwkv-54-hf-A7-0_8_16_24_32_40_48
+正在从 '/mnt/yulan_pretrain/gaoyanzipeng/models/distill/L56-D1920-qwen_gdn_qwen2-e1-nh6-hd64-nvh30-A0-S4096-step1-mix2b-token9.2B/rwkv-54-hf-A7-0_8_16_24_32_40_48' 加载Tokenizer...
+使用后端: sglang
+正在初始化SGLang API客户端，目标URL: http://0.0.0.0:7664/v1
+使用批量处理模式，batch_size=500
+SGLang使用多线程并发，max_workers=8
+Processing deepresearch/openend_quality_zh batch 0 of 1
+Processing SGLang batch (8 workers):   0%|          | 0/102 [00:00<?, ?it/s]Processing SGLang batch (8 workers):   1%|          | 1/102 [00:05<10:04,  5.99s/it]Processing SGLang batch (8 workers):   2%|▏         | 2/102 [00:07<05:15,  3.16s/it]Processing SGLang batch (8 workers):   3%|▎         | 3/102 [00:08<04:01,  2.44s/it]Processing SGLang batch (8 workers):   4%|▍         | 4/102 [00:09<03:10,  1.94s/it]Processing SGLang batch (8 workers):   5%|▍         | 5/102 [00:11<02:55,  1.81s/it]Processing SGLang batch (8 workers):   6%|▌         | 6/102 [00:13<02:47,  1.74s/it]Processing SGLang batch (8 workers):   7%|▋         | 7/102 [00:14<02:40,  1.69s/it]Processing SGLang batch (8 workers):   8%|▊         | 8/102 [00:15<02:23,  1.53s/it]Processing SGLang batch (8 workers):   9%|▉         | 9/102 [00:17<02:23,  1.54s/it]Processing SGLang batch (8 workers):  10%|▉         | 10/102 [00:19<02:23,  1.56s/it]Processing SGLang batch (8 workers):  11%|█         | 11/102 [00:20<02:11,  1.44s/it]Processing SGLang batch (8 workers):  12%|█▏        | 12/102 [00:21<02:13,  1.49s/it]Processing SGLang batch (8 workers):  13%|█▎        | 13/102 [00:22<02:03,  1.39s/it]Processing SGLang batch (8 workers):  14%|█▎        | 14/102 [00:24<02:07,  1.45s/it]Processing SGLang batch (8 workers):  15%|█▍        | 15/102 [00:25<01:59,  1.38s/it]Processing SGLang batch (8 workers):  16%|█▌        | 16/102 [00:27<02:04,  1.45s/it]Processing SGLang batch (8 workers):  17%|█▋        | 17/102 [00:28<02:06,  1.49s/it]Processing SGLang batch (8 workers):  18%|█▊        | 18/102 [00:30<02:08,  1.53s/it]Processing SGLang batch (8 workers):  19%|█▊        | 19/102 [00:31<01:58,  1.43s/it]Processing SGLang batch (8 workers):  20%|█▉        | 20/102 [00:32<01:51,  1.35s/it]Processing SGLang batch (8 workers):  21%|██        | 21/102 [00:34<01:55,  1.43s/it]Processing SGLang batch (8 workers):  22%|██▏       | 22/102 [00:35<01:48,  1.36s/it]Processing SGLang batch (8 workers):  23%|██▎       | 23/102 [00:36<01:42,  1.30s/it]Processing SGLang batch (8 workers):  24%|██▎       | 24/102 [00:38<01:48,  1.39s/it]Processing SGLang batch (8 workers):  25%|██▍       | 25/102 [00:39<01:42,  1.34s/it]Processing SGLang batch (8 workers):  25%|██▌       | 26/102 [00:41<01:47,  1.41s/it]Processing SGLang batch (8 workers):  26%|██▋       | 27/102 [00:42<01:50,  1.47s/it]Processing SGLang batch (8 workers):  27%|██▋       | 28/102 [00:44<01:42,  1.39s/it]Processing SGLang batch (8 workers):  28%|██▊       | 29/102 [00:45<01:37,  1.34s/it]Processing SGLang batch (8 workers):  29%|██▉       | 30/102 [00:46<01:42,  1.42s/it]Processing SGLang batch (8 workers):  30%|███       | 31/102 [00:48<01:44,  1.47s/it]Processing SGLang batch (8 workers):  31%|███▏      | 32/102 [00:50<01:45,  1.51s/it]Processing SGLang batch (8 workers):  32%|███▏      | 33/102 [00:51<01:46,  1.54s/it]Processing SGLang batch (8 workers):  33%|███▎      | 34/102 [00:53<01:46,  1.56s/it]Processing SGLang batch (8 workers):  34%|███▍      | 35/102 [00:55<01:45,  1.57s/it]Processing SGLang batch (8 workers):  35%|███▌      | 36/102 [00:56<01:36,  1.47s/it]Processing SGLang batch (8 workers):  36%|███▋      | 37/102 [00:57<01:38,  1.51s/it]Processing SGLang batch (8 workers):  37%|███▋      | 38/102 [00:59<01:38,  1.54s/it]Processing SGLang batch (8 workers):  38%|███▊      | 39/102 [01:01<01:38,  1.57s/it]Processing SGLang batch (8 workers):  39%|███▉      | 40/102 [01:02<01:30,  1.45s/it]Processing SGLang batch (8 workers):  40%|████      | 41/102 [01:03<01:31,  1.49s/it]Processing SGLang batch (8 workers):  41%|████      | 42/102 [01:05<01:24,  1.41s/it]Processing SGLang batch (8 workers):  42%|████▏     | 43/102 [01:06<01:26,  1.47s/it]Processing SGLang batch (8 workers):  43%|████▎     | 44/102 [01:08<01:27,  1.51s/it]Processing SGLang batch (8 workers):  44%|████▍     | 45/102 [01:09<01:27,  1.54s/it]Processing SGLang batch (8 workers):  45%|████▌     | 46/102 [01:11<01:26,  1.55s/it]Processing SGLang batch (8 workers):  46%|████▌     | 47/102 [01:13<01:26,  1.57s/it]Processing SGLang batch (8 workers):  47%|████▋     | 48/102 [01:14<01:18,  1.46s/it]Processing SGLang batch (8 workers):  48%|████▊     | 49/102 [01:15<01:19,  1.50s/it]Processing SGLang batch (8 workers):  49%|████▉     | 50/102 [01:17<01:19,  1.53s/it]Processing SGLang batch (8 workers):  50%|█████     | 51/102 [01:19<01:18,  1.55s/it]Processing SGLang batch (8 workers):  51%|█████     | 52/102 [01:20<01:18,  1.57s/it]Processing SGLang batch (8 workers):  52%|█████▏    | 53/102 [01:21<01:11,  1.46s/it]Processing SGLang batch (8 workers):  53%|█████▎    | 54/102 [01:23<01:12,  1.50s/it]Processing SGLang batch (8 workers):  54%|█████▍    | 55/102 [01:25<01:12,  1.53s/it]Processing SGLang batch (8 workers):  55%|█████▍    | 56/102 [01:26<01:12,  1.57s/it]Processing SGLang batch (8 workers):  56%|█████▌    | 57/102 [01:28<01:11,  1.58s/it]Processing SGLang batch (8 workers):  57%|█████▋    | 58/102 [01:29<01:09,  1.59s/it]Processing SGLang batch (8 workers):  58%|█████▊    | 59/102 [01:31<01:08,  1.59s/it]Processing SGLang batch (8 workers):  59%|█████▉    | 60/102 [01:33<01:07,  1.60s/it]Processing SGLang batch (8 workers):  60%|█████▉    | 61/102 [01:34<01:00,  1.48s/it]Processing SGLang batch (8 workers):  61%|██████    | 62/102 [01:35<00:55,  1.39s/it]Processing SGLang batch (8 workers):  62%|██████▏   | 63/102 [01:36<00:52,  1.33s/it]Processing SGLang batch (8 workers):  63%|██████▎   | 64/102 [01:38<00:53,  1.41s/it]Processing SGLang batch (8 workers):  64%|██████▎   | 65/102 [01:39<00:54,  1.48s/it]Processing SGLang batch (8 workers):  65%|██████▍   | 66/102 [01:41<00:49,  1.39s/it]Processing SGLang batch (8 workers):  66%|██████▌   | 67/102 [01:42<00:46,  1.33s/it]Processing SGLang batch (8 workers):  67%|██████▋   | 68/102 [01:43<00:48,  1.42s/it]Processing SGLang batch (8 workers):  68%|██████▊   | 69/102 [01:45<00:48,  1.48s/it]Processing SGLang batch (8 workers):  69%|██████▊   | 70/102 [01:47<00:48,  1.53s/it]Processing SGLang batch (8 workers):  70%|██████▉   | 71/102 [01:48<00:44,  1.43s/it]Processing SGLang batch (8 workers):  71%|███████   | 72/102 [01:50<00:44,  1.48s/it]Processing SGLang batch (8 workers):  72%|███████▏  | 73/102 [01:51<00:40,  1.39s/it]Processing SGLang batch (8 workers):  73%|███████▎  | 74/102 [01:52<00:37,  1.34s/it]Processing SGLang batch (8 workers):  74%|███████▎  | 75/102 [01:54<00:38,  1.42s/it]Processing SGLang batch (8 workers):  75%|███████▍  | 76/102 [01:55<00:38,  1.47s/it]Processing SGLang batch (8 workers):  75%|███████▌  | 77/102 [01:56<00:34,  1.39s/it]Processing SGLang batch (8 workers):  76%|███████▋  | 78/102 [01:58<00:35,  1.46s/it]Processing SGLang batch (8 workers):  77%|███████▋  | 79/102 [02:00<00:34,  1.50s/it]Processing SGLang batch (8 workers):  78%|███████▊  | 80/102 [02:01<00:30,  1.40s/it]Processing SGLang batch (8 workers):  79%|███████▉  | 81/102 [02:02<00:28,  1.35s/it]Processing SGLang batch (8 workers):  80%|████████  | 82/102 [02:03<00:25,  1.30s/it]Processing SGLang batch (8 workers):  81%|████████▏ | 83/102 [02:04<00:23,  1.26s/it]Processing SGLang batch (8 workers):  82%|████████▏ | 84/102 [02:06<00:24,  1.36s/it]Processing SGLang batch (8 workers):  83%|████████▎ | 85/102 [02:07<00:22,  1.31s/it]Processing SGLang batch (8 workers):  84%|████████▍ | 86/102 [02:09<00:22,  1.40s/it]Processing SGLang batch (8 workers):  85%|████████▌ | 87/102 [02:10<00:20,  1.33s/it]Processing SGLang batch (8 workers):  86%|████████▋ | 88/102 [02:12<00:19,  1.42s/it]Processing SGLang batch (8 workers):  87%|████████▋ | 89/102 [02:13<00:17,  1.35s/it]Processing SGLang batch (8 workers):  88%|████████▊ | 90/102 [02:14<00:17,  1.42s/it]Processing SGLang batch (8 workers):  89%|████████▉ | 91/102 [02:15<00:14,  1.35s/it]Processing SGLang batch (8 workers):  90%|█████████ | 92/102 [02:17<00:14,  1.43s/it]Processing SGLang batch (8 workers):  91%|█████████ | 93/102 [02:18<00:12,  1.35s/it]Processing SGLang batch (8 workers):  92%|█████████▏| 94/102 [02:20<00:11,  1.43s/it]Processing SGLang batch (8 workers):  93%|█████████▎| 95/102 [02:21<00:09,  1.36s/it]Processing SGLang batch (8 workers):  94%|█████████▍| 96/102 [02:23<00:08,  1.44s/it]Processing SGLang batch (8 workers):  95%|█████████▌| 97/102 [02:24<00:06,  1.37s/it]Processing SGLang batch (8 workers):  96%|█████████▌| 98/102 [02:26<00:05,  1.44s/it]Processing SGLang batch (8 workers):  97%|█████████▋| 99/102 [02:27<00:04,  1.50s/it]Processing SGLang batch (8 workers):  98%|█████████▊| 100/102 [02:28<00:02,  1.29s/it]Processing SGLang batch (8 workers): 100%|██████████| 102/102 [02:28<00:00,  1.46s/it]
+Sending prompt to SGLang: 要求: 从以下四篇针对研究问题的报告中选择其中在准确性、逻辑
+Sending prompt to SGLang: 要求: 从以下四篇针对研究问题的报告中选择其中在准确性、逻辑
+Sending prompt to SGLang: 要求: 从以下四篇针对研究问题的报告中选择其中在准确性、逻辑
+Sending prompt to SGLang: 要求: 从以下四篇针对研究问题的报告中选择其中在准确性、逻辑
+警告: Prompt长度 32537 超过最大长度 31768，正在截断...
+截断后长度: 31768 tokens
+Sending prompt to SGLang: 要求: 从以下四篇针对研究问题的报告中选择其中在准确性、逻辑
+警告: Prompt长度 33503 超过最大长度 31768，正在截断...
+截断后长度: 31768 tokens
+Sending prompt to SGLang: 要求: 从以下四篇针对研究问题的报告中选择其中在准确性、逻辑
+警告: Prompt长度 34132 超过最大长度 31768，正在截断...
+截断后长度: 31768 tokens
+Sending prompt to SGLang: 要求: 从以下四篇针对研究问题的报告中选择其中在准确性、逻辑
+Sending prompt to SGLang: 要求: 从以下四篇针对研究问题的报告中选择其中在准确性、逻辑
+警告: Prompt长度 33123 超过最大长度 31768，正在截断...
+截断后长度: 31768 tokens
+Sending prompt to SGLang: 要求: 从以下四篇针对研究问题的报告中选择其中在准确性、逻辑
+警告: Prompt长度 32767 超过最大长度 31768，正在截断...
+截断后长度: 31768 tokens
+Sending prompt to SGLang: 要求: 从以下四篇针对研究问题的报告中选择其中在准确性、逻辑
+Sending prompt to SGLang: 要求: 从以下四篇针对研究问题的报告中选择其中在准确性、逻辑
+Sending prompt to SGLang: 要求: 从以下四篇针对研究问题的报告中选择其中在准确性、逻辑
+Sending prompt to SGLang: 要求: 从以下四篇针对研究问题的报告中选择其中在准确性、逻辑
+Sending prompt to SGLang: 要求: 从以下四篇针对研究问题的报告中选择其中在准确性、逻辑
+Sending prompt to SGLang: 要求: 从以下四篇针对研究问题的报告中选择其中在准确性、逻辑
+Sending prompt to SGLang: 要求: 从以下四篇针对研究问题的报告中选择其中在准确性、逻辑
+Sending prompt to SGLang: 要求: 从以下四篇针对研究问题的报告中选择其中在准确性、逻辑
+警告: Prompt长度 32421 超过最大长度 31768，正在截断...
+截断后长度: 31768 tokens
+Sending prompt to SGLang: 要求: 从以下四篇针对研究问题的报告中选择其中在准确性、逻辑
+Sending prompt to SGLang: 要求: 从以下四篇针对研究问题的报告中选择其中在准确性、逻辑
+Sending prompt to SGLang: 要求: 从以下四篇针对研究问题的报告中选择其中在准确性、逻辑
+警告: Prompt长度 32245 超过最大长度 31768，正在截断...
+截断后长度: 31768 tokens
+Sending prompt to SGLang: 要求: 从以下四篇针对研究问题的报告中选择其中在准确性、逻辑
+Sending prompt to SGLang: 要求: 从以下四篇针对研究问题的报告中选择其中在准确性、逻辑
+Sending prompt to SGLang: 要求: 从以下四篇针对研究问题的报告中选择其中在准确性、逻辑
+Sending prompt to SGLang: 要求: 从以下四篇针对研究问题的报告中选择其中在准确性、逻辑
+Sending prompt to SGLang: 要求: 从以下四篇针对研究问题的报告中选择其中在准确性、逻辑
+警告: Prompt长度 34720 超过最大长度 31768，正在截断...
+截断后长度: 31768 tokens
+Sending prompt to SGLang: 要求: 从以下四篇针对研究问题的报告中选择其中在准确性、逻辑
+Sending prompt to SGLang: 要求: 从以下四篇针对研究问题的报告中选择其中在准确性、逻辑
+警告: Prompt长度 32485 超过最大长度 31768，正在截断...
+截断后长度: 31768 tokens
+Sending prompt to SGLang: 要求: 从以下四篇针对研究问题的报告中选择其中在准确性、逻辑
+Sending prompt to SGLang: 要求: 从以下四篇针对研究问题的报告中选择其中在准确性、逻辑
+Sending prompt to SGLang: 要求: 从以下四篇针对研究问题的报告中选择其中在准确性、逻辑
+警告: Prompt长度 34070 超过最大长度 31768，正在截断...
+截断后长度: 31768 tokens
+Sending prompt to SGLang: 要求: 从以下四篇针对研究问题的报告中选择其中在准确性、逻辑
+警告: Prompt长度 33749 超过最大长度 31768，正在截断...
+截断后长度: 31768 tokens
+Sending prompt to SGLang: 要求: 从以下四篇针对研究问题的报告中选择其中在准确性、逻辑
+Sending prompt to SGLang: 要求: 从以下四篇针对研究问题的报告中选择其中在准确性、逻辑
+警告: Prompt长度 33390 超过最大长度 31768，正在截断...
+截断后长度: 31768 tokens
+Sending prompt to SGLang: 要求: 从以下四篇针对研究问题的报告中选择其中在准确性、逻辑
+Sending prompt to SGLang: 要求: 从以下四篇针对研究问题的报告中选择其中在准确性、逻辑
+警告: Prompt长度 34794 超过最大长度 31768，正在截断...
+截断后长度: 31768 tokens
+Sending prompt to SGLang: 要求: 从以下四篇针对研究问题的报告中选择其中在准确性、逻辑
+警告: Prompt长度 32023 超过最大长度 31768，正在截断...
+截断后长度: 31768 tokens
+Sending prompt to SGLang: 要求: 从以下四篇针对研究问题的报告中选择其中在准确性、逻辑
+Sending prompt to SGLang: 要求: 从以下四篇针对研究问题的报告中选择其中在准确性、逻辑
+Sending prompt to SGLang: 要求: 从以下四篇针对研究问题的报告中选择其中在准确性、逻辑
+警告: Prompt长度 34240 超过最大长度 31768，正在截断...
+截断后长度: 31768 tokens
+Sending prompt to SGLang: 要求: 从以下四篇针对研究问题的报告中选择其中在准确性、逻辑
+Sending prompt to SGLang: 要求: 从以下四篇针对研究问题的报告中选择其中在准确性、逻辑
+Sending prompt to SGLang: 要求: 从以下四篇针对研究问题的报告中选择其中在准确性、逻辑
+警告: Prompt长度 32036 超过最大长度 31768，正在截断...
+截断后长度: 31768 tokens
+Sending prompt to SGLang: 要求: 从以下四篇针对研究问题的报告中选择其中在准确性、逻辑
+Sending prompt to SGLang: 要求: 从以下四篇针对研究问题的报告中选择其中在准确性、逻辑
+警告: Prompt长度 33625 超过最大长度 31768，正在截断...
+截断后长度: 31768 tokens
+Sending prompt to SGLang: 要求: 从以下四篇针对研究问题的报告中选择其中在准确性、逻辑
+警告: Prompt长度 34398 超过最大长度 31768，正在截断...
+截断后长度: 31768 tokens
+Sending prompt to SGLang: 要求: 从以下四篇针对研究问题的报告中选择其中在准确性、逻辑
+Sending prompt to SGLang: 要求: 从以下四篇针对研究问题的报告中选择其中在准确性、逻辑
+Sending prompt to SGLang: 要求: 从以下四篇针对研究问题的报告中选择其中在准确性、逻辑
+Sending prompt to SGLang: 要求: 从以下四篇针对研究问题的报告中选择其中在准确性、逻辑
+Sending prompt to SGLang: 要求: 从以下四篇针对研究问题的报告中选择其中在准确性、逻辑
+Sending prompt to SGLang: 要求: 从以下四篇针对研究问题的报告中选择其中在准确性、逻辑
+Sending prompt to SGLang: 要求: 从以下四篇针对研究问题的报告中选择其中在准确性、逻辑
+Sending prompt to SGLang: 要求: 从以下四篇针对研究问题的报告中选择其中在准确性、逻辑
+Sending prompt to SGLang: 要求: 从以下四篇针对研究问题的报告中选择其中在准确性、逻辑
+警告: Prompt长度 32817 超过最大长度 31768，正在截断...
+截断后长度: 31768 tokens
+Sending prompt to SGLang: 要求: 从以下四篇针对研究问题的报告中选择其中在准确性、逻辑
+Sending prompt to SGLang: 要求: 从以下四篇针对研究问题的报告中选择其中在准确性、逻辑
+Sending prompt to SGLang: 要求: 从以下四篇针对研究问题的报告中选择其中在准确性、逻辑
+警告: Prompt长度 34921 超过最大长度 31768，正在截断...
+截断后长度: 31768 tokens
+Sending prompt to SGLang: 要求: 从以下四篇针对研究问题的报告中选择其中在准确性、逻辑
+Sending prompt to SGLang: 要求: 从以下四篇针对研究问题的报告中选择其中在准确性、逻辑
+Sending prompt to SGLang: 要求: 从以下四篇针对研究问题的报告中选择其中在准确性、逻辑
+Sending prompt to SGLang: 要求: 从以下四篇针对研究问题的报告中选择其中在准确性、逻辑
+Sending prompt to SGLang: 要求: 从以下四篇针对研究问题的报告中选择其中在准确性、逻辑
+警告: Prompt长度 31949 超过最大长度 31768，正在截断...
+截断后长度: 31768 tokens
+Sending prompt to SGLang: 要求: 从以下四篇针对研究问题的报告中选择其中在准确性、逻辑
+Sending prompt to SGLang: 要求: 从以下四篇针对研究问题的报告中选择其中在准确性、逻辑
+Sending prompt to SGLang: 要求: 从以下四篇针对研究问题的报告中选择其中在准确性、逻辑
+Sending prompt to SGLang: 要求: 从以下四篇针对研究问题的报告中选择其中在准确性、逻辑
+Sending prompt to SGLang: 要求: 从以下四篇针对研究问题的报告中选择其中在准确性、逻辑
+警告: Prompt长度 35789 超过最大长度 31768，正在截断...
+截断后长度: 31768 tokens
+Sending prompt to SGLang: 要求: 从以下四篇针对研究问题的报告中选择其中在准确性、逻辑
+Sending prompt to SGLang: 要求: 从以下四篇针对研究问题的报告中选择其中在准确性、逻辑
+警告: Prompt长度 32348 超过最大长度 31768，正在截断...
+截断后长度: 31768 tokens
+Sending prompt to SGLang: 要求: 从以下四篇针对研究问题的报告中选择其中在准确性、逻辑
+警告: Prompt长度 34646 超过最大长度 31768，正在截断...
+截断后长度: 31768 tokens
+Sending prompt to SGLang: 要求: 从以下四篇针对研究问题的报告中选择其中在准确性、逻辑
+Sending prompt to SGLang: 要求: 从以下四篇针对研究问题的报告中选择其中在准确性、逻辑
+Sending prompt to SGLang: 要求: 从以下四篇针对研究问题的报告中选择其中在准确性、逻辑
+Sending prompt to SGLang: 要求: 从以下四篇针对研究问题的报告中选择其中在准确性、逻辑
+Sending prompt to SGLang: 要求: 从以下四篇针对研究问题的报告中选择其中在准确性、逻辑
+Sending prompt to SGLang: 要求: 从以下四篇针对研究问题的报告中选择其中在准确性、逻辑
+Sending prompt to SGLang: 要求: 从以下四篇针对研究问题的报告中选择其中在准确性、逻辑
+警告: Prompt长度 33221 超过最大长度 31768，正在截断...
+截断后长度: 31768 tokens
+Sending prompt to SGLang: 要求: 从以下四篇针对研究问题的报告中选择其中在准确性、逻辑
+Sending prompt to SGLang: 要求: 从以下四篇针对研究问题的报告中选择其中在准确性、逻辑
+Sending prompt to SGLang: 要求: 从以下四篇针对研究问题的报告中选择其中在准确性、逻辑
+警告: Prompt长度 32474 超过最大长度 31768，正在截断...
+截断后长度: 31768 tokens
+Sending prompt to SGLang: 要求: 从以下四篇针对研究问题的报告中选择其中在准确性、逻辑
+Sending prompt to SGLang: 要求: 从以下四篇针对研究问题的报告中选择其中在准确性、逻辑
+Sending prompt to SGLang: 要求: 从以下四篇针对研究问题的报告中选择其中在准确性、逻辑
+Sending prompt to SGLang: 要求: 从以下四篇针对研究问题的报告中选择其中在准确性、逻辑
+Sending prompt to SGLang: 要求: 从以下四篇针对研究问题的报告中选择其中在准确性、逻辑
+Sending prompt to SGLang: 要求: 从以下四篇针对研究问题的报告中选择其中在准确性、逻辑
+Sending prompt to SGLang: 要求: 从以下四篇针对研究问题的报告中选择其中在准确性、逻辑
+Sending prompt to SGLang: 要求: 从以下四篇针对研究问题的报告中选择其中在准确性、逻辑
+Sending prompt to SGLang: 要求: 从以下四篇针对研究问题的报告中选择其中在准确性、逻辑
+Sending prompt to SGLang: 要求: 从以下四篇针对研究问题的报告中选择其中在准确性、逻辑
+Sending prompt to SGLang: 要求: 从以下四篇针对研究问题的报告中选择其中在准确性、逻辑
+Sending prompt to SGLang: 要求: 从以下四篇针对研究问题的报告中选择其中在准确性、逻辑
+Sending prompt to SGLang: 要求: 从以下四篇针对研究问题的报告中选择其中在准确性、逻辑
+警告: Prompt长度 33003 超过最大长度 31768，正在截断...
+截断后长度: 31768 tokens
+Sending prompt to SGLang: 要求: 从以下四篇针对研究问题的报告中选择其中在准确性、逻辑
+警告: Prompt长度 32723 超过最大长度 31768，正在截断...
+截断后长度: 31768 tokens
+Sending prompt to SGLang: 要求: 从以下四篇针对研究问题的报告中选择其中在准确性、逻辑
+警告: Prompt长度 31852 超过最大长度 31768，正在截断...
+截断后长度: 31768 tokens
+Sending prompt to SGLang: 要求: 从以下四篇针对研究问题的报告中选择其中在准确性、逻辑
+Sending prompt to SGLang: 要求: 从以下四篇针对研究问题的报告中选择其中在准确性、逻辑
+警告: Prompt长度 35728 超过最大长度 31768，正在截断...
+截断后长度: 31768 tokens
+Sending prompt to SGLang: 要求: 从以下四篇针对研究问题的报告中选择其中在准确性、逻辑
+Sending prompt to SGLang: 要求: 从以下四篇针对研究问题的报告中选择其中在准确性、逻辑
+Sending prompt to SGLang: 要求: 从以下四篇针对研究问题的报告中选择其中在准确性、逻辑
+Sending prompt to SGLang: 要求: 从以下四篇针对研究问题的报告中选择其中在准确性、逻辑
+Sending prompt to SGLang: 要求: 从以下四篇针对研究问题的报告中选择其中在准确性、逻辑
+预测完成，结果已保存到: results/deepresearch/openend_quality_zh/L56-D1920-qwen_gdn_qwen2-e1-nh6-hd64-nvh30-A0-S4096-step1-mix2b-token9.2B-rwkv-54-hf-A7-0_8_16_24_32_40_48.jsonl
+Namespace(save_dir='results', dataset='env_setup', task='plan', model='/mnt/yulan_pretrain/gaoyanzipeng/models/distill/L56-D1920-qwen_gdn_qwen2-e1-nh6-hd64-nvh30-A0-S4096-step1-mix2b-token9.2B/rwkv-54-hf-A7-0_8_16_24_32_40_48', backend='sglang', tensor_parallel_size=2, batch_size=500, max_workers=8, no_use_batch=False)
+L56-D1920-qwen_gdn_qwen2-e1-nh6-hd64-nvh30-A0-S4096-step1-mix2b-token9.2B-rwkv-54-hf-A7-0_8_16_24_32_40_48
+results/env_setup/plan/L56-D1920-qwen_gdn_qwen2-e1-nh6-hd64-nvh30-A0-S4096-step1-mix2b-token9.2B-rwkv-54-hf-A7-0_8_16_24_32_40_48.jsonl 所有数据都已处理过，没有新的数据需要预测。
+Namespace(save_dir='results', dataset='env_setup', task='action', model='/mnt/yulan_pretrain/gaoyanzipeng/models/distill/L56-D1920-qwen_gdn_qwen2-e1-nh6-hd64-nvh30-A0-S4096-step1-mix2b-token9.2B/rwkv-54-hf-A7-0_8_16_24_32_40_48', backend='sglang', tensor_parallel_size=2, batch_size=500, max_workers=8, no_use_batch=False)
+L56-D1920-qwen_gdn_qwen2-e1-nh6-hd64-nvh30-A0-S4096-step1-mix2b-token9.2B-rwkv-54-hf-A7-0_8_16_24_32_40_48
+results/env_setup/action/L56-D1920-qwen_gdn_qwen2-e1-nh6-hd64-nvh30-A0-S4096-step1-mix2b-token9.2B-rwkv-54-hf-A7-0_8_16_24_32_40_48.jsonl 所有数据都已处理过，没有新的数据需要预测。
+Namespace(save_dir='results', dataset='env_setup', task='error', model='/mnt/yulan_pretrain/gaoyanzipeng/models/distill/L56-D1920-qwen_gdn_qwen2-e1-nh6-hd64-nvh30-A0-S4096-step1-mix2b-token9.2B/rwkv-54-hf-A7-0_8_16_24_32_40_48', backend='sglang', tensor_parallel_size=2, batch_size=500, max_workers=8, no_use_batch=False)
+L56-D1920-qwen_gdn_qwen2-e1-nh6-hd64-nvh30-A0-S4096-step1-mix2b-token9.2B-rwkv-54-hf-A7-0_8_16_24_32_40_48
+results/env_setup/error/L56-D1920-qwen_gdn_qwen2-e1-nh6-hd64-nvh30-A0-S4096-step1-mix2b-token9.2B-rwkv-54-hf-A7-0_8_16_24_32_40_48.jsonl 所有数据都已处理过，没有新的数据需要预测。
+Namespace(save_dir='results', dataset='issue_fix', task='locate', model='/mnt/yulan_pretrain/gaoyanzipeng/models/distill/L56-D1920-qwen_gdn_qwen2-e1-nh6-hd64-nvh30-A0-S4096-step1-mix2b-token9.2B/rwkv-54-hf-A7-0_8_16_24_32_40_48', backend='sglang', tensor_parallel_size=2, batch_size=500, max_workers=8, no_use_batch=False)
+L56-D1920-qwen_gdn_qwen2-e1-nh6-hd64-nvh30-A0-S4096-step1-mix2b-token9.2B-rwkv-54-hf-A7-0_8_16_24_32_40_48
+正在从 '/mnt/yulan_pretrain/gaoyanzipeng/models/distill/L56-D1920-qwen_gdn_qwen2-e1-nh6-hd64-nvh30-A0-S4096-step1-mix2b-token9.2B/rwkv-54-hf-A7-0_8_16_24_32_40_48' 加载Tokenizer...
+使用后端: sglang
+正在初始化SGLang API客户端，目标URL: http://0.0.0.0:7664/v1
+使用批量处理模式，batch_size=500
+SGLang使用多线程并发，max_workers=8
+Processing issue_fix/locate batch 0 of 1
+Processing SGLang batch (8 workers):   0%|          | 0/44 [00:00<?, ?it/s]Processing SGLang batch (8 workers):   2%|▏         | 1/44 [00:05<04:11,  5.84s/it]Processing SGLang batch (8 workers):   5%|▍         | 2/44 [00:07<02:18,  3.29s/it]Processing SGLang batch (8 workers):   7%|▋         | 3/44 [00:07<01:20,  1.96s/it]Processing SGLang batch (8 workers):   9%|▉         | 4/44 [00:09<01:11,  1.80s/it]Processing SGLang batch (8 workers):  11%|█▏        | 5/44 [00:10<01:01,  1.58s/it]Processing SGLang batch (8 workers):  14%|█▎        | 6/44 [00:11<00:49,  1.30s/it]Processing SGLang batch (8 workers):  16%|█▌        | 7/44 [00:12<00:46,  1.26s/it]Processing SGLang batch (8 workers):  18%|█▊        | 8/44 [00:13<00:48,  1.34s/it]Processing SGLang batch (8 workers):  20%|██        | 9/44 [00:14<00:40,  1.16s/it]Processing SGLang batch (8 workers):  23%|██▎       | 10/44 [00:16<00:43,  1.28s/it]Processing SGLang batch (8 workers):  25%|██▌       | 11/44 [00:17<00:37,  1.13s/it]Processing SGLang batch (8 workers):  27%|██▋       | 12/44 [00:18<00:36,  1.13s/it]Processing SGLang batch (8 workers):  30%|██▉       | 13/44 [00:19<00:35,  1.13s/it]Processing SGLang batch (8 workers):  32%|███▏      | 14/44 [00:20<00:34,  1.14s/it]Processing SGLang batch (8 workers):  34%|███▍      | 15/44 [00:21<00:33,  1.14s/it]Processing SGLang batch (8 workers):  36%|███▋      | 16/44 [00:22<00:28,  1.03s/it]Processing SGLang batch (8 workers):  39%|███▊      | 17/44 [00:23<00:28,  1.07s/it]Processing SGLang batch (8 workers):  41%|████      | 18/44 [00:24<00:25,  1.03it/s]Processing SGLang batch (8 workers):  43%|████▎     | 19/44 [00:25<00:25,  1.03s/it]Processing SGLang batch (8 workers):  45%|████▌     | 20/44 [00:26<00:22,  1.05it/s]Processing SGLang batch (8 workers):  48%|████▊     | 21/44 [00:27<00:23,  1.01s/it]Processing SGLang batch (8 workers):  50%|█████     | 22/44 [00:28<00:20,  1.07it/s]Processing SGLang batch (8 workers):  52%|█████▏    | 23/44 [00:29<00:21,  1.00s/it]Processing SGLang batch (8 workers):  55%|█████▍    | 24/44 [00:30<00:21,  1.07s/it]Processing SGLang batch (8 workers):  57%|█████▋    | 25/44 [00:31<00:18,  1.02it/s]Processing SGLang batch (8 workers):  59%|█████▉    | 26/44 [00:32<00:18,  1.03s/it]Processing SGLang batch (8 workers):  61%|██████▏   | 27/44 [00:33<00:20,  1.19s/it]Processing SGLang batch (8 workers):  64%|██████▎   | 28/44 [00:35<00:19,  1.19s/it]Processing SGLang batch (8 workers):  66%|██████▌   | 29/44 [00:36<00:19,  1.29s/it]Processing SGLang batch (8 workers):  68%|██████▊   | 30/44 [00:38<00:19,  1.38s/it]Processing SGLang batch (8 workers):  70%|███████   | 31/44 [00:39<00:17,  1.32s/it]Processing SGLang batch (8 workers):  73%|███████▎  | 32/44 [00:40<00:13,  1.15s/it]Processing SGLang batch (8 workers):  75%|███████▌  | 33/44 [00:41<00:13,  1.26s/it]Processing SGLang batch (8 workers):  77%|███████▋  | 34/44 [00:43<00:13,  1.35s/it]Processing SGLang batch (8 workers):  80%|███████▉  | 35/44 [00:44<00:11,  1.30s/it]Processing SGLang batch (8 workers):  82%|████████▏ | 36/44 [00:45<00:09,  1.16s/it]Processing SGLang batch (8 workers):  84%|████████▍ | 37/44 [00:46<00:07,  1.04s/it]Processing SGLang batch (8 workers):  86%|████████▋ | 38/44 [00:47<00:06,  1.07s/it]Processing SGLang batch (8 workers):  89%|████████▊ | 39/44 [00:48<00:06,  1.22s/it]Processing SGLang batch (8 workers):  91%|█████████ | 40/44 [00:49<00:04,  1.08s/it]Processing SGLang batch (8 workers):  93%|█████████▎| 41/44 [00:51<00:03,  1.22s/it]Processing SGLang batch (8 workers):  95%|█████████▌| 42/44 [00:51<00:01,  1.07it/s]Processing SGLang batch (8 workers): 100%|██████████| 44/44 [00:51<00:00,  1.17s/it]
+警告: Prompt长度 50071 超过最大长度 31768，正在截断...
+截断后长度: 31768 tokens
+Sending prompt to SGLang: Request: Select the code snipp
+警告: Prompt长度 51505 超过最大长度 31768，正在截断...
+截断后长度: 31768 tokens
+Sending prompt to SGLang: Request: Select the code snipp
+Sending prompt to SGLang: Request: Select the code snipp
+Sending prompt to SGLang: Request: Select the code snipp
+Sending prompt to SGLang: Request: Select the code snipp
+Sending prompt to SGLang: Request: Select the code snipp
+Sending prompt to SGLang: Request: Select the code snipp
+Sending prompt to SGLang: Request: Select the code snipp
+Sending prompt to SGLang: Request: Select the code snipp
+Sending prompt to SGLang: Request: Select the code snipp
+警告: Prompt长度 71220 超过最大长度 31768，正在截断...
+截断后长度: 31767 tokens
+Sending prompt to SGLang: Request: Select the code snipp
+警告: Prompt长度 37949 超过最大长度 31768，正在截断...
+截断后长度: 31768 tokens
+Sending prompt to SGLang: Request: Select the code snipp
+Sending prompt to SGLang: Request: Select the code snipp
+Sending prompt to SGLang: Request: Select the code snipp
+警告: Prompt长度 59705 超过最大长度 31768，正在截断...
+截断后长度: 31767 tokens
+Sending prompt to SGLang: Request: Select the code snipp
+Sending prompt to SGLang: Request: Select the code snipp
+警告: Prompt长度 73304 超过最大长度 31768，正在截断...
+截断后长度: 31768 tokens
+Sending prompt to SGLang: Request: Select the code snipp
+Sending prompt to SGLang: Request: Select the code snipp
+Sending prompt to SGLang: Request: Select the code snipp
+Sending prompt to SGLang: Request: Select the code snipp
+警告: Prompt长度 42934 超过最大长度 31768，正在截断...
+截断后长度: 31768 tokens
+Sending prompt to SGLang: Request: Select the code snipp
+Sending prompt to SGLang: Request: Select the code snipp
+警告: Prompt长度 38363 超过最大长度 31768，正在截断...
+截断后长度: 31768 tokens
+Sending prompt to SGLang: Request: Select the code snipp
+Sending prompt to SGLang: Request: Select the code snipp
+Sending prompt to SGLang: Request: Select the code snipp
+Sending prompt to SGLang: Request: Select the code snipp
+Sending prompt to SGLang: Request: Select the code snipp
+Sending prompt to SGLang: Request: Select the code snipp
+Sending prompt to SGLang: Request: Select the code snipp
+Sending prompt to SGLang: Request: Select the code snipp
+Sending prompt to SGLang: Request: Select the code snipp
+警告: Prompt长度 35855 超过最大长度 31768，正在截断...
+截断后长度: 31768 tokens
+Sending prompt to SGLang: Request: Select the code snipp
+Sending prompt to SGLang: Request: Select the code snipp
+Sending prompt to SGLang: Request: Select the code snipp
+Sending prompt to SGLang: Request: Select the code snipp
+警告: Prompt长度 39663 超过最大长度 31768，正在截断...
+截断后长度: 31768 tokens
+Sending prompt to SGLang: Request: Select the code snipp
+Sending prompt to SGLang: Request: Select the code snipp
+警告: Prompt长度 55811 超过最大长度 31768，正在截断...
+截断后长度: 31768 tokens
+Sending prompt to SGLang: Request: Select the code snipp
+警告: Prompt长度 38164 超过最大长度 31768，正在截断...
+截断后长度: 31768 tokens
+Sending prompt to SGLang: Request: Select the code snipp
+Sending prompt to SGLang: Request: Select the code snipp
+Sending prompt to SGLang: Request: Select the code snipp
+Sending prompt to SGLang: Request: Select the code snipp
+Sending prompt to SGLang: Request: Select the code snipp
+Sending prompt to SGLang: Request: Select the code snipp
+预测完成，结果已保存到: results/issue_fix/locate/L56-D1920-qwen_gdn_qwen2-e1-nh6-hd64-nvh30-A0-S4096-step1-mix2b-token9.2B-rwkv-54-hf-A7-0_8_16_24_32_40_48.jsonl
+Namespace(save_dir='results', dataset='issue_fix', task='fix_patch', model='/mnt/yulan_pretrain/gaoyanzipeng/models/distill/L56-D1920-qwen_gdn_qwen2-e1-nh6-hd64-nvh30-A0-S4096-step1-mix2b-token9.2B/rwkv-54-hf-A7-0_8_16_24_32_40_48', backend='sglang', tensor_parallel_size=2, batch_size=500, max_workers=8, no_use_batch=False)
+L56-D1920-qwen_gdn_qwen2-e1-nh6-hd64-nvh30-A0-S4096-step1-mix2b-token9.2B-rwkv-54-hf-A7-0_8_16_24_32_40_48
+正在从 '/mnt/yulan_pretrain/gaoyanzipeng/models/distill/L56-D1920-qwen_gdn_qwen2-e1-nh6-hd64-nvh30-A0-S4096-step1-mix2b-token9.2B/rwkv-54-hf-A7-0_8_16_24_32_40_48' 加载Tokenizer...
+使用后端: sglang
+正在初始化SGLang API客户端，目标URL: http://0.0.0.0:7664/v1
+使用批量处理模式，batch_size=500
+SGLang使用多线程并发，max_workers=8
+Processing issue_fix/fix_patch batch 0 of 1
+Processing SGLang batch (8 workers):   0%|          | 0/195 [00:00<?, ?it/s]Processing SGLang batch (8 workers):   1%|          | 1/195 [00:06<20:08,  6.23s/it]Processing SGLang batch (8 workers):   1%|          | 2/195 [00:07<11:15,  3.50s/it]Processing SGLang batch (8 workers):   2%|▏         | 3/195 [00:09<08:24,  2.63s/it]Processing SGLang batch (8 workers):   2%|▏         | 4/195 [00:10<07:03,  2.22s/it]Processing SGLang batch (8 workers):   3%|▎         | 5/195 [00:12<06:18,  1.99s/it]Processing SGLang batch (8 workers):   3%|▎         | 6/195 [00:14<05:50,  1.85s/it]Processing SGLang batch (8 workers):   4%|▎         | 7/195 [00:15<05:32,  1.77s/it]Processing SGLang batch (8 workers):   4%|▍         | 8/195 [00:16<04:56,  1.58s/it]Processing SGLang batch (8 workers):   5%|▍         | 9/195 [00:18<04:54,  1.58s/it]Processing SGLang batch (8 workers):   5%|▌         | 10/195 [00:20<04:53,  1.59s/it]Processing SGLang batch (8 workers):   6%|▌         | 11/195 [00:21<04:53,  1.59s/it]Processing SGLang batch (8 workers):   6%|▌         | 12/195 [00:23<04:53,  1.60s/it]Processing SGLang batch (8 workers):   7%|▋         | 13/195 [00:24<04:51,  1.60s/it]Processing SGLang batch (8 workers):   7%|▋         | 14/195 [00:26<04:49,  1.60s/it]Processing SGLang batch (8 workers):   8%|▊         | 15/195 [00:28<04:48,  1.60s/it]Processing SGLang batch (8 workers):   8%|▊         | 16/195 [00:29<04:25,  1.48s/it]Processing SGLang batch (8 workers):   9%|▊         | 17/195 [00:30<04:30,  1.52s/it]Processing SGLang batch (8 workers):   9%|▉         | 18/195 [00:32<04:34,  1.55s/it]Processing SGLang batch (8 workers):  10%|▉         | 19/195 [00:34<04:35,  1.57s/it]Processing SGLang batch (8 workers):  10%|█         | 20/195 [00:35<04:36,  1.58s/it]Processing SGLang batch (8 workers):  11%|█         | 21/195 [00:37<04:37,  1.59s/it]Processing SGLang batch (8 workers):  11%|█▏        | 22/195 [00:39<04:35,  1.60s/it]Processing SGLang batch (8 workers):  12%|█▏        | 23/195 [00:40<04:34,  1.59s/it]Processing SGLang batch (8 workers):  12%|█▏        | 24/195 [00:41<04:12,  1.47s/it]Processing SGLang batch (8 workers):  13%|█▎        | 25/195 [00:43<04:15,  1.51s/it]Processing SGLang batch (8 workers):  13%|█▎        | 26/195 [00:45<04:19,  1.54s/it]Processing SGLang batch (8 workers):  14%|█▍        | 27/195 [00:46<04:20,  1.55s/it]Processing SGLang batch (8 workers):  14%|█▍        | 28/195 [00:48<04:21,  1.57s/it]Processing SGLang batch (8 workers):  15%|█▍        | 29/195 [00:49<04:21,  1.58s/it]Processing SGLang batch (8 workers):  15%|█▌        | 30/195 [00:51<04:20,  1.58s/it]Processing SGLang batch (8 workers):  16%|█▌        | 31/195 [00:52<04:18,  1.58s/it]Processing SGLang batch (8 workers):  16%|█▋        | 32/195 [00:54<04:18,  1.58s/it]Processing SGLang batch (8 workers):  17%|█▋        | 33/195 [00:55<03:56,  1.46s/it]Processing SGLang batch (8 workers):  17%|█▋        | 34/195 [00:57<04:01,  1.50s/it]Processing SGLang batch (8 workers):  18%|█▊        | 35/195 [00:58<04:03,  1.52s/it]Processing SGLang batch (8 workers):  18%|█▊        | 36/195 [01:00<04:04,  1.54s/it]Processing SGLang batch (8 workers):  19%|█▉        | 37/195 [01:02<04:06,  1.56s/it]Processing SGLang batch (8 workers):  19%|█▉        | 38/195 [01:03<04:05,  1.56s/it]Processing SGLang batch (8 workers):  20%|██        | 39/195 [01:05<04:04,  1.57s/it]Processing SGLang batch (8 workers):  21%|██        | 40/195 [01:06<04:04,  1.58s/it]Processing SGLang batch (8 workers):  21%|██        | 41/195 [01:08<03:45,  1.46s/it]Processing SGLang batch (8 workers):  22%|██▏       | 42/195 [01:09<03:49,  1.50s/it]Processing SGLang batch (8 workers):  22%|██▏       | 43/195 [01:11<03:51,  1.53s/it]Processing SGLang batch (8 workers):  23%|██▎       | 44/195 [01:12<03:53,  1.55s/it]Processing SGLang batch (8 workers):  23%|██▎       | 45/195 [01:14<03:54,  1.56s/it]Processing SGLang batch (8 workers):  24%|██▎       | 46/195 [01:16<03:54,  1.58s/it]Processing SGLang batch (8 workers):  24%|██▍       | 47/195 [01:17<03:54,  1.59s/it]Processing SGLang batch (8 workers):  25%|██▍       | 48/195 [01:19<03:53,  1.59s/it]Processing SGLang batch (8 workers):  25%|██▌       | 49/195 [01:20<03:35,  1.48s/it]Processing SGLang batch (8 workers):  26%|██▌       | 50/195 [01:22<03:39,  1.51s/it]Processing SGLang batch (8 workers):  26%|██▌       | 51/195 [01:23<03:41,  1.54s/it]Processing SGLang batch (8 workers):  27%|██▋       | 52/195 [01:25<03:41,  1.55s/it]Processing SGLang batch (8 workers):  27%|██▋       | 53/195 [01:26<03:41,  1.56s/it]Processing SGLang batch (8 workers):  28%|██▊       | 54/195 [01:28<03:40,  1.57s/it]Processing SGLang batch (8 workers):  28%|██▊       | 55/195 [01:29<03:41,  1.58s/it]Processing SGLang batch (8 workers):  29%|██▊       | 56/195 [01:31<03:40,  1.59s/it]Processing SGLang batch (8 workers):  29%|██▉       | 57/195 [01:33<03:39,  1.59s/it]Processing SGLang batch (8 workers):  30%|██▉       | 58/195 [01:34<03:21,  1.47s/it]Processing SGLang batch (8 workers):  30%|███       | 59/195 [01:35<03:25,  1.51s/it]Processing SGLang batch (8 workers):  31%|███       | 60/195 [01:37<03:27,  1.54s/it]Processing SGLang batch (8 workers):  31%|███▏      | 61/195 [01:39<03:28,  1.55s/it]Processing SGLang batch (8 workers):  32%|███▏      | 62/195 [01:40<03:28,  1.57s/it]Processing SGLang batch (8 workers):  32%|███▏      | 63/195 [01:42<03:27,  1.57s/it]Processing SGLang batch (8 workers):  33%|███▎      | 64/195 [01:43<03:26,  1.57s/it]Processing SGLang batch (8 workers):  33%|███▎      | 65/195 [01:45<03:24,  1.58s/it]Processing SGLang batch (8 workers):  34%|███▍      | 66/195 [01:46<03:08,  1.46s/it]Processing SGLang batch (8 workers):  34%|███▍      | 67/195 [01:48<03:11,  1.50s/it]Processing SGLang batch (8 workers):  35%|███▍      | 68/195 [01:49<03:13,  1.52s/it]Processing SGLang batch (8 workers):  35%|███▌      | 69/195 [01:51<03:14,  1.54s/it]Processing SGLang batch (8 workers):  36%|███▌      | 70/195 [01:53<03:14,  1.56s/it]Processing SGLang batch (8 workers):  36%|███▋      | 71/195 [01:54<03:14,  1.57s/it]Processing SGLang batch (8 workers):  37%|███▋      | 72/195 [01:56<03:13,  1.57s/it]Processing SGLang batch (8 workers):  37%|███▋      | 73/195 [01:57<03:11,  1.57s/it]Processing SGLang batch (8 workers):  38%|███▊      | 74/195 [01:58<02:56,  1.46s/it]Processing SGLang batch (8 workers):  38%|███▊      | 75/195 [02:00<02:59,  1.49s/it]Processing SGLang batch (8 workers):  39%|███▉      | 76/195 [02:02<03:01,  1.52s/it]Processing SGLang batch (8 workers):  39%|███▉      | 77/195 [02:03<03:01,  1.54s/it]Processing SGLang batch (8 workers):  40%|████      | 78/195 [02:05<03:01,  1.55s/it]Processing SGLang batch (8 workers):  41%|████      | 79/195 [02:06<03:01,  1.57s/it]Processing SGLang batch (8 workers):  41%|████      | 80/195 [02:08<03:00,  1.57s/it]Processing SGLang batch (8 workers):  42%|████▏     | 81/195 [02:10<02:59,  1.58s/it]Processing SGLang batch (8 workers):  42%|████▏     | 82/195 [02:11<02:45,  1.46s/it]Processing SGLang batch (8 workers):  43%|████▎     | 83/195 [02:12<02:47,  1.50s/it]Processing SGLang batch (8 workers):  43%|████▎     | 84/195 [02:14<02:49,  1.53s/it]Processing SGLang batch (8 workers):  44%|████▎     | 85/195 [02:16<02:50,  1.55s/it]Processing SGLang batch (8 workers):  44%|████▍     | 86/195 [02:17<02:49,  1.56s/it]Processing SGLang batch (8 workers):  45%|████▍     | 87/195 [02:19<02:49,  1.57s/it]Processing SGLang batch (8 workers):  45%|████▌     | 88/195 [02:20<02:48,  1.57s/it]Processing SGLang batch (8 workers):  46%|████▌     | 89/195 [02:22<02:46,  1.58s/it]Processing SGLang batch (8 workers):  46%|████▌     | 90/195 [02:23<02:45,  1.58s/it]Processing SGLang batch (8 workers):  47%|████▋     | 91/195 [02:25<02:31,  1.46s/it]Processing SGLang batch (8 workers):  47%|████▋     | 92/195 [02:26<02:33,  1.49s/it]Processing SGLang batch (8 workers):  48%|████▊     | 93/195 [02:28<02:34,  1.52s/it]Processing SGLang batch (8 workers):  48%|████▊     | 94/195 [02:29<02:35,  1.54s/it]Processing SGLang batch (8 workers):  49%|████▊     | 95/195 [02:31<02:35,  1.56s/it]Processing SGLang batch (8 workers):  49%|████▉     | 96/195 [02:33<02:35,  1.57s/it]Processing SGLang batch (8 workers):  50%|████▉     | 97/195 [02:34<02:34,  1.57s/it]Processing SGLang batch (8 workers):  50%|█████     | 98/195 [02:36<02:32,  1.57s/it]Processing SGLang batch (8 workers):  51%|█████     | 99/195 [02:37<02:20,  1.46s/it]Processing SGLang batch (8 workers):  51%|█████▏    | 100/195 [02:39<02:22,  1.50s/it]Processing SGLang batch (8 workers):  52%|█████▏    | 101/195 [02:40<02:23,  1.52s/it]Processing SGLang batch (8 workers):  52%|█████▏    | 102/195 [02:42<02:23,  1.54s/it]Processing SGLang batch (8 workers):  53%|█████▎    | 103/195 [02:43<02:22,  1.55s/it]Processing SGLang batch (8 workers):  53%|█████▎    | 104/195 [02:45<02:22,  1.56s/it]Processing SGLang batch (8 workers):  54%|█████▍    | 105/195 [02:46<02:20,  1.57s/it]Processing SGLang batch (8 workers):  54%|█████▍    | 106/195 [02:48<02:19,  1.57s/it]Processing SGLang batch (8 workers):  55%|█████▍    | 107/195 [02:49<02:08,  1.45s/it]Processing SGLang batch (8 workers):  55%|█████▌    | 108/195 [02:51<02:09,  1.49s/it]Processing SGLang batch (8 workers):  56%|█████▌    | 109/195 [02:52<02:10,  1.52s/it]Processing SGLang batch (8 workers):  56%|█████▋    | 110/195 [02:54<02:11,  1.54s/it]Processing SGLang batch (8 workers):  57%|█████▋    | 111/195 [02:56<02:10,  1.56s/it]Processing SGLang batch (8 workers):  57%|█████▋    | 112/195 [02:57<02:10,  1.57s/it]Processing SGLang batch (8 workers):  58%|█████▊    | 113/195 [02:59<02:09,  1.58s/it]Processing SGLang batch (8 workers):  58%|█████▊    | 114/195 [03:00<02:07,  1.58s/it]Processing SGLang batch (8 workers):  59%|█████▉    | 115/195 [03:02<01:56,  1.46s/it]Processing SGLang batch (8 workers):  59%|█████▉    | 116/195 [03:03<01:58,  1.50s/it]Processing SGLang batch (8 workers):  60%|██████    | 117/195 [03:05<01:59,  1.54s/it]Processing SGLang batch (8 workers):  61%|██████    | 118/195 [03:06<01:59,  1.55s/it]Processing SGLang batch (8 workers):  61%|██████    | 119/195 [03:08<01:58,  1.56s/it]Processing SGLang batch (8 workers):  62%|██████▏   | 120/195 [03:09<01:57,  1.57s/it]Processing SGLang batch (8 workers):  62%|██████▏   | 121/195 [03:11<01:56,  1.58s/it]Processing SGLang batch (8 workers):  63%|██████▎   | 122/195 [03:13<01:54,  1.57s/it]Processing SGLang batch (8 workers):  63%|██████▎   | 123/195 [03:14<01:53,  1.57s/it]Processing SGLang batch (8 workers):  64%|██████▎   | 124/195 [03:15<01:43,  1.46s/it]Processing SGLang batch (8 workers):  64%|██████▍   | 125/195 [03:17<01:45,  1.51s/it]Processing SGLang batch (8 workers):  65%|██████▍   | 126/195 [03:19<01:45,  1.53s/it]Processing SGLang batch (8 workers):  65%|██████▌   | 127/195 [03:20<01:45,  1.55s/it]Processing SGLang batch (8 workers):  66%|██████▌   | 128/195 [03:22<01:44,  1.56s/it]Processing SGLang batch (8 workers):  66%|██████▌   | 129/195 [03:23<01:43,  1.57s/it]Processing SGLang batch (8 workers):  67%|██████▋   | 130/195 [03:25<01:42,  1.58s/it]Processing SGLang batch (8 workers):  67%|██████▋   | 131/195 [03:27<01:40,  1.58s/it]Processing SGLang batch (8 workers):  68%|██████▊   | 132/195 [03:28<01:32,  1.47s/it]Processing SGLang batch (8 workers):  68%|██████▊   | 133/195 [03:29<01:33,  1.50s/it]Processing SGLang batch (8 workers):  69%|██████▊   | 134/195 [03:31<01:32,  1.52s/it]Processing SGLang batch (8 workers):  69%|██████▉   | 135/195 [03:33<01:32,  1.54s/it]Processing SGLang batch (8 workers):  70%|██████▉   | 136/195 [03:34<01:31,  1.56s/it]Processing SGLang batch (8 workers):  70%|███████   | 137/195 [03:36<01:30,  1.57s/it]Processing SGLang batch (8 workers):  71%|███████   | 138/195 [03:37<01:29,  1.57s/it]Processing SGLang batch (8 workers):  71%|███████▏  | 139/195 [03:39<01:28,  1.57s/it]Processing SGLang batch (8 workers):  72%|███████▏  | 140/195 [03:40<01:20,  1.46s/it]Processing SGLang batch (8 workers):  72%|███████▏  | 141/195 [03:42<01:20,  1.49s/it]Processing SGLang batch (8 workers):  73%|███████▎  | 142/195 [03:43<01:20,  1.52s/it]Processing SGLang batch (8 workers):  73%|███████▎  | 143/195 [03:45<01:19,  1.53s/it]Processing SGLang batch (8 workers):  74%|███████▍  | 144/195 [03:46<01:18,  1.55s/it]Processing SGLang batch (8 workers):  74%|███████▍  | 145/195 [03:48<01:17,  1.56s/it]Processing SGLang batch (8 workers):  75%|███████▍  | 146/195 [03:50<01:16,  1.57s/it]Processing SGLang batch (8 workers):  75%|███████▌  | 147/195 [03:51<01:15,  1.57s/it]Processing SGLang batch (8 workers):  76%|███████▌  | 148/195 [03:52<01:08,  1.46s/it]Processing SGLang batch (8 workers):  76%|███████▋  | 149/195 [03:54<01:08,  1.50s/it]Processing SGLang batch (8 workers):  77%|███████▋  | 150/195 [03:55<01:08,  1.53s/it]Processing SGLang batch (8 workers):  77%|███████▋  | 151/195 [03:57<01:07,  1.54s/it]Processing SGLang batch (8 workers):  78%|███████▊  | 152/195 [03:59<01:06,  1.56s/it]Processing SGLang batch (8 workers):  78%|███████▊  | 153/195 [04:00<01:05,  1.57s/it]Processing SGLang batch (8 workers):  79%|███████▉  | 154/195 [04:02<01:04,  1.57s/it]Processing SGLang batch (8 workers):  79%|███████▉  | 155/195 [04:03<01:03,  1.58s/it]Processing SGLang batch (8 workers):  80%|████████  | 156/195 [04:05<01:01,  1.58s/it]Processing SGLang batch (8 workers):  81%|████████  | 157/195 [04:06<00:55,  1.47s/it]Processing SGLang batch (8 workers):  81%|████████  | 158/195 [04:08<00:55,  1.50s/it]Processing SGLang batch (8 workers):  82%|████████▏ | 159/195 [04:09<00:55,  1.53s/it]Processing SGLang batch (8 workers):  82%|████████▏ | 160/195 [04:11<00:54,  1.55s/it]Processing SGLang batch (8 workers):  83%|████████▎ | 161/195 [04:13<00:53,  1.56s/it]Processing SGLang batch (8 workers):  83%|████████▎ | 162/195 [04:14<00:51,  1.58s/it]Processing SGLang batch (8 workers):  84%|████████▎ | 163/195 [04:16<00:50,  1.58s/it]Processing SGLang batch (8 workers):  84%|████████▍ | 164/195 [04:17<00:48,  1.58s/it]Processing SGLang batch (8 workers):  85%|████████▍ | 165/195 [04:19<00:43,  1.46s/it]Processing SGLang batch (8 workers):  85%|████████▌ | 166/195 [04:20<00:43,  1.50s/it]Processing SGLang batch (8 workers):  86%|████████▌ | 167/195 [04:22<00:42,  1.53s/it]Processing SGLang batch (8 workers):  86%|████████▌ | 168/195 [04:23<00:41,  1.54s/it]Processing SGLang batch (8 workers):  87%|████████▋ | 169/195 [04:25<00:40,  1.56s/it]Processing SGLang batch (8 workers):  87%|████████▋ | 170/195 [04:26<00:39,  1.56s/it]Processing SGLang batch (8 workers):  88%|████████▊ | 171/195 [04:28<00:37,  1.57s/it]Processing SGLang batch (8 workers):  88%|████████▊ | 172/195 [04:30<00:36,  1.57s/it]Processing SGLang batch (8 workers):  89%|████████▊ | 173/195 [04:31<00:31,  1.45s/it]Processing SGLang batch (8 workers):  89%|████████▉ | 174/195 [04:32<00:31,  1.49s/it]Processing SGLang batch (8 workers):  90%|████████▉ | 175/195 [04:34<00:30,  1.51s/it]Processing SGLang batch (8 workers):  90%|█████████ | 176/195 [04:36<00:29,  1.54s/it]Processing SGLang batch (8 workers):  91%|█████████ | 177/195 [04:37<00:27,  1.55s/it]Processing SGLang batch (8 workers):  91%|█████████▏| 178/195 [04:39<00:26,  1.57s/it]Processing SGLang batch (8 workers):  92%|█████████▏| 179/195 [04:40<00:25,  1.58s/it]Processing SGLang batch (8 workers):  92%|█████████▏| 180/195 [04:42<00:23,  1.58s/it]Processing SGLang batch (8 workers):  93%|█████████▎| 181/195 [04:43<00:22,  1.58s/it]Processing SGLang batch (8 workers):  93%|█████████▎| 182/195 [04:45<00:19,  1.47s/it]Processing SGLang batch (8 workers):  94%|█████████▍| 183/195 [04:46<00:18,  1.50s/it]Processing SGLang batch (8 workers):  94%|█████████▍| 184/195 [04:48<00:16,  1.53s/it]Processing SGLang batch (8 workers):  95%|█████████▍| 185/195 [04:49<00:15,  1.55s/it]Processing SGLang batch (8 workers):  95%|█████████▌| 186/195 [04:51<00:14,  1.56s/it]Processing SGLang batch (8 workers):  96%|█████████▌| 187/195 [04:53<00:12,  1.57s/it]Processing SGLang batch (8 workers):  96%|█████████▋| 188/195 [04:54<00:11,  1.58s/it]Processing SGLang batch (8 workers):  97%|█████████▋| 189/195 [04:56<00:09,  1.58s/it]Processing SGLang batch (8 workers):  97%|█████████▋| 190/195 [04:57<00:07,  1.46s/it]Processing SGLang batch (8 workers):  98%|█████████▊| 191/195 [04:59<00:06,  1.50s/it]Processing SGLang batch (8 workers):  98%|█████████▊| 192/195 [05:00<00:04,  1.53s/it]Processing SGLang batch (8 workers):  99%|█████████▉| 193/195 [05:01<00:02,  1.39s/it]Processing SGLang batch (8 workers): 100%|██████████| 195/195 [05:01<00:00,  1.55s/it]
+警告: Prompt长度 38851 超过最大长度 31768，正在截断...
+截断后长度: 31768 tokens
+Sending prompt to SGLang: Request: Select the correct fi
+警告: Prompt长度 62243 超过最大长度 31768，正在截断...
+截断后长度: 31768 tokens
+Sending prompt to SGLang: Request: Select the correct fi
+警告: Prompt长度 55388 超过最大长度 31768，正在截断...
+截断后长度: 31767 tokens
+Sending prompt to SGLang: Request: Select the correct fi
+警告: Prompt长度 56303 超过最大长度 31768，正在截断...
+截断后长度: 31768 tokens
+Sending prompt to SGLang: Request: Select the correct fi
+警告: Prompt长度 63014 超过最大长度 31768，正在截断...
+截断后长度: 31768 tokens
+Sending prompt to SGLang: Request: Select the correct fi
+警告: Prompt长度 56958 超过最大长度 31768，正在截断...
+截断后长度: 31768 tokens
+Sending prompt to SGLang: Request: Select the correct fi
+警告: Prompt长度 45055 超过最大长度 31768，正在截断...
+截断后长度: 31768 tokens
+Sending prompt to SGLang: Request: Select the correct fi
+警告: Prompt长度 32477 超过最大长度 31768，正在截断...
+截断后长度: 31768 tokens
+Sending prompt to SGLang: Request: Select the correct fi
+警告: Prompt长度 55034 超过最大长度 31768，正在截断...
+截断后长度: 31768 tokens
+Sending prompt to SGLang: Request: Select the correct fi
+警告: Prompt长度 158394 超过最大长度 31768，正在截断...
+截断后长度: 31768 tokens
+Sending prompt to SGLang: Request: Select the correct fi
+警告: Prompt长度 54673 超过最大长度 31768，正在截断...
+截断后长度: 31768 tokens
+Sending prompt to SGLang: Request: Select the correct fi
+警告: Prompt长度 38323 超过最大长度 31768，正在截断...
+截断后长度: 31768 tokens
+Sending prompt to SGLang: Request: Select the correct fi
+警告: Prompt长度 36950 超过最大长度 31768，正在截断...
+截断后长度: 31768 tokens
+Sending prompt to SGLang: Request: Select the correct fi
+警告: Prompt长度 35379 超过最大长度 31768，正在截断...
+截断后长度: 31768 tokens
+Sending prompt to SGLang: Request: Select the correct fi
+警告: Prompt长度 42875 超过最大长度 31768，正在截断...
+截断后长度: 31768 tokens
+Sending prompt to SGLang: Request: Select the correct fi
+警告: Prompt长度 64491 超过最大长度 31768，正在截断...
+截断后长度: 31768 tokens
+Sending prompt to SGLang: Request: Select the correct fi
+警告: Prompt长度 45759 超过最大长度 31768，正在截断...
+截断后长度: 31768 tokens
+Sending prompt to SGLang: Request: Select the correct fi
+警告: Prompt长度 38229 超过最大长度 31768，正在截断...
+截断后长度: 31768 tokens
+Sending prompt to SGLang: Request: Select the correct fi
+警告: Prompt长度 51312 超过最大长度 31768，正在截断...
+截断后长度: 31768 tokens
+Sending prompt to SGLang: Request: Select the correct fi
+警告: Prompt长度 86283 超过最大长度 31768，正在截断...
+截断后长度: 31768 tokens
+Sending prompt to SGLang: Request: Select the correct fi
+警告: Prompt长度 52990 超过最大长度 31768，正在截断...
+截断后长度: 31768 tokens
+Sending prompt to SGLang: Request: Select the correct fi
+警告: Prompt长度 55231 超过最大长度 31768，正在截断...
+截断后长度: 31768 tokens
+Sending prompt to SGLang: Request: Select the correct fi
+警告: Prompt长度 49553 超过最大长度 31768，正在截断...
+截断后长度: 31768 tokens
+Sending prompt to SGLang: Request: Select the correct fi
+警告: Prompt长度 47057 超过最大长度 31768，正在截断...
+截断后长度: 31768 tokens
+Sending prompt to SGLang: Request: Select the correct fi
+警告: Prompt长度 49560 超过最大长度 31768，正在截断...
+截断后长度: 31768 tokens
+Sending prompt to SGLang: Request: Select the correct fi
+警告: Prompt长度 48615 超过最大长度 31768，正在截断...
+截断后长度: 31768 tokens
+Sending prompt to SGLang: Request: Select the correct fi
+警告: Prompt长度 32914 超过最大长度 31768，正在截断...
+截断后长度: 31767 tokens
+Sending prompt to SGLang: Request: Select the correct fi
+警告: Prompt长度 54078 超过最大长度 31768，正在截断...
+截断后长度: 31768 tokens
+Sending prompt to SGLang: Request: Select the correct fi
+警告: Prompt长度 67878 超过最大长度 31768，正在截断...
+截断后长度: 31768 tokens
+Sending prompt to SGLang: Request: Select the correct fi
+警告: Prompt长度 68092 超过最大长度 31768，正在截断...
+截断后长度: 31768 tokens
+Sending prompt to SGLang: Request: Select the correct fi
+警告: Prompt长度 34435 超过最大长度 31768，正在截断...
+截断后长度: 31768 tokens
+Sending prompt to SGLang: Request: Select the correct fi
+警告: Prompt长度 50319 超过最大长度 31768，正在截断...
+截断后长度: 31768 tokens
+Sending prompt to SGLang: Request: Select the correct fi
+警告: Prompt长度 34283 超过最大长度 31768，正在截断...
+截断后长度: 31768 tokens
+Sending prompt to SGLang: Request: Select the correct fi
+警告: Prompt长度 90800 超过最大长度 31768，正在截断...
+截断后长度: 31767 tokens
+Sending prompt to SGLang: Request: Select the correct fi
+警告: Prompt长度 81406 超过最大长度 31768，正在截断...
+截断后长度: 31768 tokens
+Sending prompt to SGLang: Request: Select the correct fi
+警告: Prompt长度 82612 超过最大长度 31768，正在截断...
+截断后长度: 31768 tokens
+Sending prompt to SGLang: Request: Select the correct fi
+警告: Prompt长度 40751 超过最大长度 31768，正在截断...
+截断后长度: 31768 tokens
+Sending prompt to SGLang: Request: Select the correct fi
+警告: Prompt长度 39388 超过最大长度 31768，正在截断...
+截断后长度: 31768 tokens
+Sending prompt to SGLang: Request: Select the correct fi
+警告: Prompt长度 40197 超过最大长度 31768，正在截断...
+截断后长度: 31767 tokens
+Sending prompt to SGLang: Request: Select the correct fi
+警告: Prompt长度 53531 超过最大长度 31768，正在截断...
+截断后长度: 31768 tokens
+Sending prompt to SGLang: Request: Select the correct fi
+警告: Prompt长度 46075 超过最大长度 31768，正在截断...
+截断后长度: 31768 tokens
+Sending prompt to SGLang: Request: Select the correct fi
+警告: Prompt长度 39797 超过最大长度 31768，正在截断...
+截断后长度: 31768 tokens
+Sending prompt to SGLang: Request: Select the correct fi
+警告: Prompt长度 38719 超过最大长度 31768，正在截断...
+截断后长度: 31768 tokens
+Sending prompt to SGLang: Request: Select the correct fi
+警告: Prompt长度 72238 超过最大长度 31768，正在截断...
+截断后长度: 31768 tokens
+Sending prompt to SGLang: Request: Select the correct fi
+警告: Prompt长度 57925 超过最大长度 31768，正在截断...
+截断后长度: 31768 tokens
+Sending prompt to SGLang: Request: Select the correct fi
+警告: Prompt长度 34976 超过最大长度 31768，正在截断...
+截断后长度: 31768 tokens
+Sending prompt to SGLang: Request: Select the correct fi
+警告: Prompt长度 90677 超过最大长度 31768，正在截断...
+截断后长度: 31768 tokens
+Sending prompt to SGLang: Request: Select the correct fi
+警告: Prompt长度 53606 超过最大长度 31768，正在截断...
+截断后长度: 31768 tokens
+Sending prompt to SGLang: Request: Select the correct fi
+警告: Prompt长度 36902 超过最大长度 31768，正在截断...
+截断后长度: 31768 tokens
+Sending prompt to SGLang: Request: Select the correct fi
+警告: Prompt长度 53530 超过最大长度 31768，正在截断...
+截断后长度: 31768 tokens
+Sending prompt to SGLang: Request: Select the correct fi
+Sending prompt to SGLang: Request: Select the correct fi
+警告: Prompt长度 39248 超过最大长度 31768，正在截断...
+截断后长度: 31768 tokens
+Sending prompt to SGLang: Request: Select the correct fi
+警告: Prompt长度 49208 超过最大长度 31768，正在截断...
+截断后长度: 31767 tokens
+Sending prompt to SGLang: Request: Select the correct fi
+警告: Prompt长度 50042 超过最大长度 31768，正在截断...
+截断后长度: 31768 tokens
+Sending prompt to SGLang: Request: Select the correct fi
+警告: Prompt长度 34472 超过最大长度 31768，正在截断...
+截断后长度: 31768 tokens
+Sending prompt to SGLang: Request: Select the correct fi
+警告: Prompt长度 35011 超过最大长度 31768，正在截断...
+截断后长度: 31768 tokens
+Sending prompt to SGLang: Request: Select the correct fi
+警告: Prompt长度 70428 超过最大长度 31768，正在截断...
+截断后长度: 31768 tokens
+Sending prompt to SGLang: Request: Select the correct fi
+警告: Prompt长度 45851 超过最大长度 31768，正在截断...
+截断后长度: 31768 tokens
+Sending prompt to SGLang: Request: Select the correct fi
+警告: Prompt长度 81308 超过最大长度 31768，正在截断...
+截断后长度: 31768 tokens
+Sending prompt to SGLang: Request: Select the correct fi
+警告: Prompt长度 71382 超过最大长度 31768，正在截断...
+截断后长度: 31768 tokens
+Sending prompt to SGLang: Request: Select the correct fi
+警告: Prompt长度 37265 超过最大长度 31768，正在截断...
+截断后长度: 31768 tokens
+Sending prompt to SGLang: Request: Select the correct fi
+警告: Prompt长度 40941 超过最大长度 31768，正在截断...
+截断后长度: 31768 tokens
+Sending prompt to SGLang: Request: Select the correct fi
+警告: Prompt长度 50983 超过最大长度 31768，正在截断...
+截断后长度: 31768 tokens
+Sending prompt to SGLang: Request: Select the correct fi
+警告: Prompt长度 35377 超过最大长度 31768，正在截断...
+截断后长度: 31768 tokens
+Sending prompt to SGLang: Request: Select the correct fi
+警告: Prompt长度 38811 超过最大长度 31768，正在截断...
+截断后长度: 31768 tokens
+Sending prompt to SGLang: Request: Select the correct fi
+警告: Prompt长度 41014 超过最大长度 31768，正在截断...
+截断后长度: 31768 tokens
+Sending prompt to SGLang: Request: Select the correct fi
+警告: Prompt长度 65681 超过最大长度 31768，正在截断...
+截断后长度: 31768 tokens
+Sending prompt to SGLang: Request: Select the correct fi
+警告: Prompt长度 34674 超过最大长度 31768，正在截断...
+截断后长度: 31768 tokens
+Sending prompt to SGLang: Request: Select the correct fi
+警告: Prompt长度 85906 超过最大长度 31768，正在截断...
+截断后长度: 31767 tokens
+Sending prompt to SGLang: Request: Select the correct fi
+警告: Prompt长度 43064 超过最大长度 31768，正在截断...
+截断后长度: 31768 tokens
+Sending prompt to SGLang: Request: Select the correct fi
+警告: Prompt长度 73243 超过最大长度 31768，正在截断...
+截断后长度: 31768 tokens
+Sending prompt to SGLang: Request: Select the correct fi
+警告: Prompt长度 41421 超过最大长度 31768，正在截断...
+截断后长度: 31768 tokens
+Sending prompt to SGLang: Request: Select the correct fi
+警告: Prompt长度 36413 超过最大长度 31768，正在截断...
+截断后长度: 31768 tokens
+Sending prompt to SGLang: Request: Select the correct fi
+警告: Prompt长度 39130 超过最大长度 31768，正在截断...
+截断后长度: 31768 tokens
+Sending prompt to SGLang: Request: Select the correct fi
+警告: Prompt长度 37037 超过最大长度 31768，正在截断...
+截断后长度: 31768 tokens
+Sending prompt to SGLang: Request: Select the correct fi
+警告: Prompt长度 34254 超过最大长度 31768，正在截断...
+截断后长度: 31768 tokens
+Sending prompt to SGLang: Request: Select the correct fi
+警告: Prompt长度 59908 超过最大长度 31768，正在截断...
+截断后长度: 31768 tokens
+Sending prompt to SGLang: Request: Select the correct fi
+警告: Prompt长度 35824 超过最大长度 31768，正在截断...
+截断后长度: 31768 tokens
+Sending prompt to SGLang: Request: Select the correct fi
+警告: Prompt长度 35192 超过最大长度 31768，正在截断...
+截断后长度: 31768 tokens
+Sending prompt to SGLang: Request: Select the correct fi
+警告: Prompt长度 63576 超过最大长度 31768，正在截断...
+截断后长度: 31768 tokens
+Sending prompt to SGLang: Request: Select the correct fi
+警告: Prompt长度 34793 超过最大长度 31768，正在截断...
+截断后长度: 31768 tokens
+Sending prompt to SGLang: Request: Select the correct fi
+警告: Prompt长度 50922 超过最大长度 31768，正在截断...
+截断后长度: 31767 tokens
+Sending prompt to SGLang: Request: Select the correct fi
+警告: Prompt长度 52699 超过最大长度 31768，正在截断...
+截断后长度: 31768 tokens
+Sending prompt to SGLang: Request: Select the correct fi
+警告: Prompt长度 62809 超过最大长度 31768，正在截断...
+截断后长度: 31768 tokens
+Sending prompt to SGLang: Request: Select the correct fi
+警告: Prompt长度 37317 超过最大长度 31768，正在截断...
+截断后长度: 31768 tokens
+Sending prompt to SGLang: Request: Select the correct fi
+警告: Prompt长度 35208 超过最大长度 31768，正在截断...
+截断后长度: 31768 tokens
+Sending prompt to SGLang: Request: Select the correct fi
+警告: Prompt长度 40213 超过最大长度 31768，正在截断...
+截断后长度: 31768 tokens
+Sending prompt to SGLang: Request: Select the correct fi
+警告: Prompt长度 35808 超过最大长度 31768，正在截断...
+截断后长度: 31768 tokens
+Sending prompt to SGLang: Request: Select the correct fi
+警告: Prompt长度 40633 超过最大长度 31768，正在截断...
+截断后长度: 31768 tokens
+Sending prompt to SGLang: Request: Select the correct fi
+警告: Prompt长度 32171 超过最大长度 31768，正在截断...
+截断后长度: 31767 tokens
+Sending prompt to SGLang: Request: Select the correct fi
+警告: Prompt长度 48430 超过最大长度 31768，正在截断...
+截断后长度: 31768 tokens
+Sending prompt to SGLang: Request: Select the correct fi
+警告: Prompt长度 110548 超过最大长度 31768，正在截断...
+截断后长度: 31768 tokens
+Sending prompt to SGLang: Request: Select the correct fi
+警告: Prompt长度 85513 超过最大长度 31768，正在截断...
+截断后长度: 31768 tokens
+Sending prompt to SGLang: Request: Select the correct fi
+警告: Prompt长度 72766 超过最大长度 31768，正在截断...
+截断后长度: 31768 tokens
+Sending prompt to SGLang: Request: Select the correct fi
+警告: Prompt长度 50080 超过最大长度 31768，正在截断...
+截断后长度: 31768 tokens
+Sending prompt to SGLang: Request: Select the correct fi
+警告: Prompt长度 41573 超过最大长度 31768，正在截断...
+截断后长度: 31768 tokens
+Sending prompt to SGLang: Request: Select the correct fi
+警告: Prompt长度 85780 超过最大长度 31768，正在截断...
+截断后长度: 31768 tokens
+Sending prompt to SGLang: Request: Select the correct fi
+警告: Prompt长度 79339 超过最大长度 31768，正在截断...
+截断后长度: 31768 tokens
+Sending prompt to SGLang: Request: Select the correct fi
+警告: Prompt长度 61418 超过最大长度 31768，正在截断...
+截断后长度: 31767 tokens
+Sending prompt to SGLang: Request: Select the correct fi
+警告: Prompt长度 50803 超过最大长度 31768，正在截断...
+截断后长度: 31767 tokens
+Sending prompt to SGLang: Request: Select the correct fi
+警告: Prompt长度 37350 超过最大长度 31768，正在截断...
+截断后长度: 31768 tokens
+Sending prompt to SGLang: Request: Select the correct fi
+警告: Prompt长度 51557 超过最大长度 31768，正在截断...
+截断后长度: 31768 tokens
+Sending prompt to SGLang: Request: Select the correct fi
+警告: Prompt长度 61012 超过最大长度 31768，正在截断...
+截断后长度: 31768 tokens
+Sending prompt to SGLang: Request: Select the correct fi
+警告: Prompt长度 55889 超过最大长度 31768，正在截断...
+截断后长度: 31768 tokens
+Sending prompt to SGLang: Request: Select the correct fi
+警告: Prompt长度 38559 超过最大长度 31768，正在截断...
+截断后长度: 31768 tokens
+Sending prompt to SGLang: Request: Select the correct fi
+警告: Prompt长度 49024 超过最大长度 31768，正在截断...
+截断后长度: 31768 tokens
+Sending prompt to SGLang: Request: Select the correct fi
+警告: Prompt长度 81520 超过最大长度 31768，正在截断...
+截断后长度: 31768 tokens
+Sending prompt to SGLang: Request: Select the correct fi
+警告: Prompt长度 69415 超过最大长度 31768，正在截断...
+截断后长度: 31768 tokens
+Sending prompt to SGLang: Request: Select the correct fi
+警告: Prompt长度 66103 超过最大长度 31768，正在截断...
+截断后长度: 31768 tokens
+Sending prompt to SGLang: Request: Select the correct fi
+警告: Prompt长度 87335 超过最大长度 31768，正在截断...
+截断后长度: 31768 tokens
+Sending prompt to SGLang: Request: Select the correct fi
+警告: Prompt长度 48631 超过最大长度 31768，正在截断...
+截断后长度: 31768 tokens
+Sending prompt to SGLang: Request: Select the correct fi
+警告: Prompt长度 33621 超过最大长度 31768，正在截断...
+截断后长度: 31768 tokens
+Sending prompt to SGLang: Request: Select the correct fi
+警告: Prompt长度 43436 超过最大长度 31768，正在截断...
+截断后长度: 31768 tokens
+Sending prompt to SGLang: Request: Select the correct fi
+警告: Prompt长度 40356 超过最大长度 31768，正在截断...
+截断后长度: 31768 tokens
+Sending prompt to SGLang: Request: Select the correct fi
+警告: Prompt长度 32797 超过最大长度 31768，正在截断...
+截断后长度: 31768 tokens
+Sending prompt to SGLang: Request: Select the correct fi
+警告: Prompt长度 67438 超过最大长度 31768，正在截断...
+截断后长度: 31768 tokens
+Sending prompt to SGLang: Request: Select the correct fi
+警告: Prompt长度 39208 超过最大长度 31768，正在截断...
+截断后长度: 31768 tokens
+Sending prompt to SGLang: Request: Select the correct fi
+警告: Prompt长度 70903 超过最大长度 31768，正在截断...
+截断后长度: 31768 tokens
+Sending prompt to SGLang: Request: Select the correct fi
+警告: Prompt长度 52796 超过最大长度 31768，正在截断...
+截断后长度: 31768 tokens
+Sending prompt to SGLang: Request: Select the correct fi
+警告: Prompt长度 50994 超过最大长度 31768，正在截断...
+截断后长度: 31767 tokens
+Sending prompt to SGLang: Request: Select the correct fi
+警告: Prompt长度 62878 超过最大长度 31768，正在截断...
+截断后长度: 31768 tokens
+Sending prompt to SGLang: Request: Select the correct fi
+警告: Prompt长度 52111 超过最大长度 31768，正在截断...
+截断后长度: 31768 tokens
+Sending prompt to SGLang: Request: Select the correct fi
+警告: Prompt长度 45762 超过最大长度 31768，正在截断...
+截断后长度: 31768 tokens
+Sending prompt to SGLang: Request: Select the correct fi
+警告: Prompt长度 62457 超过最大长度 31768，正在截断...
+截断后长度: 31768 tokens
+Sending prompt to SGLang: Request: Select the correct fi
+警告: Prompt长度 37080 超过最大长度 31768，正在截断...
+截断后长度: 31768 tokens
+Sending prompt to SGLang: Request: Select the correct fi
+警告: Prompt长度 36122 超过最大长度 31768，正在截断...
+截断后长度: 31768 tokens
+Sending prompt to SGLang: Request: Select the correct fi
+警告: Prompt长度 34199 超过最大长度 31768，正在截断...
+截断后长度: 31768 tokens
+Sending prompt to SGLang: Request: Select the correct fi
+警告: Prompt长度 43436 超过最大长度 31768，正在截断...
+截断后长度: 31768 tokens
+Sending prompt to SGLang: Request: Select the correct fi
+警告: Prompt长度 35202 超过最大长度 31768，正在截断...
+截断后长度: 31768 tokens
+Sending prompt to SGLang: Request: Select the correct fi
+警告: Prompt长度 70122 超过最大长度 31768，正在截断...
+截断后长度: 31768 tokens
+Sending prompt to SGLang: Request: Select the correct fi
+警告: Prompt长度 44544 超过最大长度 31768，正在截断...
+截断后长度: 31768 tokens
+Sending prompt to SGLang: Request: Select the correct fi
+警告: Prompt长度 71915 超过最大长度 31768，正在截断...
+截断后长度: 31767 tokens
+Sending prompt to SGLang: Request: Select the correct fi
+警告: Prompt长度 34917 超过最大长度 31768，正在截断...
+截断后长度: 31768 tokens
+Sending prompt to SGLang: Request: Select the correct fi
+警告: Prompt长度 89136 超过最大长度 31768，正在截断...
+截断后长度: 31768 tokens
+Sending prompt to SGLang: Request: Select the correct fi
+警告: Prompt长度 44809 超过最大长度 31768，正在截断...
+截断后长度: 31768 tokens
+Sending prompt to SGLang: Request: Select the correct fi
+警告: Prompt长度 41877 超过最大长度 31768，正在截断...
+截断后长度: 31767 tokens
+Sending prompt to SGLang: Request: Select the correct fi
+警告: Prompt长度 39884 超过最大长度 31768，正在截断...
+截断后长度: 31768 tokens
+Sending prompt to SGLang: Request: Select the correct fi
+警告: Prompt长度 38010 超过最大长度 31768，正在截断...
+截断后长度: 31768 tokens
+Sending prompt to SGLang: Request: Select the correct fi
+警告: Prompt长度 66885 超过最大长度 31768，正在截断...
+截断后长度: 31768 tokens
+Sending prompt to SGLang: Request: Select the correct fi
+警告: Prompt长度 35677 超过最大长度 31768，正在截断...
+截断后长度: 31768 tokens
+Sending prompt to SGLang: Request: Select the correct fi
+警告: Prompt长度 64055 超过最大长度 31768，正在截断...
+截断后长度: 31768 tokens
+Sending prompt to SGLang: Request: Select the correct fi
+警告: Prompt长度 69799 超过最大长度 31768，正在截断...
+截断后长度: 31768 tokens
+Sending prompt to SGLang: Request: Select the correct fi
+警告: Prompt长度 59197 超过最大长度 31768，正在截断...
+截断后长度: 31768 tokens
+Sending prompt to SGLang: Request: Select the correct fi
+警告: Prompt长度 130471 超过最大长度 31768，正在截断...
+截断后长度: 31767 tokens
+Sending prompt to SGLang: Request: Select the correct fi
+警告: Prompt长度 76423 超过最大长度 31768，正在截断...
+截断后长度: 31768 tokens
+Sending prompt to SGLang: Request: Select the correct fi
+警告: Prompt长度 50507 超过最大长度 31768，正在截断...
+截断后长度: 31768 tokens
+Sending prompt to SGLang: Request: Select the correct fi
+警告: Prompt长度 33984 超过最大长度 31768，正在截断...
+截断后长度: 31768 tokens
+Sending prompt to SGLang: Request: Select the correct fi
+警告: Prompt长度 36554 超过最大长度 31768，正在截断...
+截断后长度: 31768 tokens
+Sending prompt to SGLang: Request: Select the correct fi
+警告: Prompt长度 58110 超过最大长度 31768，正在截断...
+截断后长度: 31768 tokens
+Sending prompt to SGLang: Request: Select the correct fi
+警告: Prompt长度 63271 超过最大长度 31768，正在截断...
+截断后长度: 31768 tokens
+Sending prompt to SGLang: Request: Select the correct fi
+警告: Prompt长度 39744 超过最大长度 31768，正在截断...
+截断后长度: 31768 tokens
+Sending prompt to SGLang: Request: Select the correct fi
+警告: Prompt长度 37727 超过最大长度 31768，正在截断...
+截断后长度: 31768 tokens
+Sending prompt to SGLang: Request: Select the correct fi
+警告: Prompt长度 37219 超过最大长度 31768，正在截断...
+截断后长度: 31768 tokens
+Sending prompt to SGLang: Request: Select the correct fi
+警告: Prompt长度 67637 超过最大长度 31768，正在截断...
+截断后长度: 31768 tokens
+Sending prompt to SGLang: Request: Select the correct fi
+警告: Prompt长度 46002 超过最大长度 31768，正在截断...
+截断后长度: 31768 tokens
+Sending prompt to SGLang: Request: Select the correct fi
+警告: Prompt长度 52833 超过最大长度 31768，正在截断...
+截断后长度: 31767 tokens
+Sending prompt to SGLang: Request: Select the correct fi
+警告: Prompt长度 45152 超过最大长度 31768，正在截断...
+截断后长度: 31768 tokens
+Sending prompt to SGLang: Request: Select the correct fi
+警告: Prompt长度 43102 超过最大长度 31768，正在截断...
+截断后长度: 31768 tokens
+Sending prompt to SGLang: Request: Select the correct fi
+警告: Prompt长度 36682 超过最大长度 31768，正在截断...
+截断后长度: 31768 tokens
+Sending prompt to SGLang: Request: Select the correct fi
+警告: Prompt长度 56615 超过最大长度 31768，正在截断...
+截断后长度: 31768 tokens
+Sending prompt to SGLang: Request: Select the correct fi
+警告: Prompt长度 68400 超过最大长度 31768，正在截断...
+截断后长度: 31767 tokens
+Sending prompt to SGLang: Request: Select the correct fi
+警告: Prompt长度 34569 超过最大长度 31768，正在截断...
+截断后长度: 31768 tokens
+Sending prompt to SGLang: Request: Select the correct fi
+警告: Prompt长度 47618 超过最大长度 31768，正在截断...
+截断后长度: 31768 tokens
+Sending prompt to SGLang: Request: Select the correct fi
+警告: Prompt长度 39769 超过最大长度 31768，正在截断...
+截断后长度: 31768 tokens
+Sending prompt to SGLang: Request: Select the correct fi
+警告: Prompt长度 63713 超过最大长度 31768，正在截断...
+截断后长度: 31768 tokens
+Sending prompt to SGLang: Request: Select the correct fi
+警告: Prompt长度 46146 超过最大长度 31768，正在截断...
+截断后长度: 31768 tokens
+Sending prompt to SGLang: Request: Select the correct fi
+警告: Prompt长度 50660 超过最大长度 31768，正在截断...
+截断后长度: 31768 tokens
+Sending prompt to SGLang: Request: Select the correct fi
+警告: Prompt长度 72382 超过最大长度 31768，正在截断...
+截断后长度: 31768 tokens
+Sending prompt to SGLang: Request: Select the correct fi
+警告: Prompt长度 39312 超过最大长度 31768，正在截断...
+截断后长度: 31768 tokens
+Sending prompt to SGLang: Request: Select the correct fi
+警告: Prompt长度 47930 超过最大长度 31768，正在截断...
+截断后长度: 31768 tokens
+Sending prompt to SGLang: Request: Select the correct fi
+警告: Prompt长度 79727 超过最大长度 31768，正在截断...
+截断后长度: 31768 tokens
+Sending prompt to SGLang: Request: Select the correct fi
+警告: Prompt长度 37658 超过最大长度 31768，正在截断...
+截断后长度: 31768 tokens
+Sending prompt to SGLang: Request: Select the correct fi
+警告: Prompt长度 67924 超过最大长度 31768，正在截断...
+截断后长度: 31768 tokens
+Sending prompt to SGLang: Request: Select the correct fi
+警告: Prompt长度 67745 超过最大长度 31768，正在截断...
+截断后长度: 31768 tokens
+Sending prompt to SGLang: Request: Select the correct fi
+警告: Prompt长度 37562 超过最大长度 31768，正在截断...
+截断后长度: 31767 tokens
+Sending prompt to SGLang: Request: Select the correct fi
+警告: Prompt长度 68641 超过最大长度 31768，正在截断...
+截断后长度: 31768 tokens
+Sending prompt to SGLang: Request: Select the correct fi
+警告: Prompt长度 55504 超过最大长度 31768，正在截断...
+截断后长度: 31768 tokens
+Sending prompt to SGLang: Request: Select the correct fi
+警告: Prompt长度 60282 超过最大长度 31768，正在截断...
+截断后长度: 31768 tokens
+Sending prompt to SGLang: Request: Select the correct fi
+警告: Prompt长度 51259 超过最大长度 31768，正在截断...
+截断后长度: 31768 tokens
+Sending prompt to SGLang: Request: Select the correct fi
+警告: Prompt长度 35664 超过最大长度 31768，正在截断...
+截断后长度: 31768 tokens
+Sending prompt to SGLang: Request: Select the correct fi
+警告: Prompt长度 69523 超过最大长度 31768，正在截断...
+截断后长度: 31768 tokens
+Sending prompt to SGLang: Request: Select the correct fi
+警告: Prompt长度 37295 超过最大长度 31768，正在截断...
+截断后长度: 31768 tokens
+Sending prompt to SGLang: Request: Select the correct fi
+警告: Prompt长度 43131 超过最大长度 31768，正在截断...
+截断后长度: 31767 tokens
+Sending prompt to SGLang: Request: Select the correct fi
+警告: Prompt长度 39970 超过最大长度 31768，正在截断...
+截断后长度: 31768 tokens
+Sending prompt to SGLang: Request: Select the correct fi
+警告: Prompt长度 45001 超过最大长度 31768，正在截断...
+截断后长度: 31768 tokens
+Sending prompt to SGLang: Request: Select the correct fi
+警告: Prompt长度 38125 超过最大长度 31768，正在截断...
+截断后长度: 31768 tokens
+Sending prompt to SGLang: Request: Select the correct fi
+警告: Prompt长度 33449 超过最大长度 31768，正在截断...
+截断后长度: 31768 tokens
+Sending prompt to SGLang: Request: Select the correct fi
+警告: Prompt长度 75211 超过最大长度 31768，正在截断...
+截断后长度: 31768 tokens
+Sending prompt to SGLang: Request: Select the correct fi
+警告: Prompt长度 45082 超过最大长度 31768，正在截断...
+截断后长度: 31768 tokens
+Sending prompt to SGLang: Request: Select the correct fi
+警告: Prompt长度 70755 超过最大长度 31768，正在截断...
+截断后长度: 31768 tokens
+Sending prompt to SGLang: Request: Select the correct fi
+警告: Prompt长度 42317 超过最大长度 31768，正在截断...
+截断后长度: 31768 tokens
+Sending prompt to SGLang: Request: Select the correct fi
+警告: Prompt长度 87127 超过最大长度 31768，正在截断...
+截断后长度: 31768 tokens
+Sending prompt to SGLang: Request: Select the correct fi
+警告: Prompt长度 42069 超过最大长度 31768，正在截断...
+截断后长度: 31768 tokens
+Sending prompt to SGLang: Request: Select the correct fi
+警告: Prompt长度 82282 超过最大长度 31768，正在截断...
+截断后长度: 31768 tokens
+Sending prompt to SGLang: Request: Select the correct fi
+警告: Prompt长度 36360 超过最大长度 31768，正在截断...
+截断后长度: 31768 tokens
+Sending prompt to SGLang: Request: Select the correct fi
+预测完成，结果已保存到: results/issue_fix/fix_patch/L56-D1920-qwen_gdn_qwen2-e1-nh6-hd64-nvh30-A0-S4096-step1-mix2b-token9.2B-rwkv-54-hf-A7-0_8_16_24_32_40_48.jsonl
+Namespace(save_dir='results', dataset='issue_fix', task='plan', model='/mnt/yulan_pretrain/gaoyanzipeng/models/distill/L56-D1920-qwen_gdn_qwen2-e1-nh6-hd64-nvh30-A0-S4096-step1-mix2b-token9.2B/rwkv-54-hf-A7-0_8_16_24_32_40_48', backend='sglang', tensor_parallel_size=2, batch_size=500, max_workers=8, no_use_batch=False)
+L56-D1920-qwen_gdn_qwen2-e1-nh6-hd64-nvh30-A0-S4096-step1-mix2b-token9.2B-rwkv-54-hf-A7-0_8_16_24_32_40_48
+正在从 '/mnt/yulan_pretrain/gaoyanzipeng/models/distill/L56-D1920-qwen_gdn_qwen2-e1-nh6-hd64-nvh30-A0-S4096-step1-mix2b-token9.2B/rwkv-54-hf-A7-0_8_16_24_32_40_48' 加载Tokenizer...
+使用后端: sglang
+正在初始化SGLang API客户端，目标URL: http://0.0.0.0:7664/v1
+使用批量处理模式，batch_size=500
+SGLang使用多线程并发，max_workers=8
+Processing issue_fix/plan batch 0 of 1
+Processing SGLang batch (8 workers):   0%|          | 0/1 [00:00<?, ?it/s]Processing SGLang batch (8 workers): 100%|██████████| 1/1 [00:02<00:00,  2.74s/it]Processing SGLang batch (8 workers): 100%|██████████| 1/1 [00:02<00:00,  2.74s/it]
+警告: Prompt长度 60402 超过最大长度 31768，正在截断...
+截断后长度: 31768 tokens
+Sending prompt to SGLang: Request: Select the correct ne
+预测完成，结果已保存到: results/issue_fix/plan/L56-D1920-qwen_gdn_qwen2-e1-nh6-hd64-nvh30-A0-S4096-step1-mix2b-token9.2B-rwkv-54-hf-A7-0_8_16_24_32_40_48.jsonl
+Namespace(save_dir='results', dataset='issue_fix', task='tool_call', model='/mnt/yulan_pretrain/gaoyanzipeng/models/distill/L56-D1920-qwen_gdn_qwen2-e1-nh6-hd64-nvh30-A0-S4096-step1-mix2b-token9.2B/rwkv-54-hf-A7-0_8_16_24_32_40_48', backend='sglang', tensor_parallel_size=2, batch_size=500, max_workers=8, no_use_batch=False)
+L56-D1920-qwen_gdn_qwen2-e1-nh6-hd64-nvh30-A0-S4096-step1-mix2b-token9.2B-rwkv-54-hf-A7-0_8_16_24_32_40_48
+results/issue_fix/tool_call/L56-D1920-qwen_gdn_qwen2-e1-nh6-hd64-nvh30-A0-S4096-step1-mix2b-token9.2B-rwkv-54-hf-A7-0_8_16_24_32_40_48.jsonl 所有数据都已处理过，没有新的数据需要预测。
+Namespace(save_dir='results', dataset='issue_fix', task='test_patch', model='/mnt/yulan_pretrain/gaoyanzipeng/models/distill/L56-D1920-qwen_gdn_qwen2-e1-nh6-hd64-nvh30-A0-S4096-step1-mix2b-token9.2B/rwkv-54-hf-A7-0_8_16_24_32_40_48', backend='sglang', tensor_parallel_size=2, batch_size=500, max_workers=8, no_use_batch=False)
+L56-D1920-qwen_gdn_qwen2-e1-nh6-hd64-nvh30-A0-S4096-step1-mix2b-token9.2B-rwkv-54-hf-A7-0_8_16_24_32_40_48
+正在从 '/mnt/yulan_pretrain/gaoyanzipeng/models/distill/L56-D1920-qwen_gdn_qwen2-e1-nh6-hd64-nvh30-A0-S4096-step1-mix2b-token9.2B/rwkv-54-hf-A7-0_8_16_24_32_40_48' 加载Tokenizer...
+使用后端: sglang
+正在初始化SGLang API客户端，目标URL: http://0.0.0.0:7664/v1
+使用批量处理模式，batch_size=500
+SGLang使用多线程并发，max_workers=8
+Processing issue_fix/test_patch batch 0 of 1
+Processing SGLang batch (8 workers):   0%|          | 0/6 [00:00<?, ?it/s]Processing SGLang batch (8 workers):  17%|█▋        | 1/6 [00:02<00:14,  2.91s/it]Processing SGLang batch (8 workers): 100%|██████████| 6/6 [00:02<00:00,  2.02it/s]
+Sending prompt to SGLang: Question: Which is the correct
+Sending prompt to SGLang: Question: Which is the correct
+Sending prompt to SGLang: Question: Which is the correct
+Sending prompt to SGLang: Question: Which is the correct
+Sending prompt to SGLang: Question: Which is the correct
+Sending prompt to SGLang: Question: Which is the correct
+预测完成，结果已保存到: results/issue_fix/test_patch/L56-D1920-qwen_gdn_qwen2-e1-nh6-hd64-nvh30-A0-S4096-step1-mix2b-token9.2B-rwkv-54-hf-A7-0_8_16_24_32_40_48.jsonl
+更新结果文件
+开始分析文件夹: /mnt/yulan_pretrain/pretrain-linear-moe/evaluation/APTBench/code/results/deepresearch/plan_en
+正在处理文件: Dist-s4096-mix10b-token9.2b-CPT-comb2b-GDN-mtp0-kh64-vh64-nkh8-nvh32-A7-21_23_41_44_46_49_52-mp2pp1-sl16384bs256lr2e5mlr7e7g8-iter_476-hf.jsonl...
+正在处理文件: Distilled-gdn-s4096-mix10b-token9.2b-CPT-comb2b-2.6b-lr-2e-5-7e-7-bs-1-gbs-256-seqlen-16384-rope-490000-hf.jsonl...
+正在处理文件: L56-D1920-qwen_gdn_qwen2-e1-nh6-hd64-nvh30-A0-S4096-step1-mix2b-token9.2B-rwkv-49-hf-A7-0_8_16_24_32_40_48.jsonl...
+正在处理文件: L56-D1920-qwen_gdn_qwen2-e1-nh6-hd64-nvh30-A0-S4096-step1-mix2b-token9.2B-rwkv-54-hf-A7-0_8_16_24_32_40_48.jsonl...
+正在处理文件: L56-D1920-qwen_gdn_qwen2-e1-nh6-hd64-nvh30-A0-S4096-step1-mix2b-token9.2B-rwkv-final-hf-A7-0_8_16_24_32_40_48.jsonl...
+正在处理文件: L56-D1920-qwen_gdn_qwen2-e1-nh6-hd64-nvh30-A0-S4096-step1-mix2b-token9.2B-rwkv-final-hf-A7-1_23_30_41_46_49_52.jsonl...
+正在处理文件: Qwen3-0.6B-Base.jsonl...
+正在处理文件: Qwen3-0.6B.jsonl...
+正在处理文件: based-distill56l-rand2b-s512-final_gdn-hybrid-A0-nhv30-nhk6-hd64-ev1_cpt-comb2b-s4096-iter476-hf.jsonl...
+正在处理文件: yulan-team-YuLan-Mini.jsonl...
+正在处理文件: yulan_pretrain-OpenCoder-1.5B-Base-32768.jsonl...
+
+分析完成。
+结果已保存至: /mnt/yulan_pretrain/pretrain-linear-moe/evaluation/APTBench/code/results/deepresearch/plan_en/total_result.txt
+开始分析文件夹: /mnt/yulan_pretrain/pretrain-linear-moe/evaluation/APTBench/code/results/deepresearch/plan_zh
+正在处理文件: Dist-s4096-mix10b-token9.2b-CPT-comb2b-GDN-mtp0-kh64-vh64-nkh8-nvh32-A7-21_23_41_44_46_49_52-mp2pp1-sl16384bs256lr2e5mlr7e7g8-iter_476-hf.jsonl...
+正在处理文件: Distilled-gdn-s4096-mix10b-token9.2b-CPT-comb2b-2.6b-lr-2e-5-7e-7-bs-1-gbs-256-seqlen-16384-rope-490000-hf.jsonl...
+正在处理文件: L56-D1920-qwen_gdn_qwen2-e1-nh6-hd64-nvh30-A0-S4096-step1-mix2b-token9.2B-rwkv-49-hf-A7-0_8_16_24_32_40_48.jsonl...
+正在处理文件: L56-D1920-qwen_gdn_qwen2-e1-nh6-hd64-nvh30-A0-S4096-step1-mix2b-token9.2B-rwkv-54-hf-A7-0_8_16_24_32_40_48.jsonl...
+正在处理文件: L56-D1920-qwen_gdn_qwen2-e1-nh6-hd64-nvh30-A0-S4096-step1-mix2b-token9.2B-rwkv-final-hf-A7-0_8_16_24_32_40_48.jsonl...
+正在处理文件: L56-D1920-qwen_gdn_qwen2-e1-nh6-hd64-nvh30-A0-S4096-step1-mix2b-token9.2B-rwkv-final-hf-A7-1_23_30_41_46_49_52.jsonl...
+正在处理文件: Qwen3-0.6B-Base.jsonl...
+正在处理文件: Qwen3-0.6B.jsonl...
+正在处理文件: based-distill56l-rand2b-s512-final_gdn-hybrid-A0-nhv30-nhk6-hd64-ev1_cpt-comb2b-s4096-iter476-hf.jsonl...
+正在处理文件: yulan-team-YuLan-Mini.jsonl...
+正在处理文件: yulan_pretrain-OpenCoder-1.5B-Base-32768.jsonl...
+
+分析完成。
+结果已保存至: /mnt/yulan_pretrain/pretrain-linear-moe/evaluation/APTBench/code/results/deepresearch/plan_zh/total_result.txt
+开始分析文件夹: /mnt/yulan_pretrain/pretrain-linear-moe/evaluation/APTBench/code/results/deepresearch/summ_ans_en
+正在处理文件: Dist-s4096-mix10b-token9.2b-CPT-comb2b-GDN-mtp0-kh64-vh64-nkh8-nvh32-A7-21_23_41_44_46_49_52-mp2pp1-sl16384bs256lr2e5mlr7e7g8-iter_476-hf.jsonl...
+正在处理文件: Distilled-gdn-s4096-mix10b-token9.2b-CPT-comb2b-2.6b-lr-2e-5-7e-7-bs-1-gbs-256-seqlen-16384-rope-490000-hf.jsonl...
+正在处理文件: L56-D1920-qwen_gdn_qwen2-e1-nh6-hd64-nvh30-A0-S4096-step1-mix2b-token9.2B-rwkv-49-hf-A7-0_8_16_24_32_40_48.jsonl...
+正在处理文件: L56-D1920-qwen_gdn_qwen2-e1-nh6-hd64-nvh30-A0-S4096-step1-mix2b-token9.2B-rwkv-54-hf-A7-0_8_16_24_32_40_48.jsonl...
+正在处理文件: L56-D1920-qwen_gdn_qwen2-e1-nh6-hd64-nvh30-A0-S4096-step1-mix2b-token9.2B-rwkv-final-hf-A7-0_8_16_24_32_40_48.jsonl...
+正在处理文件: L56-D1920-qwen_gdn_qwen2-e1-nh6-hd64-nvh30-A0-S4096-step1-mix2b-token9.2B-rwkv-final-hf-A7-1_23_30_41_46_49_52.jsonl...
+正在处理文件: Qwen3-0.6B-Base.jsonl...
+正在处理文件: Qwen3-0.6B.jsonl...
+正在处理文件: based-distill56l-rand2b-s512-final_gdn-hybrid-A0-nhv30-nhk6-hd64-ev1_cpt-comb2b-s4096-iter476-hf.jsonl...
+正在处理文件: yulan-team-YuLan-Mini.jsonl...
+正在处理文件: yulan_pretrain-OpenCoder-1.5B-Base-32768.jsonl...
+
+分析完成。
+结果已保存至: /mnt/yulan_pretrain/pretrain-linear-moe/evaluation/APTBench/code/results/deepresearch/summ_ans_en/total_result.txt
+开始分析文件夹: /mnt/yulan_pretrain/pretrain-linear-moe/evaluation/APTBench/code/results/deepresearch/summ_ans_zh
+正在处理文件: Dist-s4096-mix10b-token9.2b-CPT-comb2b-GDN-mtp0-kh64-vh64-nkh8-nvh32-A7-21_23_41_44_46_49_52-mp2pp1-sl16384bs256lr2e5mlr7e7g8-iter_476-hf.jsonl...
+正在处理文件: Distilled-gdn-s4096-mix10b-token9.2b-CPT-comb2b-2.6b-lr-2e-5-7e-7-bs-1-gbs-256-seqlen-16384-rope-490000-hf.jsonl...
+正在处理文件: L56-D1920-qwen_gdn_qwen2-e1-nh6-hd64-nvh30-A0-S4096-step1-mix2b-token9.2B-rwkv-49-hf-A7-0_8_16_24_32_40_48.jsonl...
+正在处理文件: L56-D1920-qwen_gdn_qwen2-e1-nh6-hd64-nvh30-A0-S4096-step1-mix2b-token9.2B-rwkv-54-hf-A7-0_8_16_24_32_40_48.jsonl...
+正在处理文件: L56-D1920-qwen_gdn_qwen2-e1-nh6-hd64-nvh30-A0-S4096-step1-mix2b-token9.2B-rwkv-final-hf-A7-0_8_16_24_32_40_48.jsonl...
+正在处理文件: L56-D1920-qwen_gdn_qwen2-e1-nh6-hd64-nvh30-A0-S4096-step1-mix2b-token9.2B-rwkv-final-hf-A7-1_23_30_41_46_49_52.jsonl...
+正在处理文件: Qwen3-0.6B-Base.jsonl...
+正在处理文件: Qwen3-0.6B.jsonl...
+正在处理文件: based-distill56l-rand2b-s512-final_gdn-hybrid-A0-nhv30-nhk6-hd64-ev1_cpt-comb2b-s4096-iter476-hf.jsonl...
+正在处理文件: yulan-team-YuLan-Mini.jsonl...
+正在处理文件: yulan_pretrain-OpenCoder-1.5B-Base-32768.jsonl...
+
+分析完成。
+结果已保存至: /mnt/yulan_pretrain/pretrain-linear-moe/evaluation/APTBench/code/results/deepresearch/summ_ans_zh/total_result.txt
+开始分析文件夹: /mnt/yulan_pretrain/pretrain-linear-moe/evaluation/APTBench/code/results/deepresearch/openend_plan_en
+正在处理文件: Dist-s4096-mix10b-token9.2b-CPT-comb2b-GDN-mtp0-kh64-vh64-nkh8-nvh32-A7-21_23_41_44_46_49_52-mp2pp1-sl16384bs256lr2e5mlr7e7g8-iter_476-hf.jsonl...
+正在处理文件: Distilled-gdn-s4096-mix10b-token9.2b-CPT-comb2b-2.6b-lr-2e-5-7e-7-bs-1-gbs-256-seqlen-16384-rope-490000-hf.jsonl...
+正在处理文件: L56-D1920-qwen_gdn_qwen2-e1-nh6-hd64-nvh30-A0-S4096-step1-mix2b-token9.2B-rwkv-49-hf-A7-0_8_16_24_32_40_48.jsonl...
+正在处理文件: L56-D1920-qwen_gdn_qwen2-e1-nh6-hd64-nvh30-A0-S4096-step1-mix2b-token9.2B-rwkv-54-hf-A7-0_8_16_24_32_40_48.jsonl...
+正在处理文件: L56-D1920-qwen_gdn_qwen2-e1-nh6-hd64-nvh30-A0-S4096-step1-mix2b-token9.2B-rwkv-final-hf-A7-0_8_16_24_32_40_48.jsonl...
+正在处理文件: L56-D1920-qwen_gdn_qwen2-e1-nh6-hd64-nvh30-A0-S4096-step1-mix2b-token9.2B-rwkv-final-hf-A7-1_23_30_41_46_49_52.jsonl...
+正在处理文件: Qwen3-0.6B-Base.jsonl...
+正在处理文件: Qwen3-0.6B.jsonl...
+正在处理文件: based-distill56l-rand2b-s512-final_gdn-hybrid-A0-nhv30-nhk6-hd64-ev1_cpt-comb2b-s4096-iter476-hf.jsonl...
+正在处理文件: yulan-team-YuLan-Mini.jsonl...
+正在处理文件: yulan_pretrain-OpenCoder-1.5B-Base-32768.jsonl...
+
+分析完成。
+结果已保存至: /mnt/yulan_pretrain/pretrain-linear-moe/evaluation/APTBench/code/results/deepresearch/openend_plan_en/total_result.txt
+开始分析文件夹: /mnt/yulan_pretrain/pretrain-linear-moe/evaluation/APTBench/code/results/deepresearch/openend_citation_en
+正在处理文件: Dist-s4096-mix10b-token9.2b-CPT-comb2b-GDN-mtp0-kh64-vh64-nkh8-nvh32-A7-21_23_41_44_46_49_52-mp2pp1-sl16384bs256lr2e5mlr7e7g8-iter_476-hf.jsonl...
+正在处理文件: Distilled-gdn-s4096-mix10b-token9.2b-CPT-comb2b-2.6b-lr-2e-5-7e-7-bs-1-gbs-256-seqlen-16384-rope-490000-hf.jsonl...
+正在处理文件: L56-D1920-qwen_gdn_qwen2-e1-nh6-hd64-nvh30-A0-S4096-step1-mix2b-token9.2B-rwkv-49-hf-A7-0_8_16_24_32_40_48.jsonl...
+正在处理文件: L56-D1920-qwen_gdn_qwen2-e1-nh6-hd64-nvh30-A0-S4096-step1-mix2b-token9.2B-rwkv-54-hf-A7-0_8_16_24_32_40_48.jsonl...
+正在处理文件: L56-D1920-qwen_gdn_qwen2-e1-nh6-hd64-nvh30-A0-S4096-step1-mix2b-token9.2B-rwkv-final-hf-A7-0_8_16_24_32_40_48.jsonl...
+正在处理文件: L56-D1920-qwen_gdn_qwen2-e1-nh6-hd64-nvh30-A0-S4096-step1-mix2b-token9.2B-rwkv-final-hf-A7-1_23_30_41_46_49_52.jsonl...
+正在处理文件: Qwen3-0.6B-Base.jsonl...
+正在处理文件: Qwen3-0.6B.jsonl...
+正在处理文件: based-distill56l-rand2b-s512-final_gdn-hybrid-A0-nhv30-nhk6-hd64-ev1_cpt-comb2b-s4096-iter476-hf.jsonl...
+正在处理文件: yulan-team-YuLan-Mini.jsonl...
+正在处理文件: yulan_pretrain-OpenCoder-1.5B-Base-32768.jsonl...
+
+分析完成。
+结果已保存至: /mnt/yulan_pretrain/pretrain-linear-moe/evaluation/APTBench/code/results/deepresearch/openend_citation_en/total_result.txt
+开始分析文件夹: /mnt/yulan_pretrain/pretrain-linear-moe/evaluation/APTBench/code/results/deepresearch/openend_citation_zh
+正在处理文件: Dist-s4096-mix10b-token9.2b-CPT-comb2b-GDN-mtp0-kh64-vh64-nkh8-nvh32-A7-21_23_41_44_46_49_52-mp2pp1-sl16384bs256lr2e5mlr7e7g8-iter_476-hf.jsonl...
+正在处理文件: Distilled-gdn-s4096-mix10b-token9.2b-CPT-comb2b-2.6b-lr-2e-5-7e-7-bs-1-gbs-256-seqlen-16384-rope-490000-hf.jsonl...
+正在处理文件: L56-D1920-qwen_gdn_qwen2-e1-nh6-hd64-nvh30-A0-S4096-step1-mix2b-token9.2B-rwkv-49-hf-A7-0_8_16_24_32_40_48.jsonl...
+正在处理文件: L56-D1920-qwen_gdn_qwen2-e1-nh6-hd64-nvh30-A0-S4096-step1-mix2b-token9.2B-rwkv-54-hf-A7-0_8_16_24_32_40_48.jsonl...
+正在处理文件: L56-D1920-qwen_gdn_qwen2-e1-nh6-hd64-nvh30-A0-S4096-step1-mix2b-token9.2B-rwkv-final-hf-A7-0_8_16_24_32_40_48.jsonl...
+正在处理文件: L56-D1920-qwen_gdn_qwen2-e1-nh6-hd64-nvh30-A0-S4096-step1-mix2b-token9.2B-rwkv-final-hf-A7-1_23_30_41_46_49_52.jsonl...
+正在处理文件: Qwen3-0.6B-Base.jsonl...
+正在处理文件: Qwen3-0.6B.jsonl...
+正在处理文件: based-distill56l-rand2b-s512-final_gdn-hybrid-A0-nhv30-nhk6-hd64-ev1_cpt-comb2b-s4096-iter476-hf.jsonl...
+正在处理文件: yulan-team-YuLan-Mini.jsonl...
+正在处理文件: yulan_pretrain-OpenCoder-1.5B-Base-32768.jsonl...
+
+分析完成。
+结果已保存至: /mnt/yulan_pretrain/pretrain-linear-moe/evaluation/APTBench/code/results/deepresearch/openend_citation_zh/total_result.txt
+开始分析文件夹: /mnt/yulan_pretrain/pretrain-linear-moe/evaluation/APTBench/code/results/deepresearch/openend_quality_en
+正在处理文件: Dist-s4096-mix10b-token9.2b-CPT-comb2b-GDN-mtp0-kh64-vh64-nkh8-nvh32-A7-21_23_41_44_46_49_52-mp2pp1-sl16384bs256lr2e5mlr7e7g8-iter_476-hf.jsonl...
+正在处理文件: Distilled-gdn-s4096-mix10b-token9.2b-CPT-comb2b-2.6b-lr-2e-5-7e-7-bs-1-gbs-256-seqlen-16384-rope-490000-hf.jsonl...
+正在处理文件: L56-D1920-qwen_gdn_qwen2-e1-nh6-hd64-nvh30-A0-S4096-step1-mix2b-token9.2B-rwkv-49-hf-A7-0_8_16_24_32_40_48.jsonl...
+正在处理文件: L56-D1920-qwen_gdn_qwen2-e1-nh6-hd64-nvh30-A0-S4096-step1-mix2b-token9.2B-rwkv-54-hf-A7-0_8_16_24_32_40_48.jsonl...
+正在处理文件: L56-D1920-qwen_gdn_qwen2-e1-nh6-hd64-nvh30-A0-S4096-step1-mix2b-token9.2B-rwkv-final-hf-A7-0_8_16_24_32_40_48.jsonl...
+正在处理文件: L56-D1920-qwen_gdn_qwen2-e1-nh6-hd64-nvh30-A0-S4096-step1-mix2b-token9.2B-rwkv-final-hf-A7-1_23_30_41_46_49_52.jsonl...
+正在处理文件: Qwen3-0.6B-Base.jsonl...
+正在处理文件: Qwen3-0.6B.jsonl...
+正在处理文件: based-distill56l-rand2b-s512-final_gdn-hybrid-A0-nhv30-nhk6-hd64-ev1_cpt-comb2b-s4096-iter476-hf.jsonl...
+正在处理文件: yulan-team-YuLan-Mini.jsonl...
+正在处理文件: yulan_pretrain-OpenCoder-1.5B-Base-32768.jsonl...
+
+分析完成。
+结果已保存至: /mnt/yulan_pretrain/pretrain-linear-moe/evaluation/APTBench/code/results/deepresearch/openend_quality_en/total_result.txt
+开始分析文件夹: /mnt/yulan_pretrain/pretrain-linear-moe/evaluation/APTBench/code/results/deepresearch/openend_quality_zh
+正在处理文件: Dist-s4096-mix10b-token9.2b-CPT-comb2b-GDN-mtp0-kh64-vh64-nkh8-nvh32-A7-21_23_41_44_46_49_52-mp2pp1-sl16384bs256lr2e5mlr7e7g8-iter_476-hf.jsonl...
+正在处理文件: Distilled-gdn-s4096-mix10b-token9.2b-CPT-comb2b-2.6b-lr-2e-5-7e-7-bs-1-gbs-256-seqlen-16384-rope-490000-hf.jsonl...
+正在处理文件: L56-D1920-qwen_gdn_qwen2-e1-nh6-hd64-nvh30-A0-S4096-step1-mix2b-token9.2B-rwkv-49-hf-A7-0_8_16_24_32_40_48.jsonl...
+正在处理文件: L56-D1920-qwen_gdn_qwen2-e1-nh6-hd64-nvh30-A0-S4096-step1-mix2b-token9.2B-rwkv-54-hf-A7-0_8_16_24_32_40_48.jsonl...
+正在处理文件: L56-D1920-qwen_gdn_qwen2-e1-nh6-hd64-nvh30-A0-S4096-step1-mix2b-token9.2B-rwkv-final-hf-A7-0_8_16_24_32_40_48.jsonl...
+正在处理文件: L56-D1920-qwen_gdn_qwen2-e1-nh6-hd64-nvh30-A0-S4096-step1-mix2b-token9.2B-rwkv-final-hf-A7-1_23_30_41_46_49_52.jsonl...
+正在处理文件: Qwen3-0.6B-Base.jsonl...
+正在处理文件: Qwen3-0.6B.jsonl...
+正在处理文件: based-distill56l-rand2b-s512-final_gdn-hybrid-A0-nhv30-nhk6-hd64-ev1_cpt-comb2b-s4096-iter476-hf.jsonl...
+正在处理文件: yulan-team-YuLan-Mini.jsonl...
+正在处理文件: yulan_pretrain-OpenCoder-1.5B-Base-32768.jsonl...
+
+分析完成。
+结果已保存至: /mnt/yulan_pretrain/pretrain-linear-moe/evaluation/APTBench/code/results/deepresearch/openend_quality_zh/total_result.txt
+开始分析文件夹: /mnt/yulan_pretrain/pretrain-linear-moe/evaluation/APTBench/code/results/issue_fix/locate
+正在处理文件: Dist-s4096-mix10b-token9.2b-CPT-comb2b-GDN-mtp0-kh64-vh64-nkh8-nvh32-A7-21_23_41_44_46_49_52-mp2pp1-sl16384bs256lr2e5mlr7e7g8-iter_476-hf.jsonl...
+正在处理文件: Distilled-gdn-s4096-mix10b-token9.2b-CPT-comb2b-2.6b-lr-2e-5-7e-7-bs-1-gbs-256-seqlen-16384-rope-490000-hf.jsonl...
+正在处理文件: L56-D1920-qwen_gdn_qwen2-e1-nh6-hd64-nvh30-A0-S4096-step1-mix2b-token9.2B-rwkv-49-hf-A7-0_8_16_24_32_40_48.jsonl...
+正在处理文件: L56-D1920-qwen_gdn_qwen2-e1-nh6-hd64-nvh30-A0-S4096-step1-mix2b-token9.2B-rwkv-54-hf-A7-0_8_16_24_32_40_48.jsonl...
+正在处理文件: L56-D1920-qwen_gdn_qwen2-e1-nh6-hd64-nvh30-A0-S4096-step1-mix2b-token9.2B-rwkv-final-hf-A7-0_8_16_24_32_40_48.jsonl...
+正在处理文件: L56-D1920-qwen_gdn_qwen2-e1-nh6-hd64-nvh30-A0-S4096-step1-mix2b-token9.2B-rwkv-final-hf-A7-1_23_30_41_46_49_52.jsonl...
+正在处理文件: Qwen3-0.6B-Base.jsonl...
+正在处理文件: Qwen3-0.6B.jsonl...
+正在处理文件: based-distill56l-rand2b-s512-final_gdn-hybrid-A0-nhv30-nhk6-hd64-ev1_cpt-comb2b-s4096-iter476-hf.jsonl...
+正在处理文件: yulan-team-YuLan-Mini.jsonl...
+正在处理文件: yulan_pretrain-OpenCoder-1.5B-Base-32768.jsonl...
+
+分析完成。
+结果已保存至: /mnt/yulan_pretrain/pretrain-linear-moe/evaluation/APTBench/code/results/issue_fix/locate/total_result.txt
+开始分析文件夹: /mnt/yulan_pretrain/pretrain-linear-moe/evaluation/APTBench/code/results/issue_fix/fix_patch
+正在处理文件: Dist-s4096-mix10b-token9.2b-CPT-comb2b-GDN-mtp0-kh64-vh64-nkh8-nvh32-A7-21_23_41_44_46_49_52-mp2pp1-sl16384bs256lr2e5mlr7e7g8-iter_476-hf.jsonl...
+正在处理文件: Distilled-gdn-s4096-mix10b-token9.2b-CPT-comb2b-2.6b-lr-2e-5-7e-7-bs-1-gbs-256-seqlen-16384-rope-490000-hf.jsonl...
+正在处理文件: L56-D1920-qwen_gdn_qwen2-e1-nh6-hd64-nvh30-A0-S4096-step1-mix2b-token9.2B-rwkv-49-hf-A7-0_8_16_24_32_40_48.jsonl...
+正在处理文件: L56-D1920-qwen_gdn_qwen2-e1-nh6-hd64-nvh30-A0-S4096-step1-mix2b-token9.2B-rwkv-54-hf-A7-0_8_16_24_32_40_48.jsonl...
+正在处理文件: L56-D1920-qwen_gdn_qwen2-e1-nh6-hd64-nvh30-A0-S4096-step1-mix2b-token9.2B-rwkv-final-hf-A7-0_8_16_24_32_40_48.jsonl...
+正在处理文件: L56-D1920-qwen_gdn_qwen2-e1-nh6-hd64-nvh30-A0-S4096-step1-mix2b-token9.2B-rwkv-final-hf-A7-1_23_30_41_46_49_52.jsonl...
+正在处理文件: Qwen3-0.6B-Base.jsonl...
+正在处理文件: Qwen3-0.6B.jsonl...
+正在处理文件: based-distill56l-rand2b-s512-final_gdn-hybrid-A0-nhv30-nhk6-hd64-ev1_cpt-comb2b-s4096-iter476-hf.jsonl...
+正在处理文件: yulan-team-YuLan-Mini.jsonl...
+正在处理文件: yulan_pretrain-OpenCoder-1.5B-Base-32768.jsonl...
+
+分析完成。
+结果已保存至: /mnt/yulan_pretrain/pretrain-linear-moe/evaluation/APTBench/code/results/issue_fix/fix_patch/total_result.txt
+开始分析文件夹: /mnt/yulan_pretrain/pretrain-linear-moe/evaluation/APTBench/code/results/issue_fix/plan
+正在处理文件: Dist-s4096-mix10b-token9.2b-CPT-comb2b-GDN-mtp0-kh64-vh64-nkh8-nvh32-A7-21_23_41_44_46_49_52-mp2pp1-sl16384bs256lr2e5mlr7e7g8-iter_476-hf.jsonl...
+正在处理文件: Distilled-gdn-s4096-mix10b-token9.2b-CPT-comb2b-2.6b-lr-2e-5-7e-7-bs-1-gbs-256-seqlen-16384-rope-490000-hf.jsonl...
+正在处理文件: L56-D1920-qwen_gdn_qwen2-e1-nh6-hd64-nvh30-A0-S4096-step1-mix2b-token9.2B-rwkv-49-hf-A7-0_8_16_24_32_40_48.jsonl...
+正在处理文件: L56-D1920-qwen_gdn_qwen2-e1-nh6-hd64-nvh30-A0-S4096-step1-mix2b-token9.2B-rwkv-54-hf-A7-0_8_16_24_32_40_48.jsonl...
+正在处理文件: L56-D1920-qwen_gdn_qwen2-e1-nh6-hd64-nvh30-A0-S4096-step1-mix2b-token9.2B-rwkv-final-hf-A7-0_8_16_24_32_40_48.jsonl...
+正在处理文件: L56-D1920-qwen_gdn_qwen2-e1-nh6-hd64-nvh30-A0-S4096-step1-mix2b-token9.2B-rwkv-final-hf-A7-1_23_30_41_46_49_52.jsonl...
+正在处理文件: Qwen3-0.6B-Base.jsonl...
+正在处理文件: Qwen3-0.6B.jsonl...
+正在处理文件: based-distill56l-rand2b-s512-final_gdn-hybrid-A0-nhv30-nhk6-hd64-ev1_cpt-comb2b-s4096-iter476-hf.jsonl...
+正在处理文件: yulan-team-YuLan-Mini.jsonl...
+正在处理文件: yulan_pretrain-OpenCoder-1.5B-Base-32768.jsonl...
+
+分析完成。
+结果已保存至: /mnt/yulan_pretrain/pretrain-linear-moe/evaluation/APTBench/code/results/issue_fix/plan/total_result.txt
+开始分析文件夹: /mnt/yulan_pretrain/pretrain-linear-moe/evaluation/APTBench/code/results/issue_fix/tool_call
+正在处理文件: Dist-s4096-mix10b-token9.2b-CPT-comb2b-GDN-mtp0-kh64-vh64-nkh8-nvh32-A7-21_23_41_44_46_49_52-mp2pp1-sl16384bs256lr2e5mlr7e7g8-iter_476-hf.jsonl...
+正在处理文件: Distilled-gdn-s4096-mix10b-token9.2b-CPT-comb2b-2.6b-lr-2e-5-7e-7-bs-1-gbs-256-seqlen-16384-rope-490000-hf.jsonl...
+  无法读取文件 Distilled-gdn-s4096-mix10b-token9.2b-CPT-comb2b-2.6b-lr-2e-5-7e-7-bs-1-gbs-256-seqlen-16384-rope-490000-hf.jsonl。错误: division by zero
+正在处理文件: L56-D1920-qwen_gdn_qwen2-e1-nh6-hd64-nvh30-A0-S4096-step1-mix2b-token9.2B-rwkv-49-hf-A7-0_8_16_24_32_40_48.jsonl...
+正在处理文件: L56-D1920-qwen_gdn_qwen2-e1-nh6-hd64-nvh30-A0-S4096-step1-mix2b-token9.2B-rwkv-54-hf-A7-0_8_16_24_32_40_48.jsonl...
+正在处理文件: L56-D1920-qwen_gdn_qwen2-e1-nh6-hd64-nvh30-A0-S4096-step1-mix2b-token9.2B-rwkv-final-hf-A7-0_8_16_24_32_40_48.jsonl...
+正在处理文件: L56-D1920-qwen_gdn_qwen2-e1-nh6-hd64-nvh30-A0-S4096-step1-mix2b-token9.2B-rwkv-final-hf-A7-1_23_30_41_46_49_52.jsonl...
+正在处理文件: Qwen3-0.6B-Base.jsonl...
+正在处理文件: Qwen3-0.6B.jsonl...
+正在处理文件: based-distill56l-rand2b-s512-final_gdn-hybrid-A0-nhv30-nhk6-hd64-ev1_cpt-comb2b-s4096-iter476-hf.jsonl...
+正在处理文件: yulan-team-YuLan-Mini.jsonl...
+正在处理文件: yulan_pretrain-OpenCoder-1.5B-Base-32768.jsonl...
+
+分析完成。
+结果已保存至: /mnt/yulan_pretrain/pretrain-linear-moe/evaluation/APTBench/code/results/issue_fix/tool_call/total_result.txt
+开始分析文件夹: /mnt/yulan_pretrain/pretrain-linear-moe/evaluation/APTBench/code/results/issue_fix/test_patch
+正在处理文件: Dist-s4096-mix10b-token9.2b-CPT-comb2b-GDN-mtp0-kh64-vh64-nkh8-nvh32-A7-21_23_41_44_46_49_52-mp2pp1-sl16384bs256lr2e5mlr7e7g8-iter_476-hf.jsonl...
+正在处理文件: Distilled-gdn-s4096-mix10b-token9.2b-CPT-comb2b-2.6b-lr-2e-5-7e-7-bs-1-gbs-256-seqlen-16384-rope-490000-hf.jsonl...
+正在处理文件: L56-D1920-qwen_gdn_qwen2-e1-nh6-hd64-nvh30-A0-S4096-step1-mix2b-token9.2B-rwkv-49-hf-A7-0_8_16_24_32_40_48.jsonl...
+正在处理文件: L56-D1920-qwen_gdn_qwen2-e1-nh6-hd64-nvh30-A0-S4096-step1-mix2b-token9.2B-rwkv-54-hf-A7-0_8_16_24_32_40_48.jsonl...
+正在处理文件: L56-D1920-qwen_gdn_qwen2-e1-nh6-hd64-nvh30-A0-S4096-step1-mix2b-token9.2B-rwkv-final-hf-A7-0_8_16_24_32_40_48.jsonl...
+正在处理文件: L56-D1920-qwen_gdn_qwen2-e1-nh6-hd64-nvh30-A0-S4096-step1-mix2b-token9.2B-rwkv-final-hf-A7-1_23_30_41_46_49_52.jsonl...
+正在处理文件: Qwen3-0.6B-Base.jsonl...
+正在处理文件: Qwen3-0.6B.jsonl...
+正在处理文件: based-distill56l-rand2b-s512-final_gdn-hybrid-A0-nhv30-nhk6-hd64-ev1_cpt-comb2b-s4096-iter476-hf.jsonl...
+正在处理文件: yulan-team-YuLan-Mini.jsonl...
+正在处理文件: yulan_pretrain-OpenCoder-1.5B-Base-32768.jsonl...
+
+分析完成。
+结果已保存至: /mnt/yulan_pretrain/pretrain-linear-moe/evaluation/APTBench/code/results/issue_fix/test_patch/total_result.txt
+开始分析文件夹: /mnt/yulan_pretrain/pretrain-linear-moe/evaluation/APTBench/code/results/env_setup/plan
+正在处理文件: Dist-s4096-mix10b-token9.2b-CPT-comb2b-GDN-mtp0-kh64-vh64-nkh8-nvh32-A7-21_23_41_44_46_49_52-mp2pp1-sl16384bs256lr2e5mlr7e7g8-iter_476-hf.jsonl...
+正在处理文件: Distilled-gdn-s4096-mix10b-token9.2b-CPT-comb2b-2.6b-lr-2e-5-7e-7-bs-1-gbs-256-seqlen-16384-rope-490000-hf.jsonl...
+正在处理文件: L56-D1920-qwen_gdn_qwen2-e1-nh6-hd64-nvh30-A0-S4096-step1-mix2b-token9.2B-rwkv-49-hf-A7-0_8_16_24_32_40_48.jsonl...
+正在处理文件: L56-D1920-qwen_gdn_qwen2-e1-nh6-hd64-nvh30-A0-S4096-step1-mix2b-token9.2B-rwkv-54-hf-A7-0_8_16_24_32_40_48.jsonl...
+正在处理文件: L56-D1920-qwen_gdn_qwen2-e1-nh6-hd64-nvh30-A0-S4096-step1-mix2b-token9.2B-rwkv-final-hf-A7-0_8_16_24_32_40_48.jsonl...
+正在处理文件: L56-D1920-qwen_gdn_qwen2-e1-nh6-hd64-nvh30-A0-S4096-step1-mix2b-token9.2B-rwkv-final-hf-A7-1_23_30_41_46_49_52.jsonl...
+正在处理文件: Qwen3-0.6B-Base.jsonl...
+正在处理文件: Qwen3-0.6B.jsonl...
+正在处理文件: based-distill56l-rand2b-s512-final_gdn-hybrid-A0-nhv30-nhk6-hd64-ev1_cpt-comb2b-s4096-iter476-hf.jsonl...
+正在处理文件: yulan-team-YuLan-Mini.jsonl...
+正在处理文件: yulan_pretrain-OpenCoder-1.5B-Base-32768.jsonl...
+
+分析完成。
+结果已保存至: /mnt/yulan_pretrain/pretrain-linear-moe/evaluation/APTBench/code/results/env_setup/plan/total_result.txt
+开始分析文件夹: /mnt/yulan_pretrain/pretrain-linear-moe/evaluation/APTBench/code/results/env_setup/action
+正在处理文件: Dist-s4096-mix10b-token9.2b-CPT-comb2b-GDN-mtp0-kh64-vh64-nkh8-nvh32-A7-21_23_41_44_46_49_52-mp2pp1-sl16384bs256lr2e5mlr7e7g8-iter_476-hf.jsonl...
+正在处理文件: Distilled-gdn-s4096-mix10b-token9.2b-CPT-comb2b-2.6b-lr-2e-5-7e-7-bs-1-gbs-256-seqlen-16384-rope-490000-hf.jsonl...
+正在处理文件: L56-D1920-qwen_gdn_qwen2-e1-nh6-hd64-nvh30-A0-S4096-step1-mix2b-token9.2B-rwkv-49-hf-A7-0_8_16_24_32_40_48.jsonl...
+正在处理文件: L56-D1920-qwen_gdn_qwen2-e1-nh6-hd64-nvh30-A0-S4096-step1-mix2b-token9.2B-rwkv-54-hf-A7-0_8_16_24_32_40_48.jsonl...
+正在处理文件: L56-D1920-qwen_gdn_qwen2-e1-nh6-hd64-nvh30-A0-S4096-step1-mix2b-token9.2B-rwkv-final-hf-A7-0_8_16_24_32_40_48.jsonl...
+正在处理文件: L56-D1920-qwen_gdn_qwen2-e1-nh6-hd64-nvh30-A0-S4096-step1-mix2b-token9.2B-rwkv-final-hf-A7-1_23_30_41_46_49_52.jsonl...
+正在处理文件: Qwen3-0.6B-Base.jsonl...
+正在处理文件: Qwen3-0.6B.jsonl...
+正在处理文件: based-distill56l-rand2b-s512-final_gdn-hybrid-A0-nhv30-nhk6-hd64-ev1_cpt-comb2b-s4096-iter476-hf.jsonl...
+正在处理文件: yulan-team-YuLan-Mini.jsonl...
+正在处理文件: yulan_pretrain-OpenCoder-1.5B-Base-32768.jsonl...
+
+分析完成。
+结果已保存至: /mnt/yulan_pretrain/pretrain-linear-moe/evaluation/APTBench/code/results/env_setup/action/total_result.txt
+开始分析文件夹: /mnt/yulan_pretrain/pretrain-linear-moe/evaluation/APTBench/code/results/env_setup/error
+正在处理文件: Dist-s4096-mix10b-token9.2b-CPT-comb2b-GDN-mtp0-kh64-vh64-nkh8-nvh32-A7-21_23_41_44_46_49_52-mp2pp1-sl16384bs256lr2e5mlr7e7g8-iter_476-hf.jsonl...
+正在处理文件: Distilled-gdn-s4096-mix10b-token9.2b-CPT-comb2b-2.6b-lr-2e-5-7e-7-bs-1-gbs-256-seqlen-16384-rope-490000-hf.jsonl...
+正在处理文件: L56-D1920-qwen_gdn_qwen2-e1-nh6-hd64-nvh30-A0-S4096-step1-mix2b-token9.2B-rwkv-49-hf-A7-0_8_16_24_32_40_48.jsonl...
+正在处理文件: L56-D1920-qwen_gdn_qwen2-e1-nh6-hd64-nvh30-A0-S4096-step1-mix2b-token9.2B-rwkv-54-hf-A7-0_8_16_24_32_40_48.jsonl...
+正在处理文件: L56-D1920-qwen_gdn_qwen2-e1-nh6-hd64-nvh30-A0-S4096-step1-mix2b-token9.2B-rwkv-final-hf-A7-0_8_16_24_32_40_48.jsonl...
+正在处理文件: L56-D1920-qwen_gdn_qwen2-e1-nh6-hd64-nvh30-A0-S4096-step1-mix2b-token9.2B-rwkv-final-hf-A7-1_23_30_41_46_49_52.jsonl...
+正在处理文件: Qwen3-0.6B-Base.jsonl...
+正在处理文件: Qwen3-0.6B.jsonl...
+正在处理文件: based-distill56l-rand2b-s512-final_gdn-hybrid-A0-nhv30-nhk6-hd64-ev1_cpt-comb2b-s4096-iter476-hf.jsonl...
+正在处理文件: yulan-team-YuLan-Mini.jsonl...
+正在处理文件: yulan_pretrain-OpenCoder-1.5B-Base-32768.jsonl...
+
+分析完成。
+结果已保存至: /mnt/yulan_pretrain/pretrain-linear-moe/evaluation/APTBench/code/results/env_setup/error/total_result.txt
+
+============================================================
+📊 APTBench 评估结果摘要
+============================================================
+
+📈 整体统计:
+  总记录数: 186
+  平均准确率: 10.96%
+  中位数准确率: 8.43%
+  最高准确率: 42.02%
+  最低准确率: 0.00%
+  标准差: 11.05%
+
+🎯 数据集统计:
+  env_setup: 平均 10.66% (范围: 0.00%-20.30%)
+  deepresearch: 平均 10.05% (范围: 0.00%-42.02%)
+  issue_fix: 平均 12.83% (范围: 0.00%-38.27%)
+
+🤖 模型统计:
+  Qwen3-0.6B: 平均 20.70% (范围: 0.00%-39.58%)
+  Dist-s4096-mix10b-token9.2b-CPT-comb2b-GDN-mtp0-kh64-vh64-nkh8-nvh32-A7-21_23_41_44_46_49_52-mp2pp1-sl16384bs256lr2e5mlr7e7g8-iter_476-hf: 平均 0.00% (范围: 0.00%-0.00%)
+  L56-D1920-qwen_gdn_qwen2-e1-nh6-hd64-nvh30-A0-S4096-step1-mix2b-token9.2B-rwkv-final-hf-A7-1_23_30_41_46_49_52: 平均 10.99% (范围: 0.00%-26.75%)
+  Distilled-gdn-s4096-mix10b-token9.2b-CPT-comb2b-2.6b-lr-2e-5-7e-7-bs-1-gbs-256-seqlen-16384-rope-490000-hf: 平均 10.37% (范围: 0.00%-24.43%)
+  L56-D1920-qwen_gdn_qwen2-e1-nh6-hd64-nvh30-A0-S4096-step1-mix2b-token9.2B-rwkv-final-hf-A7-0_8_16_24_32_40_48: 平均 8.05% (范围: 0.00%-26.34%)
+  yulan-team-YuLan-Mini: 平均 19.32% (范围: 0.00%-42.02%)
+  based-distill56l-rand2b-s512-final_gdn-hybrid-A0-nhv30-nhk6-hd64-ev1_cpt-comb2b-s4096-iter476-hf: 平均 8.76% (范围: 0.00%-22.26%)
+  yulan_pretrain-OpenCoder-1.5B-Base-32768: 平均 1.20% (范围: 0.00%-20.30%)
+  L56-D1920-qwen_gdn_qwen2-e1-nh6-hd64-nvh30-A0-S4096-step1-mix2b-token9.2B-rwkv-54-hf-A7-0_8_16_24_32_40_48: 平均 9.32% (范围: 0.00%-25.93%)
+  Qwen3-0.6B-Base: 平均 22.42% (范围: 5.29%-39.58%)
+  L56-D1920-qwen_gdn_qwen2-e1-nh6-hd64-nvh30-A0-S4096-step1-mix2b-token9.2B-rwkv-49-hf-A7-0_8_16_24_32_40_48: 平均 9.41% (范围: 0.00%-27.98%)
+
+📋 任务统计 (前10个):
+  plan_en: 平均 20.34%
+  locate: 平均 18.12%
+  plan: 平均 16.34%
+  plan_zh: 平均 16.11%
+  test_patch: 平均 14.49%
+  openend_plan_en: 平均 13.24%
+  summ_ans_en: 平均 12.76%
+  error: 平均 11.38%
+  fix_patch: 平均 9.37%
+  summ_ans_zh: 平均 7.51%
+透视表CSV已保存到: /mnt/yulan_pretrain/pretrain-linear-moe/evaluation/APTBench/code/evaluation_results_pivot.csv
+正在准备上传数据到飞书...
+==================================================
+Distilled-gdn-s4096-mix10b-token9.2b-CPT-comb2b-2.6b-lr-2e-5-7e-7-bs-1-gbs-256-seqlen-16384-rope-490000-hf
+[91mWarning: does not have data for task issue_fix_tool_call[0m
+上传数据: {"Dist-s4096-mix10b-token9.2b-CPT-comb2b-GDN-mtp0-kh64-vh64-nkh8-nvh32-A7-21_23_41_44_46_49_52-mp2pp1-sl16384bs256lr2e5mlr7e7g8-iter_476-hf": {"deepresearch_plan_en": 0.0, "deepresearch_plan_zh": 0.0, "deepresearch_summ_ans_en": 0.0, "deepresearch_summ_ans_zh": 0.0, "deepresearch_openend_plan_en": 0.0, "deepresearch_openend_citation_en": 0.0, "deepresearch_openend_citation_zh": 0.0, "deepresearch_openend_quality_en": 0.0, "deepresearch_openend_quality_zh": 0.0, "issue_fix_locate": 0.0, "issue_fix_fix_patch": 0.0, "issue_fix_plan": 0.0, "issue_fix_tool_call": 0.0, "issue_fix_test_patch": 0.0, "env_setup_plan": 0.0, "env_setup_action": 0.0, "env_setup_error": 0.0}, "Distilled-gdn-s4096-mix10b-token9.2b-CPT-comb2b-2.6b-lr-2e-5-7e-7-bs-1-gbs-256-seqlen-16384-rope-490000-hf": {"deepresearch_plan_en": 16.94, "deepresearch_plan_zh": 22.3, "deepresearch_summ_ans_en": 6.21, "deepresearch_summ_ans_zh": 1.45, "deepresearch_openend_plan_en": 17.79, "deepresearch_openend_citation_en": 0.0, "deepresearch_openend_citation_zh": 0.0, "deepresearch_openend_quality_en": 0.0, "deepresearch_openend_quality_zh": 16.5, "issue_fix_locate": 20.85, "issue_fix_fix_patch": 2.16, "issue_fix_plan": 0.0, "issue_fix_test_patch": 24.43, "env_setup_plan": 16.28, "env_setup_action": 2.03, "env_setup_error": 19.05}, "L56-D1920-qwen_gdn_qwen2-e1-nh6-hd64-nvh30-A0-S4096-step1-mix2b-token9.2B-rwkv-49-hf-A7-0_8_16_24_32_40_48": {"deepresearch_plan_en": 16.45, "deepresearch_plan_zh": 4.56, "deepresearch_summ_ans_en": 7.45, "deepresearch_summ_ans_zh": 1.45, "deepresearch_openend_plan_en": 16.44, "deepresearch_openend_citation_en": 6.36, "deepresearch_openend_citation_zh": 1.06, "deepresearch_openend_quality_en": 0.0, "deepresearch_openend_quality_zh": 0.0, "issue_fix_locate": 19.79, "issue_fix_fix_patch": 4.31, "issue_fix_plan": 27.98, "issue_fix_tool_call": 0.0, "issue_fix_test_patch": 23.11, "env_setup_plan": 15.6, "env_setup_action": 3.14, "env_setup_error": 12.24}, "L56-D1920-qwen_gdn_qwen2-e1-nh6-hd64-nvh30-A0-S4096-step1-mix2b-token9.2B-rwkv-54-hf-A7-0_8_16_24_32_40_48": {"deepresearch_plan_en": 17.92, "deepresearch_plan_zh": 4.56, "deepresearch_summ_ans_en": 7.45, "deepresearch_summ_ans_zh": 2.17, "deepresearch_openend_plan_en": 14.77, "deepresearch_openend_citation_en": 7.51, "deepresearch_openend_citation_zh": 1.06, "deepresearch_openend_quality_en": 0.0, "deepresearch_openend_quality_zh": 0.0, "issue_fix_locate": 20.49, "issue_fix_fix_patch": 4.31, "issue_fix_plan": 25.93, "issue_fix_tool_call": 0.0, "issue_fix_test_patch": 22.55, "env_setup_plan": 15.6, "env_setup_action": 3.32, "env_setup_error": 10.88}, "L56-D1920-qwen_gdn_qwen2-e1-nh6-hd64-nvh30-A0-S4096-step1-mix2b-token9.2B-rwkv-final-hf-A7-0_8_16_24_32_40_48": {"deepresearch_plan_en": 17.75, "deepresearch_plan_zh": 5.52, "deepresearch_summ_ans_en": 7.45, "deepresearch_summ_ans_zh": 2.17, "deepresearch_openend_plan_en": 14.09, "deepresearch_openend_citation_en": 7.51, "deepresearch_openend_citation_zh": 1.06, "deepresearch_openend_quality_en": 0.0, "deepresearch_openend_quality_zh": 0.0, "issue_fix_locate": 20.85, "issue_fix_fix_patch": 3.88, "issue_fix_plan": 26.34, "issue_fix_tool_call": 0.0, "issue_fix_test_patch": 0.0, "env_setup_plan": 16.28, "env_setup_action": 3.14, "env_setup_error": 10.88}, "L56-D1920-qwen_gdn_qwen2-e1-nh6-hd64-nvh30-A0-S4096-step1-mix2b-token9.2B-rwkv-final-hf-A7-1_23_30_41_46_49_52": {"deepresearch_plan_en": 15.96, "deepresearch_plan_zh": 14.15, "deepresearch_summ_ans_en": 3.73, "deepresearch_summ_ans_zh": 0.0, "deepresearch_openend_plan_en": 14.77, "deepresearch_openend_citation_en": 8.09, "deepresearch_openend_citation_zh": 1.59, "deepresearch_openend_quality_en": 14.55, "deepresearch_openend_quality_zh": 0.0, "issue_fix_locate": 15.55, "issue_fix_fix_patch": 14.66, "issue_fix_plan": 26.75, "issue_fix_tool_call": 0.0, "issue_fix_test_patch": 22.45, "env_setup_plan": 16.74, "env_setup_action": 4.89, "env_setup_error": 12.93}, "Qwen3-0.6B-Base": {"deepresearch_plan_en": 39.58, "deepresearch_plan_zh": 38.37, "deepresearch_summ_ans_en": 36.65, "deepresearch_summ_ans_zh": 28.26, "deepresearch_openend_plan_en": 17.79, "deepresearch_openend_citation_en": 9.25, "deepresearch_openend_citation_zh": 5.29, "deepresearch_openend_quality_en": 26.36, "deepresearch_openend_quality_zh": 19.42, "issue_fix_locate": 26.15, "issue_fix_fix_patch": 25.86, "issue_fix_plan": 31.69, "issue_fix_tool_call": 10.37, "issue_fix_test_patch": 22.08, "env_setup_plan": 18.12, "env_setup_action": 10.24, "env_setup_error": 15.65}, "Qwen3-0.6B": {"deepresearch_plan_en": 39.58, "deepresearch_plan_zh": 38.13, "deepresearch_summ_ans_en": 36.02, "deepresearch_summ_ans_zh": 25.36, "deepresearch_openend_plan_en": 17.45, "deepresearch_openend_citation_en": 6.94, "deepresearch_openend_citation_zh": 0.0, "deepresearch_openend_quality_en": 17.27, "deepresearch_openend_quality_zh": 19.42, "issue_fix_locate": 26.5, "issue_fix_fix_patch": 17.24, "issue_fix_plan": 32.92, "issue_fix_tool_call": 10.37, "issue_fix_test_patch": 21.98, "env_setup_plan": 19.04, "env_setup_action": 10.06, "env_setup_error": 13.61}, "based-distill56l-rand2b-s512-final_gdn-hybrid-A0-nhv30-nhk6-hd64-ev1_cpt-comb2b-s4096-iter476-hf": {"deepresearch_plan_en": 17.59, "deepresearch_plan_zh": 20.38, "deepresearch_summ_ans_en": 4.35, "deepresearch_summ_ans_zh": 0.0, "deepresearch_openend_plan_en": 14.77, "deepresearch_openend_citation_en": 9.25, "deepresearch_openend_citation_zh": 5.29, "deepresearch_openend_quality_en": 0.0, "deepresearch_openend_quality_zh": 13.59, "issue_fix_locate": 22.26, "issue_fix_fix_patch": 2.16, "issue_fix_plan": 0.0, "issue_fix_tool_call": 0.0, "issue_fix_test_patch": 0.0, "env_setup_plan": 14.91, "env_setup_action": 8.76, "env_setup_error": 15.65}, "yulan-team-YuLan-Mini": {"deepresearch_plan_en": 42.02, "deepresearch_plan_zh": 29.26, "deepresearch_summ_ans_en": 31.06, "deepresearch_summ_ans_zh": 21.74, "deepresearch_openend_plan_en": 17.79, "deepresearch_openend_citation_en": 6.94, "deepresearch_openend_citation_zh": 0.0, "deepresearch_openend_quality_en": 10.0, "deepresearch_openend_quality_zh": 10.68, "issue_fix_locate": 26.86, "issue_fix_fix_patch": 28.45, "issue_fix_plan": 38.27, "issue_fix_tool_call": 0.41, "issue_fix_test_patch": 22.64, "env_setup_plan": 16.97, "env_setup_action": 11.16, "env_setup_error": 14.29}, "yulan_pretrain-OpenCoder-1.5B-Base-32768": {"deepresearch_plan_en": 0.0, "deepresearch_plan_zh": 0.0, "deepresearch_summ_ans_en": 0.0, "deepresearch_summ_ans_zh": 0.0, "deepresearch_openend_plan_en": 0.0, "deepresearch_openend_citation_en": 0.0, "deepresearch_openend_citation_zh": 0.0, "deepresearch_openend_quality_en": 0.0, "deepresearch_openend_quality_zh": 0.0, "issue_fix_locate": 0.0, "issue_fix_fix_patch": 0.0, "issue_fix_plan": 0.0, "issue_fix_tool_call": 0.0, "issue_fix_test_patch": 0.09, "env_setup_plan": 0.0, "env_setup_action": 20.3, "env_setup_error": 0.0}}
+✅ 成功上传到飞书
+  模型 Dist-s4096-mix10b-token9.2b-CPT-comb2b-GDN-mtp0-kh64-vh64-nkh8-nvh32-A7-21_23_41_44_46_49_52-mp2pp1-sl16384bs256lr2e5mlr7e7g8-iter_476-hf 数据集 deepresearch_plan_en '164593!PV107:PV107' 写入相同值，跳过更新
+  模型 Dist-s4096-mix10b-token9.2b-CPT-comb2b-GDN-mtp0-kh64-vh64-nkh8-nvh32-A7-21_23_41_44_46_49_52-mp2pp1-sl16384bs256lr2e5mlr7e7g8-iter_476-hf 数据集 deepresearch_plan_zh '164593!PW107:PW107' 写入相同值，跳过更新
+  模型 Dist-s4096-mix10b-token9.2b-CPT-comb2b-GDN-mtp0-kh64-vh64-nkh8-nvh32-A7-21_23_41_44_46_49_52-mp2pp1-sl16384bs256lr2e5mlr7e7g8-iter_476-hf 数据集 deepresearch_summ_ans_en '164593!PX107:PX107' 写入相同值，跳过更新
+  模型 Dist-s4096-mix10b-token9.2b-CPT-comb2b-GDN-mtp0-kh64-vh64-nkh8-nvh32-A7-21_23_41_44_46_49_52-mp2pp1-sl16384bs256lr2e5mlr7e7g8-iter_476-hf 数据集 deepresearch_summ_ans_zh '164593!PY107:PY107' 写入相同值，跳过更新
+  模型 Dist-s4096-mix10b-token9.2b-CPT-comb2b-GDN-mtp0-kh64-vh64-nkh8-nvh32-A7-21_23_41_44_46_49_52-mp2pp1-sl16384bs256lr2e5mlr7e7g8-iter_476-hf 数据集 deepresearch_openend_plan_en '164593!PS107:PS107' 写入相同值，跳过更新
+  模型 Dist-s4096-mix10b-token9.2b-CPT-comb2b-GDN-mtp0-kh64-vh64-nkh8-nvh32-A7-21_23_41_44_46_49_52-mp2pp1-sl16384bs256lr2e5mlr7e7g8-iter_476-hf 数据集 deepresearch_openend_citation_en '164593!PQ107:PQ107' 写入相同值，跳过更新
+  模型 Dist-s4096-mix10b-token9.2b-CPT-comb2b-GDN-mtp0-kh64-vh64-nkh8-nvh32-A7-21_23_41_44_46_49_52-mp2pp1-sl16384bs256lr2e5mlr7e7g8-iter_476-hf 数据集 deepresearch_openend_citation_zh '164593!PR107:PR107' 写入相同值，跳过更新
+  模型 Dist-s4096-mix10b-token9.2b-CPT-comb2b-GDN-mtp0-kh64-vh64-nkh8-nvh32-A7-21_23_41_44_46_49_52-mp2pp1-sl16384bs256lr2e5mlr7e7g8-iter_476-hf 数据集 deepresearch_openend_quality_en '164593!PT107:PT107' 写入相同值，跳过更新
+  模型 Dist-s4096-mix10b-token9.2b-CPT-comb2b-GDN-mtp0-kh64-vh64-nkh8-nvh32-A7-21_23_41_44_46_49_52-mp2pp1-sl16384bs256lr2e5mlr7e7g8-iter_476-hf 数据集 deepresearch_openend_quality_zh '164593!PU107:PU107' 写入相同值，跳过更新
+  模型 Dist-s4096-mix10b-token9.2b-CPT-comb2b-GDN-mtp0-kh64-vh64-nkh8-nvh32-A7-21_23_41_44_46_49_52-mp2pp1-sl16384bs256lr2e5mlr7e7g8-iter_476-hf 数据集 issue_fix_locate '164593!QD107:QD107' 写入相同值，跳过更新
+  模型 Dist-s4096-mix10b-token9.2b-CPT-comb2b-GDN-mtp0-kh64-vh64-nkh8-nvh32-A7-21_23_41_44_46_49_52-mp2pp1-sl16384bs256lr2e5mlr7e7g8-iter_476-hf 数据集 issue_fix_fix_patch '164593!QC107:QC107' 写入相同值，跳过更新
+  模型 Dist-s4096-mix10b-token9.2b-CPT-comb2b-GDN-mtp0-kh64-vh64-nkh8-nvh32-A7-21_23_41_44_46_49_52-mp2pp1-sl16384bs256lr2e5mlr7e7g8-iter_476-hf 数据集 issue_fix_plan '164593!QE107:QE107' 写入相同值，跳过更新
+  模型 Dist-s4096-mix10b-token9.2b-CPT-comb2b-GDN-mtp0-kh64-vh64-nkh8-nvh32-A7-21_23_41_44_46_49_52-mp2pp1-sl16384bs256lr2e5mlr7e7g8-iter_476-hf 数据集 issue_fix_tool_call '164593!QG107:QG107' 写入相同值，跳过更新
+  模型 Dist-s4096-mix10b-token9.2b-CPT-comb2b-GDN-mtp0-kh64-vh64-nkh8-nvh32-A7-21_23_41_44_46_49_52-mp2pp1-sl16384bs256lr2e5mlr7e7g8-iter_476-hf 数据集 issue_fix_test_patch '164593!QF107:QF107' 写入相同值，跳过更新
+  模型 Dist-s4096-mix10b-token9.2b-CPT-comb2b-GDN-mtp0-kh64-vh64-nkh8-nvh32-A7-21_23_41_44_46_49_52-mp2pp1-sl16384bs256lr2e5mlr7e7g8-iter_476-hf 数据集 env_setup_plan '164593!QB107:QB107' 写入相同值，跳过更新
+  模型 Dist-s4096-mix10b-token9.2b-CPT-comb2b-GDN-mtp0-kh64-vh64-nkh8-nvh32-A7-21_23_41_44_46_49_52-mp2pp1-sl16384bs256lr2e5mlr7e7g8-iter_476-hf 数据集 env_setup_action '164593!PZ107:PZ107' 写入相同值，跳过更新
+  模型 Dist-s4096-mix10b-token9.2b-CPT-comb2b-GDN-mtp0-kh64-vh64-nkh8-nvh32-A7-21_23_41_44_46_49_52-mp2pp1-sl16384bs256lr2e5mlr7e7g8-iter_476-hf 数据集 env_setup_error '164593!QA107:QA107' 写入相同值，跳过更新
+  模型 Distilled-gdn-s4096-mix10b-token9.2b-CPT-comb2b-2.6b-lr-2e-5-7e-7-bs-1-gbs-256-seqlen-16384-rope-490000-hf 数据集 deepresearch_plan_en '164593!PV11:PV11' 写入相同值，跳过更新
+  模型 Distilled-gdn-s4096-mix10b-token9.2b-CPT-comb2b-2.6b-lr-2e-5-7e-7-bs-1-gbs-256-seqlen-16384-rope-490000-hf 数据集 deepresearch_plan_zh '164593!PW11:PW11' 写入相同值，跳过更新
+  模型 Distilled-gdn-s4096-mix10b-token9.2b-CPT-comb2b-2.6b-lr-2e-5-7e-7-bs-1-gbs-256-seqlen-16384-rope-490000-hf 数据集 deepresearch_summ_ans_en '164593!PX11:PX11' 写入相同值，跳过更新
+  模型 Distilled-gdn-s4096-mix10b-token9.2b-CPT-comb2b-2.6b-lr-2e-5-7e-7-bs-1-gbs-256-seqlen-16384-rope-490000-hf 数据集 deepresearch_summ_ans_zh '164593!PY11:PY11' 写入相同值，跳过更新
+  模型 Distilled-gdn-s4096-mix10b-token9.2b-CPT-comb2b-2.6b-lr-2e-5-7e-7-bs-1-gbs-256-seqlen-16384-rope-490000-hf 数据集 deepresearch_openend_plan_en '164593!PS11:PS11' 写入相同值，跳过更新
+  模型 Distilled-gdn-s4096-mix10b-token9.2b-CPT-comb2b-2.6b-lr-2e-5-7e-7-bs-1-gbs-256-seqlen-16384-rope-490000-hf 数据集 deepresearch_openend_citation_en '164593!PQ11:PQ11' 写入相同值，跳过更新
+  模型 Distilled-gdn-s4096-mix10b-token9.2b-CPT-comb2b-2.6b-lr-2e-5-7e-7-bs-1-gbs-256-seqlen-16384-rope-490000-hf 数据集 deepresearch_openend_citation_zh '164593!PR11:PR11' 写入相同值，跳过更新
+  模型 Distilled-gdn-s4096-mix10b-token9.2b-CPT-comb2b-2.6b-lr-2e-5-7e-7-bs-1-gbs-256-seqlen-16384-rope-490000-hf 数据集 deepresearch_openend_quality_en '164593!PT11:PT11' 写入相同值，跳过更新
+  模型 Distilled-gdn-s4096-mix10b-token9.2b-CPT-comb2b-2.6b-lr-2e-5-7e-7-bs-1-gbs-256-seqlen-16384-rope-490000-hf 数据集 deepresearch_openend_quality_zh '164593!PU11:PU11' 写入相同值，跳过更新
+  模型 Distilled-gdn-s4096-mix10b-token9.2b-CPT-comb2b-2.6b-lr-2e-5-7e-7-bs-1-gbs-256-seqlen-16384-rope-490000-hf 数据集 issue_fix_locate '164593!QD11:QD11' 写入相同值，跳过更新
+  模型 Distilled-gdn-s4096-mix10b-token9.2b-CPT-comb2b-2.6b-lr-2e-5-7e-7-bs-1-gbs-256-seqlen-16384-rope-490000-hf 数据集 issue_fix_fix_patch '164593!QC11:QC11' 写入相同值，跳过更新
+  模型 Distilled-gdn-s4096-mix10b-token9.2b-CPT-comb2b-2.6b-lr-2e-5-7e-7-bs-1-gbs-256-seqlen-16384-rope-490000-hf 数据集 issue_fix_plan '164593!QE11:QE11' 写入相同值，跳过更新
+  模型 Distilled-gdn-s4096-mix10b-token9.2b-CPT-comb2b-2.6b-lr-2e-5-7e-7-bs-1-gbs-256-seqlen-16384-rope-490000-hf 数据集 issue_fix_test_patch '164593!QF11:QF11' 写入相同值，跳过更新
+  模型 Distilled-gdn-s4096-mix10b-token9.2b-CPT-comb2b-2.6b-lr-2e-5-7e-7-bs-1-gbs-256-seqlen-16384-rope-490000-hf 数据集 env_setup_plan '164593!QB11:QB11' 写入相同值，跳过更新
+  模型 Distilled-gdn-s4096-mix10b-token9.2b-CPT-comb2b-2.6b-lr-2e-5-7e-7-bs-1-gbs-256-seqlen-16384-rope-490000-hf 数据集 env_setup_action '164593!PZ11:PZ11' 写入相同值，跳过更新
+  模型 Distilled-gdn-s4096-mix10b-token9.2b-CPT-comb2b-2.6b-lr-2e-5-7e-7-bs-1-gbs-256-seqlen-16384-rope-490000-hf 数据集 env_setup_error '164593!QA11:QA11' 写入相同值，跳过更新
+  模型 L56-D1920-qwen_gdn_qwen2-e1-nh6-hd64-nvh30-A0-S4096-step1-mix2b-token9.2B-rwkv-49-hf-A7-0_8_16_24_32_40_48 数据集 deepresearch_plan_en '164593!PV15:PV15' 写入相同值，跳过更新
+  模型 L56-D1920-qwen_gdn_qwen2-e1-nh6-hd64-nvh30-A0-S4096-step1-mix2b-token9.2B-rwkv-49-hf-A7-0_8_16_24_32_40_48 数据集 deepresearch_plan_zh '164593!PW15:PW15' 写入相同值，跳过更新
+  模型 L56-D1920-qwen_gdn_qwen2-e1-nh6-hd64-nvh30-A0-S4096-step1-mix2b-token9.2B-rwkv-49-hf-A7-0_8_16_24_32_40_48 数据集 deepresearch_summ_ans_en '164593!PX15:PX15' 写入相同值，跳过更新
+  模型 L56-D1920-qwen_gdn_qwen2-e1-nh6-hd64-nvh30-A0-S4096-step1-mix2b-token9.2B-rwkv-49-hf-A7-0_8_16_24_32_40_48 数据集 deepresearch_summ_ans_zh '164593!PY15:PY15' 写入相同值，跳过更新
+  模型 L56-D1920-qwen_gdn_qwen2-e1-nh6-hd64-nvh30-A0-S4096-step1-mix2b-token9.2B-rwkv-49-hf-A7-0_8_16_24_32_40_48 数据集 deepresearch_openend_plan_en '164593!PS15:PS15' 写入相同值，跳过更新
+  模型 L56-D1920-qwen_gdn_qwen2-e1-nh6-hd64-nvh30-A0-S4096-step1-mix2b-token9.2B-rwkv-49-hf-A7-0_8_16_24_32_40_48 数据集 deepresearch_openend_citation_en '164593!PQ15:PQ15' 写入相同值，跳过更新
+  模型 L56-D1920-qwen_gdn_qwen2-e1-nh6-hd64-nvh30-A0-S4096-step1-mix2b-token9.2B-rwkv-49-hf-A7-0_8_16_24_32_40_48 数据集 deepresearch_openend_citation_zh '164593!PR15:PR15' 写入相同值，跳过更新
+  模型 L56-D1920-qwen_gdn_qwen2-e1-nh6-hd64-nvh30-A0-S4096-step1-mix2b-token9.2B-rwkv-49-hf-A7-0_8_16_24_32_40_48 数据集 deepresearch_openend_quality_en '164593!PT15:PT15' 写入相同值，跳过更新
+  模型 L56-D1920-qwen_gdn_qwen2-e1-nh6-hd64-nvh30-A0-S4096-step1-mix2b-token9.2B-rwkv-49-hf-A7-0_8_16_24_32_40_48 数据集 deepresearch_openend_quality_zh '164593!PU15:PU15' 写入相同值，跳过更新
+  模型 L56-D1920-qwen_gdn_qwen2-e1-nh6-hd64-nvh30-A0-S4096-step1-mix2b-token9.2B-rwkv-49-hf-A7-0_8_16_24_32_40_48 数据集 issue_fix_locate '164593!QD15:QD15' 写入相同值，跳过更新
+  模型 L56-D1920-qwen_gdn_qwen2-e1-nh6-hd64-nvh30-A0-S4096-step1-mix2b-token9.2B-rwkv-49-hf-A7-0_8_16_24_32_40_48 数据集 issue_fix_fix_patch '164593!QC15:QC15' 写入相同值，跳过更新
+  模型 L56-D1920-qwen_gdn_qwen2-e1-nh6-hd64-nvh30-A0-S4096-step1-mix2b-token9.2B-rwkv-49-hf-A7-0_8_16_24_32_40_48 数据集 issue_fix_plan '164593!QE15:QE15' 写入相同值，跳过更新
+  模型 L56-D1920-qwen_gdn_qwen2-e1-nh6-hd64-nvh30-A0-S4096-step1-mix2b-token9.2B-rwkv-49-hf-A7-0_8_16_24_32_40_48 数据集 issue_fix_tool_call '164593!QG15:QG15' 写入相同值，跳过更新
+  模型 L56-D1920-qwen_gdn_qwen2-e1-nh6-hd64-nvh30-A0-S4096-step1-mix2b-token9.2B-rwkv-49-hf-A7-0_8_16_24_32_40_48 数据集 issue_fix_test_patch '164593!QF15:QF15' 写入相同值，跳过更新
+  模型 L56-D1920-qwen_gdn_qwen2-e1-nh6-hd64-nvh30-A0-S4096-step1-mix2b-token9.2B-rwkv-49-hf-A7-0_8_16_24_32_40_48 数据集 env_setup_plan '164593!QB15:QB15' 写入相同值，跳过更新
+  模型 L56-D1920-qwen_gdn_qwen2-e1-nh6-hd64-nvh30-A0-S4096-step1-mix2b-token9.2B-rwkv-49-hf-A7-0_8_16_24_32_40_48 数据集 env_setup_action '164593!PZ15:PZ15' 写入相同值，跳过更新
+  模型 L56-D1920-qwen_gdn_qwen2-e1-nh6-hd64-nvh30-A0-S4096-step1-mix2b-token9.2B-rwkv-49-hf-A7-0_8_16_24_32_40_48 数据集 env_setup_error '164593!QA15:QA15' 写入相同值，跳过更新
+  模型 L56-D1920-qwen_gdn_qwen2-e1-nh6-hd64-nvh30-A0-S4096-step1-mix2b-token9.2B-rwkv-54-hf-A7-0_8_16_24_32_40_48 数据集 deepresearch_plan_en '164593!PV16:PV16' 写入相同值，跳过更新
+  模型 L56-D1920-qwen_gdn_qwen2-e1-nh6-hd64-nvh30-A0-S4096-step1-mix2b-token9.2B-rwkv-54-hf-A7-0_8_16_24_32_40_48 数据集 deepresearch_plan_zh '164593!PW16:PW16' 写入相同值，跳过更新
+  模型 L56-D1920-qwen_gdn_qwen2-e1-nh6-hd64-nvh30-A0-S4096-step1-mix2b-token9.2B-rwkv-54-hf-A7-0_8_16_24_32_40_48 数据集 deepresearch_summ_ans_en '164593!PX16:PX16' 写入相同值，跳过更新
+  模型 L56-D1920-qwen_gdn_qwen2-e1-nh6-hd64-nvh30-A0-S4096-step1-mix2b-token9.2B-rwkv-54-hf-A7-0_8_16_24_32_40_48 数据集 deepresearch_summ_ans_zh '164593!PY16:PY16' 写入相同值，跳过更新
+  模型 L56-D1920-qwen_gdn_qwen2-e1-nh6-hd64-nvh30-A0-S4096-step1-mix2b-token9.2B-rwkv-54-hf-A7-0_8_16_24_32_40_48 数据集 deepresearch_openend_plan_en '164593!PS16:PS16' 写入相同值，跳过更新
+  模型 L56-D1920-qwen_gdn_qwen2-e1-nh6-hd64-nvh30-A0-S4096-step1-mix2b-token9.2B-rwkv-54-hf-A7-0_8_16_24_32_40_48 数据集 deepresearch_openend_citation_en '164593!PQ16:PQ16' 写入相同值，跳过更新
+  模型 L56-D1920-qwen_gdn_qwen2-e1-nh6-hd64-nvh30-A0-S4096-step1-mix2b-token9.2B-rwkv-54-hf-A7-0_8_16_24_32_40_48 数据集 deepresearch_openend_citation_zh '164593!PR16:PR16' 写入相同值，跳过更新
+  模型 L56-D1920-qwen_gdn_qwen2-e1-nh6-hd64-nvh30-A0-S4096-step1-mix2b-token9.2B-rwkv-54-hf-A7-0_8_16_24_32_40_48 数据集 deepresearch_openend_quality_en '164593!PT16:PT16' 写入相同值，跳过更新
+  模型 L56-D1920-qwen_gdn_qwen2-e1-nh6-hd64-nvh30-A0-S4096-step1-mix2b-token9.2B-rwkv-54-hf-A7-0_8_16_24_32_40_48 数据集 deepresearch_openend_quality_zh '164593!PU16:PU16' 写入相同值，跳过更新
+  模型 L56-D1920-qwen_gdn_qwen2-e1-nh6-hd64-nvh30-A0-S4096-step1-mix2b-token9.2B-rwkv-54-hf-A7-0_8_16_24_32_40_48 数据集 issue_fix_locate '164593!QD16:QD16' 写入相同值，跳过更新
+  模型 L56-D1920-qwen_gdn_qwen2-e1-nh6-hd64-nvh30-A0-S4096-step1-mix2b-token9.2B-rwkv-54-hf-A7-0_8_16_24_32_40_48 数据集 issue_fix_fix_patch '164593!QC16:QC16' 写入相同值，跳过更新
+  模型 L56-D1920-qwen_gdn_qwen2-e1-nh6-hd64-nvh30-A0-S4096-step1-mix2b-token9.2B-rwkv-54-hf-A7-0_8_16_24_32_40_48 数据集 issue_fix_plan '164593!QE16:QE16' 写入相同值，跳过更新
+  模型 L56-D1920-qwen_gdn_qwen2-e1-nh6-hd64-nvh30-A0-S4096-step1-mix2b-token9.2B-rwkv-54-hf-A7-0_8_16_24_32_40_48 数据集 issue_fix_tool_call '164593!QG16:QG16' 写入相同值，跳过更新
+  模型 L56-D1920-qwen_gdn_qwen2-e1-nh6-hd64-nvh30-A0-S4096-step1-mix2b-token9.2B-rwkv-54-hf-A7-0_8_16_24_32_40_48 数据集 issue_fix_test_patch '164593!QF16:QF16' 写入相同值，跳过更新
+  模型 L56-D1920-qwen_gdn_qwen2-e1-nh6-hd64-nvh30-A0-S4096-step1-mix2b-token9.2B-rwkv-54-hf-A7-0_8_16_24_32_40_48 数据集 env_setup_plan '164593!QB16:QB16' 写入相同值，跳过更新
+  模型 L56-D1920-qwen_gdn_qwen2-e1-nh6-hd64-nvh30-A0-S4096-step1-mix2b-token9.2B-rwkv-54-hf-A7-0_8_16_24_32_40_48 数据集 env_setup_action '164593!PZ16:PZ16' 写入相同值，跳过更新
+  模型 L56-D1920-qwen_gdn_qwen2-e1-nh6-hd64-nvh30-A0-S4096-step1-mix2b-token9.2B-rwkv-54-hf-A7-0_8_16_24_32_40_48 数据集 env_setup_error '164593!QA16:QA16' 写入相同值，跳过更新
+  模型 L56-D1920-qwen_gdn_qwen2-e1-nh6-hd64-nvh30-A0-S4096-step1-mix2b-token9.2B-rwkv-final-hf-A7-0_8_16_24_32_40_48 数据集 deepresearch_plan_en '164593!PV17:PV17' 写入相同值，跳过更新
+  模型 L56-D1920-qwen_gdn_qwen2-e1-nh6-hd64-nvh30-A0-S4096-step1-mix2b-token9.2B-rwkv-final-hf-A7-0_8_16_24_32_40_48 数据集 deepresearch_plan_zh '164593!PW17:PW17' 写入相同值，跳过更新
+  模型 L56-D1920-qwen_gdn_qwen2-e1-nh6-hd64-nvh30-A0-S4096-step1-mix2b-token9.2B-rwkv-final-hf-A7-0_8_16_24_32_40_48 数据集 deepresearch_summ_ans_en '164593!PX17:PX17' 写入相同值，跳过更新
+  模型 L56-D1920-qwen_gdn_qwen2-e1-nh6-hd64-nvh30-A0-S4096-step1-mix2b-token9.2B-rwkv-final-hf-A7-0_8_16_24_32_40_48 数据集 deepresearch_summ_ans_zh '164593!PY17:PY17' 写入相同值，跳过更新
+  模型 L56-D1920-qwen_gdn_qwen2-e1-nh6-hd64-nvh30-A0-S4096-step1-mix2b-token9.2B-rwkv-final-hf-A7-0_8_16_24_32_40_48 数据集 deepresearch_openend_plan_en '164593!PS17:PS17' 写入相同值，跳过更新
+  模型 L56-D1920-qwen_gdn_qwen2-e1-nh6-hd64-nvh30-A0-S4096-step1-mix2b-token9.2B-rwkv-final-hf-A7-0_8_16_24_32_40_48 数据集 deepresearch_openend_citation_en '164593!PQ17:PQ17' 写入相同值，跳过更新
+  模型 L56-D1920-qwen_gdn_qwen2-e1-nh6-hd64-nvh30-A0-S4096-step1-mix2b-token9.2B-rwkv-final-hf-A7-0_8_16_24_32_40_48 数据集 deepresearch_openend_citation_zh '164593!PR17:PR17' 写入相同值，跳过更新
+  模型 L56-D1920-qwen_gdn_qwen2-e1-nh6-hd64-nvh30-A0-S4096-step1-mix2b-token9.2B-rwkv-final-hf-A7-0_8_16_24_32_40_48 数据集 deepresearch_openend_quality_en '164593!PT17:PT17' 写入相同值，跳过更新
+  模型 L56-D1920-qwen_gdn_qwen2-e1-nh6-hd64-nvh30-A0-S4096-step1-mix2b-token9.2B-rwkv-final-hf-A7-0_8_16_24_32_40_48 数据集 deepresearch_openend_quality_zh '164593!PU17:PU17' 写入相同值，跳过更新
+  模型 L56-D1920-qwen_gdn_qwen2-e1-nh6-hd64-nvh30-A0-S4096-step1-mix2b-token9.2B-rwkv-final-hf-A7-0_8_16_24_32_40_48 数据集 issue_fix_locate '164593!QD17:QD17' 写入相同值，跳过更新
+  模型 L56-D1920-qwen_gdn_qwen2-e1-nh6-hd64-nvh30-A0-S4096-step1-mix2b-token9.2B-rwkv-final-hf-A7-0_8_16_24_32_40_48 数据集 issue_fix_fix_patch '164593!QC17:QC17' 写入相同值，跳过更新
+  模型 L56-D1920-qwen_gdn_qwen2-e1-nh6-hd64-nvh30-A0-S4096-step1-mix2b-token9.2B-rwkv-final-hf-A7-0_8_16_24_32_40_48 数据集 issue_fix_plan '164593!QE17:QE17' 写入相同值，跳过更新
+  模型 L56-D1920-qwen_gdn_qwen2-e1-nh6-hd64-nvh30-A0-S4096-step1-mix2b-token9.2B-rwkv-final-hf-A7-0_8_16_24_32_40_48 数据集 issue_fix_tool_call '164593!QG17:QG17' 写入相同值，跳过更新
+  模型 L56-D1920-qwen_gdn_qwen2-e1-nh6-hd64-nvh30-A0-S4096-step1-mix2b-token9.2B-rwkv-final-hf-A7-0_8_16_24_32_40_48 数据集 issue_fix_test_patch '164593!QF17:QF17' 写入相同值，跳过更新
+  模型 L56-D1920-qwen_gdn_qwen2-e1-nh6-hd64-nvh30-A0-S4096-step1-mix2b-token9.2B-rwkv-final-hf-A7-0_8_16_24_32_40_48 数据集 env_setup_plan '164593!QB17:QB17' 写入相同值，跳过更新
+  模型 L56-D1920-qwen_gdn_qwen2-e1-nh6-hd64-nvh30-A0-S4096-step1-mix2b-token9.2B-rwkv-final-hf-A7-0_8_16_24_32_40_48 数据集 env_setup_action '164593!PZ17:PZ17' 写入相同值，跳过更新
+  模型 L56-D1920-qwen_gdn_qwen2-e1-nh6-hd64-nvh30-A0-S4096-step1-mix2b-token9.2B-rwkv-final-hf-A7-0_8_16_24_32_40_48 数据集 env_setup_error '164593!QA17:QA17' 写入相同值，跳过更新
+  模型 L56-D1920-qwen_gdn_qwen2-e1-nh6-hd64-nvh30-A0-S4096-step1-mix2b-token9.2B-rwkv-final-hf-A7-1_23_30_41_46_49_52 数据集 deepresearch_plan_en '164593!PV14:PV14' 写入相同值，跳过更新
+  模型 L56-D1920-qwen_gdn_qwen2-e1-nh6-hd64-nvh30-A0-S4096-step1-mix2b-token9.2B-rwkv-final-hf-A7-1_23_30_41_46_49_52 数据集 deepresearch_plan_zh '164593!PW14:PW14' 写入相同值，跳过更新
+  模型 L56-D1920-qwen_gdn_qwen2-e1-nh6-hd64-nvh30-A0-S4096-step1-mix2b-token9.2B-rwkv-final-hf-A7-1_23_30_41_46_49_52 数据集 deepresearch_summ_ans_en '164593!PX14:PX14' 写入相同值，跳过更新
+  模型 L56-D1920-qwen_gdn_qwen2-e1-nh6-hd64-nvh30-A0-S4096-step1-mix2b-token9.2B-rwkv-final-hf-A7-1_23_30_41_46_49_52 数据集 deepresearch_summ_ans_zh '164593!PY14:PY14' 写入相同值，跳过更新
+  模型 L56-D1920-qwen_gdn_qwen2-e1-nh6-hd64-nvh30-A0-S4096-step1-mix2b-token9.2B-rwkv-final-hf-A7-1_23_30_41_46_49_52 数据集 deepresearch_openend_plan_en '164593!PS14:PS14' 写入相同值，跳过更新
+  模型 L56-D1920-qwen_gdn_qwen2-e1-nh6-hd64-nvh30-A0-S4096-step1-mix2b-token9.2B-rwkv-final-hf-A7-1_23_30_41_46_49_52 数据集 deepresearch_openend_citation_en '164593!PQ14:PQ14' 写入相同值，跳过更新
+  模型 L56-D1920-qwen_gdn_qwen2-e1-nh6-hd64-nvh30-A0-S4096-step1-mix2b-token9.2B-rwkv-final-hf-A7-1_23_30_41_46_49_52 数据集 deepresearch_openend_citation_zh '164593!PR14:PR14' 写入相同值，跳过更新
+  模型 L56-D1920-qwen_gdn_qwen2-e1-nh6-hd64-nvh30-A0-S4096-step1-mix2b-token9.2B-rwkv-final-hf-A7-1_23_30_41_46_49_52 数据集 deepresearch_openend_quality_en '164593!PT14:PT14' 写入相同值，跳过更新
+  模型 L56-D1920-qwen_gdn_qwen2-e1-nh6-hd64-nvh30-A0-S4096-step1-mix2b-token9.2B-rwkv-final-hf-A7-1_23_30_41_46_49_52 数据集 deepresearch_openend_quality_zh '164593!PU14:PU14' 写入相同值，跳过更新
+  模型 L56-D1920-qwen_gdn_qwen2-e1-nh6-hd64-nvh30-A0-S4096-step1-mix2b-token9.2B-rwkv-final-hf-A7-1_23_30_41_46_49_52 数据集 issue_fix_locate '164593!QD14:QD14' 写入相同值，跳过更新
+  模型 L56-D1920-qwen_gdn_qwen2-e1-nh6-hd64-nvh30-A0-S4096-step1-mix2b-token9.2B-rwkv-final-hf-A7-1_23_30_41_46_49_52 数据集 issue_fix_fix_patch '164593!QC14:QC14' 写入相同值，跳过更新
+  模型 L56-D1920-qwen_gdn_qwen2-e1-nh6-hd64-nvh30-A0-S4096-step1-mix2b-token9.2B-rwkv-final-hf-A7-1_23_30_41_46_49_52 数据集 issue_fix_plan '164593!QE14:QE14' 写入相同值，跳过更新
+  模型 L56-D1920-qwen_gdn_qwen2-e1-nh6-hd64-nvh30-A0-S4096-step1-mix2b-token9.2B-rwkv-final-hf-A7-1_23_30_41_46_49_52 数据集 issue_fix_tool_call '164593!QG14:QG14' 写入相同值，跳过更新
+  模型 L56-D1920-qwen_gdn_qwen2-e1-nh6-hd64-nvh30-A0-S4096-step1-mix2b-token9.2B-rwkv-final-hf-A7-1_23_30_41_46_49_52 数据集 issue_fix_test_patch '164593!QF14:QF14' 写入相同值，跳过更新
+  模型 L56-D1920-qwen_gdn_qwen2-e1-nh6-hd64-nvh30-A0-S4096-step1-mix2b-token9.2B-rwkv-final-hf-A7-1_23_30_41_46_49_52 数据集 env_setup_plan '164593!QB14:QB14' 写入相同值，跳过更新
+  模型 L56-D1920-qwen_gdn_qwen2-e1-nh6-hd64-nvh30-A0-S4096-step1-mix2b-token9.2B-rwkv-final-hf-A7-1_23_30_41_46_49_52 数据集 env_setup_action '164593!PZ14:PZ14' 写入相同值，跳过更新
+  模型 L56-D1920-qwen_gdn_qwen2-e1-nh6-hd64-nvh30-A0-S4096-step1-mix2b-token9.2B-rwkv-final-hf-A7-1_23_30_41_46_49_52 数据集 env_setup_error '164593!QA14:QA14' 写入相同值，跳过更新
+  模型 Qwen3-0.6B-Base 数据集 deepresearch_plan_en '164593!PV106:PV106' 写入相同值，跳过更新
+  模型 Qwen3-0.6B-Base 数据集 deepresearch_plan_zh '164593!PW106:PW106' 写入相同值，跳过更新
+  模型 Qwen3-0.6B-Base 数据集 deepresearch_summ_ans_en '164593!PX106:PX106' 写入相同值，跳过更新
+  模型 Qwen3-0.6B-Base 数据集 deepresearch_summ_ans_zh '164593!PY106:PY106' 写入相同值，跳过更新
+  模型 Qwen3-0.6B-Base 数据集 deepresearch_openend_plan_en '164593!PS106:PS106' 写入相同值，跳过更新
+  模型 Qwen3-0.6B-Base 数据集 deepresearch_openend_citation_en '164593!PQ106:PQ106' 写入相同值，跳过更新
+  模型 Qwen3-0.6B-Base 数据集 deepresearch_openend_citation_zh '164593!PR106:PR106' 写入相同值，跳过更新
+  模型 Qwen3-0.6B-Base 数据集 deepresearch_openend_quality_en '164593!PT106:PT106' 写入相同值，跳过更新
+  模型 Qwen3-0.6B-Base 数据集 deepresearch_openend_quality_zh '164593!PU106:PU106' 写入相同值，跳过更新
+  模型 Qwen3-0.6B-Base 数据集 issue_fix_locate '164593!QD106:QD106' 写入相同值，跳过更新
+  模型 Qwen3-0.6B-Base 数据集 issue_fix_fix_patch '164593!QC106:QC106' 写入相同值，跳过更新
+  模型 Qwen3-0.6B-Base 数据集 issue_fix_plan '164593!QE106:QE106' 写入相同值，跳过更新
+  模型 Qwen3-0.6B-Base 数据集 issue_fix_tool_call '164593!QG106:QG106' 写入相同值，跳过更新
+  模型 Qwen3-0.6B-Base 数据集 issue_fix_test_patch '164593!QF106:QF106' 写入相同值，跳过更新
+  模型 Qwen3-0.6B-Base 数据集 env_setup_plan '164593!QB106:QB106' 写入相同值，跳过更新
+  模型 Qwen3-0.6B-Base 数据集 env_setup_action '164593!PZ106:PZ106' 写入相同值，跳过更新
+  模型 Qwen3-0.6B-Base 数据集 env_setup_error '164593!QA106:QA106' 写入相同值，跳过更新
+  模型 Qwen3-0.6B 数据集 deepresearch_plan_en '164593!PV105:PV105' 写入相同值，跳过更新
+  模型 Qwen3-0.6B 数据集 deepresearch_plan_zh '164593!PW105:PW105' 写入相同值，跳过更新
+  模型 Qwen3-0.6B 数据集 deepresearch_summ_ans_en '164593!PX105:PX105' 写入相同值，跳过更新
+  模型 Qwen3-0.6B 数据集 deepresearch_summ_ans_zh '164593!PY105:PY105' 写入相同值，跳过更新
+  模型 Qwen3-0.6B 数据集 deepresearch_openend_plan_en '164593!PS105:PS105' 写入相同值，跳过更新
+  模型 Qwen3-0.6B 数据集 deepresearch_openend_citation_en '164593!PQ105:PQ105' 写入相同值，跳过更新
+  模型 Qwen3-0.6B 数据集 deepresearch_openend_citation_zh '164593!PR105:PR105' 写入相同值，跳过更新
+  模型 Qwen3-0.6B 数据集 deepresearch_openend_quality_en '164593!PT105:PT105' 写入相同值，跳过更新
+  模型 Qwen3-0.6B 数据集 deepresearch_openend_quality_zh '164593!PU105:PU105' 写入相同值，跳过更新
+  模型 Qwen3-0.6B 数据集 issue_fix_locate '164593!QD105:QD105' 写入相同值，跳过更新
+  模型 Qwen3-0.6B 数据集 issue_fix_fix_patch '164593!QC105:QC105' 写入相同值，跳过更新
+  模型 Qwen3-0.6B 数据集 issue_fix_plan '164593!QE105:QE105' 写入相同值，跳过更新
+  模型 Qwen3-0.6B 数据集 issue_fix_tool_call '164593!QG105:QG105' 写入相同值，跳过更新
+  模型 Qwen3-0.6B 数据集 issue_fix_test_patch '164593!QF105:QF105' 写入相同值，跳过更新
+  模型 Qwen3-0.6B 数据集 env_setup_plan '164593!QB105:QB105' 写入相同值，跳过更新
+  模型 Qwen3-0.6B 数据集 env_setup_action '164593!PZ105:PZ105' 写入相同值，跳过更新
+  模型 Qwen3-0.6B 数据集 env_setup_error '164593!QA105:QA105' 写入相同值，跳过更新
+  模型 based-distill56l-rand2b-s512-final_gdn-hybrid-A0-nhv30-nhk6-hd64-ev1_cpt-comb2b-s4096-iter476-hf 数据集 deepresearch_plan_en '164593!PV12:PV12' 写入相同值，跳过更新
+  模型 based-distill56l-rand2b-s512-final_gdn-hybrid-A0-nhv30-nhk6-hd64-ev1_cpt-comb2b-s4096-iter476-hf 数据集 deepresearch_plan_zh '164593!PW12:PW12' 写入相同值，跳过更新
+  模型 based-distill56l-rand2b-s512-final_gdn-hybrid-A0-nhv30-nhk6-hd64-ev1_cpt-comb2b-s4096-iter476-hf 数据集 deepresearch_summ_ans_en '164593!PX12:PX12' 写入相同值，跳过更新
+  模型 based-distill56l-rand2b-s512-final_gdn-hybrid-A0-nhv30-nhk6-hd64-ev1_cpt-comb2b-s4096-iter476-hf 数据集 deepresearch_summ_ans_zh '164593!PY12:PY12' 写入相同值，跳过更新
+  模型 based-distill56l-rand2b-s512-final_gdn-hybrid-A0-nhv30-nhk6-hd64-ev1_cpt-comb2b-s4096-iter476-hf 数据集 deepresearch_openend_plan_en '164593!PS12:PS12' 写入相同值，跳过更新
+  模型 based-distill56l-rand2b-s512-final_gdn-hybrid-A0-nhv30-nhk6-hd64-ev1_cpt-comb2b-s4096-iter476-hf 数据集 deepresearch_openend_citation_en '164593!PQ12:PQ12' 写入相同值，跳过更新
+  模型 based-distill56l-rand2b-s512-final_gdn-hybrid-A0-nhv30-nhk6-hd64-ev1_cpt-comb2b-s4096-iter476-hf 数据集 deepresearch_openend_citation_zh '164593!PR12:PR12' 写入相同值，跳过更新
+  模型 based-distill56l-rand2b-s512-final_gdn-hybrid-A0-nhv30-nhk6-hd64-ev1_cpt-comb2b-s4096-iter476-hf 数据集 deepresearch_openend_quality_en '164593!PT12:PT12' 写入相同值，跳过更新
+  模型 based-distill56l-rand2b-s512-final_gdn-hybrid-A0-nhv30-nhk6-hd64-ev1_cpt-comb2b-s4096-iter476-hf 数据集 deepresearch_openend_quality_zh '164593!PU12:PU12' 写入相同值，跳过更新
+  模型 based-distill56l-rand2b-s512-final_gdn-hybrid-A0-nhv30-nhk6-hd64-ev1_cpt-comb2b-s4096-iter476-hf 数据集 issue_fix_locate '164593!QD12:QD12' 写入相同值，跳过更新
+  模型 based-distill56l-rand2b-s512-final_gdn-hybrid-A0-nhv30-nhk6-hd64-ev1_cpt-comb2b-s4096-iter476-hf 数据集 issue_fix_fix_patch '164593!QC12:QC12' 写入相同值，跳过更新
+  模型 based-distill56l-rand2b-s512-final_gdn-hybrid-A0-nhv30-nhk6-hd64-ev1_cpt-comb2b-s4096-iter476-hf 数据集 issue_fix_plan '164593!QE12:QE12' 写入相同值，跳过更新
+  模型 based-distill56l-rand2b-s512-final_gdn-hybrid-A0-nhv30-nhk6-hd64-ev1_cpt-comb2b-s4096-iter476-hf 数据集 issue_fix_tool_call '164593!QG12:QG12' 写入相同值，跳过更新
+  模型 based-distill56l-rand2b-s512-final_gdn-hybrid-A0-nhv30-nhk6-hd64-ev1_cpt-comb2b-s4096-iter476-hf 数据集 issue_fix_test_patch '164593!QF12:QF12' 写入相同值，跳过更新
+  模型 based-distill56l-rand2b-s512-final_gdn-hybrid-A0-nhv30-nhk6-hd64-ev1_cpt-comb2b-s4096-iter476-hf 数据集 env_setup_plan '164593!QB12:QB12' 写入相同值，跳过更新
+  模型 based-distill56l-rand2b-s512-final_gdn-hybrid-A0-nhv30-nhk6-hd64-ev1_cpt-comb2b-s4096-iter476-hf 数据集 env_setup_action '164593!PZ12:PZ12' 写入相同值，跳过更新
+  模型 based-distill56l-rand2b-s512-final_gdn-hybrid-A0-nhv30-nhk6-hd64-ev1_cpt-comb2b-s4096-iter476-hf 数据集 env_setup_error '164593!QA12:QA12' 写入相同值，跳过更新
+  模型 yulan-team-YuLan-Mini 数据集 deepresearch_plan_en '164593!PV10:PV10' 写入相同值，跳过更新
+  模型 yulan-team-YuLan-Mini 数据集 deepresearch_plan_zh '164593!PW10:PW10' 写入相同值，跳过更新
+  模型 yulan-team-YuLan-Mini 数据集 deepresearch_summ_ans_en '164593!PX10:PX10' 写入相同值，跳过更新
+  模型 yulan-team-YuLan-Mini 数据集 deepresearch_summ_ans_zh '164593!PY10:PY10' 写入相同值，跳过更新
+  模型 yulan-team-YuLan-Mini 数据集 deepresearch_openend_plan_en '164593!PS10:PS10' 写入相同值，跳过更新
+  模型 yulan-team-YuLan-Mini 数据集 deepresearch_openend_citation_en '164593!PQ10:PQ10' 写入相同值，跳过更新
+  模型 yulan-team-YuLan-Mini 数据集 deepresearch_openend_citation_zh '164593!PR10:PR10' 写入相同值，跳过更新
+  模型 yulan-team-YuLan-Mini 数据集 deepresearch_openend_quality_en '164593!PT10:PT10' 写入相同值，跳过更新
+  模型 yulan-team-YuLan-Mini 数据集 deepresearch_openend_quality_zh '164593!PU10:PU10' 写入相同值，跳过更新
+  模型 yulan-team-YuLan-Mini 数据集 issue_fix_locate '164593!QD10:QD10' 写入相同值，跳过更新
+  模型 yulan-team-YuLan-Mini 数据集 issue_fix_fix_patch '164593!QC10:QC10' 写入相同值，跳过更新
+  模型 yulan-team-YuLan-Mini 数据集 issue_fix_plan '164593!QE10:QE10' 写入相同值，跳过更新
+  模型 yulan-team-YuLan-Mini 数据集 issue_fix_tool_call '164593!QG10:QG10' 写入相同值，跳过更新
+  模型 yulan-team-YuLan-Mini 数据集 issue_fix_test_patch '164593!QF10:QF10' 写入相同值，跳过更新
+  模型 yulan-team-YuLan-Mini 数据集 env_setup_plan '164593!QB10:QB10' 写入相同值，跳过更新
+  模型 yulan-team-YuLan-Mini 数据集 env_setup_action '164593!PZ10:PZ10' 写入相同值，跳过更新
+  模型 yulan-team-YuLan-Mini 数据集 env_setup_error '164593!QA10:QA10' 写入相同值，跳过更新
+  模型 yulan_pretrain-OpenCoder-1.5B-Base 数据集 deepresearch_plan_en '164593!PV13:PV13' 写入相同值，跳过更新
+  模型 yulan_pretrain-OpenCoder-1.5B-Base 数据集 deepresearch_plan_zh '164593!PW13:PW13' 写入相同值，跳过更新
+  模型 yulan_pretrain-OpenCoder-1.5B-Base 数据集 deepresearch_summ_ans_en '164593!PX13:PX13' 写入相同值，跳过更新
+  模型 yulan_pretrain-OpenCoder-1.5B-Base 数据集 deepresearch_summ_ans_zh '164593!PY13:PY13' 写入相同值，跳过更新
+  模型 yulan_pretrain-OpenCoder-1.5B-Base 数据集 deepresearch_openend_plan_en '164593!PS13:PS13' 写入相同值，跳过更新
+  模型 yulan_pretrain-OpenCoder-1.5B-Base 数据集 deepresearch_openend_citation_en '164593!PQ13:PQ13' 写入相同值，跳过更新
+  模型 yulan_pretrain-OpenCoder-1.5B-Base 数据集 deepresearch_openend_citation_zh '164593!PR13:PR13' 写入相同值，跳过更新
+  模型 yulan_pretrain-OpenCoder-1.5B-Base 数据集 deepresearch_openend_quality_en '164593!PT13:PT13' 写入相同值，跳过更新
+  模型 yulan_pretrain-OpenCoder-1.5B-Base 数据集 deepresearch_openend_quality_zh '164593!PU13:PU13' 写入相同值，跳过更新
+  模型 yulan_pretrain-OpenCoder-1.5B-Base 数据集 issue_fix_locate '164593!QD13:QD13' 写入相同值，跳过更新
+  模型 yulan_pretrain-OpenCoder-1.5B-Base 数据集 issue_fix_fix_patch '164593!QC13:QC13' 写入相同值，跳过更新
+  模型 yulan_pretrain-OpenCoder-1.5B-Base 数据集 issue_fix_plan '164593!QE13:QE13' 写入相同值，跳过更新
+  模型 yulan_pretrain-OpenCoder-1.5B-Base 数据集 issue_fix_tool_call '164593!QG13:QG13' 写入相同值，跳过更新
+  模型 yulan_pretrain-OpenCoder-1.5B-Base 数据集 issue_fix_test_patch '164593!QF13:QF13' 写入相同值，跳过更新
+  模型 yulan_pretrain-OpenCoder-1.5B-Base 数据集 env_setup_plan '164593!QB13:QB13' 写入相同值，跳过更新
+  模型 yulan_pretrain-OpenCoder-1.5B-Base 数据集 env_setup_action '164593!PZ13:PZ13' 写入相同值，跳过更新
+  模型 yulan_pretrain-OpenCoder-1.5B-Base 数据集 env_setup_error '164593!QA13:QA13' 写入相同值，跳过更新
+没有需要更新的内容。
+
+
+✅ 转换完成！共处理 186 条记录

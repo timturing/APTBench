@@ -1,0 +1,74 @@
+[
+    [{
+        "$QUESTION_MARKER$": "Request: ",
+        "$EXE_PLAN_MARKER$": "Execution plan: ",
+        "$EXE_CMDS_MARKER$": "Previous executed commands: ",
+        "$ANSWER_MARKER$": ["The next command:", "```bash", ""],
+        "__tag__": "block",
+        "__escape__": true
+    }, {
+        "$QUESTION_MARKER$": "Request: ",
+        "$EXE_PLAN_MARKER$": "Execution plan: ",
+        "$EXE_CMDS_MARKER$": "Previous executed commands: ",
+        "$ANSWER_MARKER$": "The next command: `",
+        "__tag__": "inline",
+        "__escape__": true
+    }, {
+        "$QUESTION_MARKER$": "# Request:\n",
+        "$EXE_PLAN_MARKER$": "\n# Execution plan:\n",
+        "$EXE_CMDS_MARKER$": "\n# Previous executed commands:\n```bash\n",
+        "$ANSWER_MARKER$": "```\n\n# The next command:\n```bash\n",
+        "__tag__": "block"
+    }, {
+        "$QUESTION_MARKER$": "[Request]\n",
+        "$EXE_PLAN_MARKER$": "\n[Execution plan]\n",
+        "$EXE_CMDS_MARKER$": "\n[Previous executed commands]\n",
+        "$ANSWER_MARKER$": "\n[The next command]\n```bash\n",
+        "__tag__": "block"
+    }],
+    [{
+        "$QUESTION$": "Write the next execution command given the execution plan and the previously executed commands.",
+        "$EXE_PLAN_SHOT_1$": "step1: Download and install Miniconda from the official website; step2: Create a new conda environment named ESAM with Python 3.8 and activate it; step3: Install PyTorch following official instructions; step4: Install mmcv, mmdet3d, and mmdet using mmdetection3d installation guide; step5: Install MinkowskiEngine by building from source; step6: Install SAM and FastSAM, then download their respective checkpoints and place them in the 'data' folder; step7: Download the backbone checkpoint from Mask3D and place it in 'work_dirs/tmp'; step8: Install pointops by running its setup script; step9: Clone the segmentator repository into the 'data' folder for mesh segmentation; step10: Install other dependencies listed in requirements.txt.",
+        "$EXE_PLAN_SHOT_2$": "step1: Set up the environment using Anaconda and install required dependencies; step2: Download pretrained models and FID reference sets; step3: Generate training data for LD3 using the teacher solver for CIFAR-10; step4: Generate training data for LD3 using the teacher solver for Stable Diffusion; step5: Train LD3 on the generated CIFAR-10 training data; step6: Compute FID for Stable Diffusion using default timesteps; step7: Compute FID for Stable Diffusion using custom timesteps.",
+        "$EXE_PLAN_SHOT_3$": "step1: Set up the conda environment and install required dependencies; step2: Download the model for embedding Atari images; step3: Download the original JAT (tokenized) dataset for retrieval; step4: Download the REGENT dataset and convert parquet files to bin files; step5: Evaluate the Retrieve and Play (R&P) baseline for a specific task; step6: Evaluate the REGENT checkpoint for a specific task; step7: Pre-train REGENT on the REGENT dataset using multiple GPUs; step8: Finetune REGENT on an unseen task with a specified number of demonstrations.",
+        "$EXE_CMDS_SHOT_1$": "conda create -n ESAM python=3.8",
+        "$EXE_CMDS_SHOT_2$": "conda env create -f requirements.yml;conda activate ld3;pip install -e ./src/clip/;pip install -e ./src/taming-transformers/;pip install omegaconf;pip install PyYAML",
+        "$EXE_CMDS_SHOT_3$": "conda create -n regent python=3.10;conda activate regent;pip install -e .[dev];pip install mujoco==2.3.7;pip install pytorch_msssim autofaiss"
+    }, {
+        "$QUESTION$": "Given the execution plan and the commands that have already been run, write the next command to execute.",
+        "$EXE_PLAN_SHOT_1$": "Step 1: Download and install Miniconda from the official website;\nStep 2: Create a new conda environment named ESAM with Python 3.8 and activate it;\nStep 3: Install PyTorch following official instructions;\nStep 4: Install mmcv, mmdet3d, and mmdet using mmdetection3d installation guide;\nStep 5: Install MinkowskiEngine by building from source;\nStep 6: Install SAM and FastSAM, then download their respective checkpoints and place them in the 'data' folder;\nStep 7: Download the backbone checkpoint from Mask3D and place it in 'work_dirs/tmp';\nStep 8: Install pointops by running its setup script;\nStep 9: Clone the segmentator repository into the 'data' folder for mesh segmentation;\nStep 10: Install other dependencies listed in requirements.txt.",
+        "$EXE_PLAN_SHOT_2$": "Step 1: Set up the environment using Anaconda and install required dependencies;\nStep 2: Download pretrained models and FID reference sets;\nStep 3: Generate training data for LD3 using the teacher solver for CIFAR-10;\nStep 4: Generate training data for LD3 using the teacher solver for Stable Diffusion;\nStep 5: Train LD3 on the generated CIFAR-10 training data;\nStep 6: Compute FID for Stable Diffusion using default timesteps;\nStep 7: Compute FID for Stable Diffusion using custom timesteps.",
+        "$EXE_PLAN_SHOT_3$": "Step 1: Set up the conda environment and install required dependencies;\nStep 2: Download the model for embedding Atari images;\nStep 3: Download the original JAT (tokenized) dataset for retrieval;\nStep 4: Download the REGENT dataset and convert parquet files to bin files;\nStep 5: Evaluate the Retrieve and Play (R&P) baseline for a specific task;\nStep 6: Evaluate the REGENT checkpoint for a specific task;\nStep 7: Pre-train REGENT on the REGENT dataset using multiple GPUs;\nStep 8: Finetune REGENT on an unseen task with a specified number of demonstrations.",
+        "$EXE_CMDS_SHOT_1$": "conda create -n ESAM python=3.8",
+        "$EXE_CMDS_SHOT_2$": "conda env create -f requirements.yml;\nconda activate ld3;\npip install -e ./src/clip/;\npip install -e ./src/taming-transformers/;\npip install omegaconf;\npip install PyYAML",
+        "$EXE_CMDS_SHOT_3$": "conda create -n regent python=3.10;\nconda activate regent;\npip install -e .[dev];\npip install mujoco==2.3.7;\npip install pytorch_msssim autofaiss",
+        "__escape__": false
+    }, {
+        "$QUESTION$": "Given the execution plan and the commands that have already been run, write the next command to execute.",
+        "$EXE_PLAN_SHOT_1$": "Step 1: Download and install Miniconda from the official website;\nStep 2: Create a new conda environment named ESAM with Python 3.8 and activate it;\nStep 3: Install PyTorch following official instructions;\nStep 4: Install mmcv, mmdet3d, and mmdet using mmdetection3d installation guide;\nStep 5: Install MinkowskiEngine by building from source;\nStep 6: Install SAM and FastSAM, then download their respective checkpoints and place them in the 'data' folder;\nStep 7: Download the backbone checkpoint from Mask3D and place it in 'work_dirs/tmp';\nStep 8: Install pointops by running its setup script;\nStep 9: Clone the segmentator repository into the 'data' folder for mesh segmentation;\nStep 10: Install other dependencies listed in requirements.txt.",
+        "$EXE_PLAN_SHOT_2$": "Step 1: Set up the environment using Anaconda and install required dependencies;\nStep 2: Download pretrained models and FID reference sets;\nStep 3: Generate training data for LD3 using the teacher solver for CIFAR-10;\nStep 4: Generate training data for LD3 using the teacher solver for Stable Diffusion;\nStep 5: Train LD3 on the generated CIFAR-10 training data;\nStep 6: Compute FID for Stable Diffusion using default timesteps;\nStep 7: Compute FID for Stable Diffusion using custom timesteps.",
+        "$EXE_PLAN_SHOT_3$": "Step 1: Set up the conda environment and install required dependencies;\nStep 2: Download the model for embedding Atari images;\nStep 3: Download the original JAT (tokenized) dataset for retrieval;\nStep 4: Download the REGENT dataset and convert parquet files to bin files;\nStep 5: Evaluate the Retrieve and Play (R&P) baseline for a specific task;\nStep 6: Evaluate the REGENT checkpoint for a specific task;\nStep 7: Pre-train REGENT on the REGENT dataset using multiple GPUs;\nStep 8: Finetune REGENT on an unseen task with a specified number of demonstrations.",
+        "$EXE_CMDS_SHOT_1$": "conda create -n ESAM python=3.8",
+        "$EXE_CMDS_SHOT_2$": "conda env create -f requirements.yml;\nconda activate ld3;\npip install -e ./src/clip/;\npip install -e ./src/taming-transformers/;\npip install omegaconf;\npip install PyYAML",
+        "$EXE_CMDS_SHOT_3$": "conda create -n regent python=3.10;\nconda activate regent;\npip install -e .[dev];\npip install mujoco==2.3.7;\npip install pytorch_msssim autofaiss",
+        "__escape__": true
+    }],
+    [{
+        "$ANSWER_SHOT_1$": "conda activate ESAM\n```",
+        "$ANSWER_SHOT_2$": "pip install requests\n```",
+        "$ANSWER_SHOT_3$": "pip install timm==0.6.11\n```",
+        "__tag__": "block"
+    }, {
+        "$ANSWER_SHOT_1$": "conda activate ESAM`",
+        "$ANSWER_SHOT_2$": "pip install requests`",
+        "$ANSWER_SHOT_3$": "pip install timm==0.6.11`",
+        "__tag__": "inline"
+    }],
+    [{
+        "$EOS_MARKER$": "</s>"
+    }, {
+        "$EOS_MARKER$": ""
+    }, {
+        "$EOS_MARKER$": "---"
+    }]
+]
