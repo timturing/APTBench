@@ -1354,9 +1354,9 @@ def main(main_args = None):
             for line in f:
                 try:
                     r = json.loads(line)
-                    # PPL模式检查pred字段，pred模式检查output字段
-                    check_field = 'pred' if args.eval_mode == 'ppl' else 'output'
-                    if not r.get(check_field):
+                    # PPL模式检查ppl字段，pred模式检查output字段
+                    check_field = 'ppl' if args.eval_mode == 'ppl' else 'output'
+                    if r.get(check_field) is None:
                         continue
                     has_data[r["uuid"]] = True
                 except (json.JSONDecodeError, KeyError):
